@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Roots Travel Georgia — Private Journeys & Expeditions</title>
+<meta name="description" content="Private travel in Georgia and personally planned journeys from Georgia to the Middle East and Africa.">
+<meta name="theme-color" content="#132423">
+<link rel="icon" href="4.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0f1c1b;
+  --surface: #162928;
+  --surface-light: #f4f6f4;
+  --card-white: #ffffff;
+  --gold: #c5a467;
+  --gold-light: #e2c896;
+  --gold-dim: rgba(197, 164, 103, 0.22);
+  --ink: #142221;
+  --ink-mute: #526361;
+  --text-light: #f5f7f6;
+  --text-mute: rgba(245, 247, 246, 0.72);
+  --serif: 'Noto Serif Georgian', Georgia, serif;
+  --sans: 'Noto Sans Georgian', system-ui, -apple-system, sans-serif;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--surface-light);
+  line-height: 1.65;
+  font-size: 16px;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+[dir=rtl] body { font-family: 'Noto Naskh Arabic', var(--sans); line-height: 1.85; }
+[dir=rtl] h1, [dir=rtl] h2, [dir=rtl] h3 { font-family: 'Noto Naskh Arabic', var(--serif); }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+button, input, select, textarea { font: inherit; }
+
+/* Navigation */
+header {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1240px, 92%);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 22px;
+  background: rgba(15, 28, 27, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--gold-dim);
+  border-radius: 100px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.01em;
+}
+.logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--gold);
+}
+.logo small {
+  display: block;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 11px;
+  color: var(--gold-light);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+nav { display: flex; gap: 28px; font-size: 14.5px; font-weight: 500; color: rgba(255, 255, 255, 0.85); }
+nav a { position: relative; padding: 4px 0; transition: var(--transition); }
+nav a:hover { color: var(--gold-light); }
+nav a::after {
+  content: ""; position: absolute; bottom: 0; left: 0; width: 0; height: 1.5px;
+  background: var(--gold); transition: var(--transition);
+}
+nav a:hover::after { width: 100%; }
+
+.langs {
+  display: flex;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--gold-dim);
+  border-radius: 100px;
+  padding: 3px;
+}
+.langs button {
+  background: none; border: 0; color: rgba(255, 255, 255, 0.75);
+  font-size: 12px; font-weight: 600; padding: 5px 11px; border-radius: 100px;
+  cursor: pointer; transition: var(--transition);
+}
+.langs button[aria-pressed=true] { background: var(--gold); color: var(--bg); }
+
+/* Hero Section */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: 130px 4% 80px;
+  background: radial-gradient(circle at 80% 35%, rgba(35, 68, 66, 0.65) 0%, var(--bg) 68%);
+  color: var(--text-light);
+  overflow: hidden;
+}
+.hero-inner {
+  width: min(1240px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 100px;
+  background: rgba(197, 164, 103, 0.12);
+  border: 1px solid var(--gold-dim);
+  color: var(--gold-light);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+.badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(42px, 6.2vw, 84px);
+  line-height: 1.08;
+  font-weight: 700;
+  margin-bottom: 22px;
+  background: linear-gradient(135deg, #ffffff 30%, var(--gold-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero p.lead {
+  font-size: clamp(17px, 1.8vw, 19.5px);
+  color: var(--text-mute);
+  max-width: 540px;
+  margin-bottom: 36px;
+}
+.doors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 620px;
+}
+.door {
+  padding: 22px;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--gold-dim);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.door:hover {
+  background: rgba(197, 164, 103, 0.14);
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+.door h3 {
+  font-family: var(--serif);
+  font-size: 20px;
+  color: var(--gold-light);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.door h3::after { content: "→"; font-family: var(--sans); font-size: 18px; transition: var(--transition); }
+[dir=rtl] .door h3::after { content: "←"; }
+.door:hover h3::after { transform: translateX(4px); }
+[dir=rtl] .door:hover h3::after { transform: translateX(-4px); }
+.door span { font-size: 14px; color: var(--text-mute); line-height: 1.5; }
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.emblem-frame {
+  position: relative;
+  width: min(440px, 85vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 14px;
+  border: 1px solid var(--gold-dim);
+  background: radial-gradient(circle, rgba(197, 164, 103, 0.12) 0%, transparent 70%);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+}
+.emblem-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(197, 164, 103, 0.45);
+}
+
+/* Sections Common */
+section { padding: 100px 4%; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+.sec-head { max-width: 680px; margin-bottom: 52px; }
+.sec-tag {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.sec-head h2 {
+  font-family: var(--serif);
+  font-size: clamp(32px, 4.5vw, 52px);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.sec-head p { font-size: 17.5px; color: var(--ink-mute); }
+
+/* Bento Grid - Georgia */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+}
+.card {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  color: #fff;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(15, 28, 27, 0.08);
+  transition: var(--transition);
+}
+.card:hover { transform: translateY(-5px); box-shadow: 0 22px 44px rgba(15, 28, 27, 0.16); }
+.card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card:hover img { transform: scale(1.06); }
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 28, 27, 0.05) 20%, rgba(15, 28, 27, 0.92) 100%);
+}
+.card-body { position: relative; z-index: 2; }
+.card-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 100px;
+  background: rgba(197, 164, 103, 0.25);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(197, 164, 103, 0.4);
+  color: var(--gold-light);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.card h3 { font-family: var(--serif); font-size: clamp(21px, 2.2vw, 27px); margin-bottom: 8px; }
+.card p { font-size: 14.5px; color: rgba(255, 255, 255, 0.85); max-width: 44ch; }
+
+.c1 { grid-column: span 7; grid-row: span 2; min-height: 460px; }
+.c2 { grid-column: span 5; }
+.c3 { grid-column: span 5; }
+.c4 { grid-column: span 6; }
+.c5 { grid-column: span 6; }
+
+/* Pillars */
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 48px;
+}
+.pillar {
+  background: var(--card-white);
+  padding: 26px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(20, 34, 33, 0.08);
+  transition: var(--transition);
+}
+.pillar:hover { border-color: var(--gold); transform: translateY(-3px); }
+.pillar-num {
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.pillar strong { display: block; font-family: var(--serif); font-size: 19px; color: var(--ink); margin-bottom: 6px; }
+.pillar span { font-size: 14.5px; color: var(--ink-mute); display: block; }
+
+/* Outbound Section */
+.out { background: var(--bg); color: var(--text-light); }
+.out .sec-head h2 { color: #fff; }
+.out .sec-head p { color: var(--text-mute); }
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.dest-card {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--gold-dim);
+  min-height: 270px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.dest-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+  transition: var(--transition);
+}
+.dest-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 28, 27, 0.35) 0%, rgba(15, 28, 27, 0.94) 100%);
+}
+.dest-card:hover { border-color: var(--gold); transform: translateY(-5px); }
+.dest-card:hover img { opacity: 0.62; transform: scale(1.05); }
+.dest-top, .dest-bot { position: relative; z-index: 2; }
+.dest-region {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  background: rgba(15, 28, 27, 0.65);
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid var(--gold-dim);
+}
+.dest-bot h3 { font-family: var(--serif); font-size: 26px; color: #fff; margin-bottom: 6px; }
+.dest-bot p { font-size: 14.5px; color: var(--text-mute); margin-bottom: 14px; }
+.dest-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--gold-light);
+}
+.out-note {
+  margin-top: 36px;
+  padding: 22px 26px;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.04);
+  border-inline-start: 3px solid var(--gold);
+  color: var(--text-mute);
+  font-size: 15.5px;
+  max-width: 780px;
+}
+
+/* Streamlined Contact & Booking Section */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 40px;
+  align-items: start;
+}
+.contact-panel {
+  background: var(--bg);
+  color: var(--text-light);
+  padding: 36px;
+  border-radius: var(--radius);
+  border: 1px solid var(--gold-dim);
+  box-shadow: 0 24px 48px rgba(15, 28, 27, 0.14);
+}
+.contact-panel h3 {
+  font-family: var(--serif);
+  font-size: 26px;
+  color: var(--gold-light);
+  margin-bottom: 12px;
+}
+.contact-panel p { color: var(--text-mute); font-size: 15px; margin-bottom: 28px; }
+.direct-list { display: flex; flex-direction: column; gap: 14px; }
+.direct-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--gold-dim);
+  transition: var(--transition);
+}
+.direct-item:hover { background: rgba(197, 164, 103, 0.15); border-color: var(--gold); }
+.direct-item small { display: block; font-size: 12px; color: var(--gold-light); text-transform: uppercase; letter-spacing: 0.06em; }
+.direct-item strong { font-size: 15.5px; color: #fff; font-weight: 500; word-break: break-all; }
+.copy-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 0;
+  color: #fff;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 100px;
+  cursor: pointer;
+  margin-inline-start: 10px;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+.copy-btn:hover { background: var(--gold); color: var(--bg); }
+
+.booking-card {
+  background: var(--card-white);
+  padding: 36px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(20, 34, 33, 0.08);
+  box-shadow: 0 20px 44px rgba(15, 28, 27, 0.06);
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: 13px; font-weight: 600; color: var(--ink); }
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(20, 34, 33, 0.18);
+  background: #fafbfa;
+  color: var(--ink);
+  font-size: 15px;
+  transition: var(--transition);
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(197, 164, 103, 0.18);
+}
+.field textarea { min-height: 96px; resize: vertical; }
+
+.companion-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border-radius: var(--radius-sm);
+  background: #f4f6f4;
+  cursor: pointer;
+  font-size: 14.5px;
+  color: var(--ink);
+  user-select: none;
+}
+.companion-toggle input { width: 18px; height: 18px; accent-color: var(--bg); }
+
+.form-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 8px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 22px;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: var(--transition);
+}
+.btn-wa { background: #1e3b39; color: #fff; border-color: #1e3b39; }
+.btn-wa:hover { background: var(--gold); border-color: var(--gold); color: var(--bg); }
+.btn-mail { background: transparent; color: var(--ink); border-color: rgba(20, 34, 33, 0.25); }
+.btn-mail:hover { border-color: var(--bg); background: var(--bg); color: #fff; }
+
+/* Footer */
+footer {
+  background: #0a1413;
+  color: rgba(255, 255, 255, 0.65);
+  padding: 42px 4%;
+  font-size: 14px;
+  border-top: 1px solid var(--gold-dim);
+}
+footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 22px; }
+.footer-links a { color: var(--gold-light); transition: var(--transition); }
+.footer-links a:hover { color: #fff; }
+
+/* Reveal Animation */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (max-width: 960px) {
+  nav { display: none; }
+  .hero-inner { grid-template-columns: 1fr; text-align: start; }
+  .hero-visual { order: -1; justify-content: flex-start; }
+  .emblem-frame { width: 130px; padding: 6px; }
+  .c1, .c2, .c3, .c4, .c5 { grid-column: span 12; grid-row: auto; min-height: 280px; }
+  .pillars { grid-template-columns: 1fr 1fr; }
+  .dest-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  header { padding: 8px 14px; top: 10px; }
+  .logo small { display: none; }
+  .langs button { padding: 4px 8px; font-size: 11.5px; }
+  section { padding: 72px 4%; }
+  .doors, .pillars, .dest-grid, .form-grid, .form-actions { grid-template-columns: 1fr; }
+  .contact-panel, .booking-card { padding: 24px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top">
+    <img src="4.jpg" alt="Two Roots Travel Georgia">
+    <span>Two Roots<small>Travel Georgia</small></span>
+  </a>
+  <nav>
+    <a href="#georgia" data-i="nav_in"></a>
+    <a href="#beyond" data-i="nav_out"></a>
+    <a href="#book" data-i="nav_book"></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="ka">ქარ</button>
+    <button type="button" data-lang="ru">РУС</button>
+    <button type="button" data-lang="ar">عربي</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge" data-i="badge"></div>
+        <h1 data-i="h1"></h1>
+        <p class="lead" data-i="lead"></p>
+        <div class="doors">
+          <a class="door" href="#georgia">
+            <h3 data-i="d1_t"></h3>
+            <span data-i="d1_d"></span>
+          </a>
+          <a class="door" href="#beyond">
+            <h3 data-i="d2_t"></h3>
+            <span data-i="d2_d"></span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="emblem-frame">
+          <img src="4.jpg" alt="Two Roots Emblem">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DISCOVER GEORGIA -->
+  <section id="georgia">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag" data-i="in_tag"></span>
+        <h2 data-i="in_h"></h2>
+        <p data-i="in_p"></p>
+      </div>
+
+      <div class="bento">
+        <article class="card c1 reveal" data-select="k_t">
+          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Kazbegi" loading="lazy" onerror="this.style.display='none'">
+          <div class="card-body">
+            <span class="card-pill" data-i="k_dur"></span>
+            <h3 data-i="k_t"></h3>
+            <p data-i="k_d"></p>
+          </div>
+        </article>
+
+        <article class="card c2 reveal" data-select="w_t">
+          <img src="file_0000000014408211b33bac4432c295f6.png" alt="Kakheti Wine" loading="lazy" onerror="this.style.display='none'">
+          <div class="card-body">
+            <span class="card-pill" data-i="w_dur"></span>
+            <h3 data-i="w_t"></h3>
+            <p data-i="w_d"></p>
+          </div>
+        </article>
+
+        <article class="card c3 reveal" data-select="r_t">
+          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Aragvi Rafting" loading="lazy" onerror="this.style.display='none'">
+          <div class="card-body">
+            <span class="card-pill" data-i="r_dur"></span>
+            <h3 data-i="r_t"></h3>
+            <p data-i="r_d"></p>
+          </div>
+        </article>
+
+        <article class="card c4 reveal" data-select="h_t">
+          <img src="file_00000000d86c8211b409cdc9969d0029.png" alt="Horseback Riding" loading="lazy" onerror="this.style.display='none'">
+          <div class="card-body">
+            <span class="card-pill" data-i="h_dur"></span>
+            <h3 data-i="h_t"></h3>
+            <p data-i="h_d"></p>
+          </div>
+        </article>
+
+        <article class="card c5 reveal" data-select="b_t">
+          <img src="file_1792875184538.png" alt="Tbilisi and Mtskheta" loading="lazy" onerror="this.style.display='none'">
+          <div class="card-body">
+            <span class="card-pill" data-i="b_dur"></span>
+            <h3 data-i="b_t"></h3>
+            <p data-i="b_d"></p>
+          </div>
+        </article>
+      </div>
+
+      <div class="pillars reveal">
+        <div class="pillar"><div class="pillar-num">01</div><strong data-i="m1_t"></strong><span data-i="m1_d"></span></div>
+        <div class="pillar"><div class="pillar-num">02</div><strong data-i="m2_t"></strong><span data-i="m2_d"></span></div>
+        <div class="pillar"><div class="pillar-num">03</div><strong data-i="m3_t"></strong><span data-i="m3_d"></span></div>
+        <div class="pillar"><div class="pillar-num">04</div><strong data-i="m4_t"></strong><span data-i="m4_d"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEYOND GEORGIA -->
+  <section class="out" id="beyond">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag" data-i="out_tag"></span>
+        <h2 data-i="out_h"></h2>
+        <p data-i="out_p"></p>
+      </div>
+
+      <div class="dest-grid" id="destList"></div>
+
+      <div class="out-note reveal" data-i="out_n"></div>
+    </div>
+  </section>
+
+  <!-- SIMPLIFIED CONTACT & BOOKING -->
+  <section id="book">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag" data-i="bk_tag"></span>
+        <h2 data-i="bk_h"></h2>
+        <p data-i="bk_p"></p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <!-- Direct Contact Card -->
+        <aside class="contact-panel">
+          <h3 data-i="dir_h"></h3>
+          <p data-i="dir_p"></p>
+
+          <div class="direct-list">
+            <div class="direct-item">
+              <a href="https://wa.me/995599426782" target="_blank" rel="noopener">
+                <small>WhatsApp / Phone</small>
+                <strong>+995 599 42 67 82</strong>
+              </a>
+              <button type="button" class="copy-btn" data-copy="+995599426782" data-i="copy"></button>
+            </div>
+
+            <div class="direct-item">
+              <a href="mailto:tworoots.travel.georgia@gmail.com">
+                <small>Email</small>
+                <strong>tworoots.travel.georgia@gmail.com</strong>
+              </a>
+              <button type="button" class="copy-btn" data-copy="tworoots.travel.georgia@gmail.com" data-i="copy"></button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Clean Quick Form -->
+        <div class="booking-card">
+          <form class="form-grid" id="form" onsubmit="return false">
+            <div class="field">
+              <label for="fName" data-i="lbl_name"></label>
+              <input id="fName" type="text" data-ph="ph_name" required>
+            </div>
+
+            <div class="field">
+              <label for="fTrip" data-i="lbl_trip"></label>
+              <select id="fTrip"></select>
+            </div>
+
+            <div class="field">
+              <label for="fDate" data-i="lbl_date"></label>
+              <input id="fDate" type="text" data-ph="ph_date">
+            </div>
+
+            <div class="field">
+              <label for="fGuests" data-i="lbl_guests"></label>
+              <input id="fGuests" type="text" data-ph="ph_guests">
+            </div>
+
+            <div class="field full">
+              <label class="companion-toggle">
+                <input type="checkbox" id="fComp">
+                <span data-i="lbl_comp"></span>
+              </label>
+            </div>
+
+            <div class="field full">
+              <label for="fNote" data-i="lbl_note"></label>
+              <textarea id="fNote" data-ph="ph_note"></textarea>
+            </div>
+
+            <div class="field full">
+              <div class="form-actions">
+                <button type="button" class="btn btn-wa" id="sendWa" data-i="btn_wa"></button>
+                <button type="button" class="btn btn-mail" id="sendMail" data-i="btn_mail"></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-i="foot"></span>
+    <div class="footer-links">
+      <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">Chargali Legacy</a>
+      <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener">Two Roots Natakhtari</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const WA = "995599426782";
+const MAIL = "tworoots.travel.georgia@gmail.com";
+
+const DEST_DATA = [
+  { key: "dub", img: "Screenshot_20261106_164300_ChatGPT.jpg" },
+  { key: "jor", img: "Screenshot_20261130_091925_ChatGPT.jpg" },
+  { key: "egy", img: "Screenshot_20261201_192622_Gallery.jpg" },
+  { key: "ken", img: "Screenshot_20261204_224628_Facebook.jpg" },
+  { key: "uga", img: "file_1792875184538.png" },
+  { key: "tan", img: "4.jpg" }
+];
+
+const IN_KEYS = ["k_t", "w_t", "r_t", "h_t", "b_t"];
+
+const T = {
+  en: {
+    badge: "Bespoke Travel & Local Expertise",
+    nav_in: "Discover Georgia", nav_out: "Beyond Georgia", nav_book: "Contact",
+    h1: "Two roots. One journey.",
+    lead: "Private travel in Georgia, and personally planned journeys from Georgia to the Middle East and Africa.",
+    d1_t: "Discover Georgia", d1_d: "Private routes with a local guide, driver and host",
+    d2_t: "Beyond Georgia", d2_d: "Dubai, Jordan, Egypt, Kenya, Uganda and Tanzania",
+    in_tag: "Inbound Expeditions",
+    in_h: "Georgia, with Georgians",
+    in_p: "Every guest is looked after only by local people, so the food, the stories and the welcome stay genuinely Georgian.",
+    k_dur: "1–2 Days", k_t: "Kazbegi & Gergeti Trinity", k_d: "Ananuri Fortress, Zhinvali Reservoir and Gergeti Trinity Church beneath Mount Kazbek.",
+    w_dur: "1–2 Days", w_t: "Kakheti & Qvevri Wine", w_d: "Sighnaghi, Telavi and family cellars, ending at an authentic Georgian supra.",
+    r_dur: "Half / Full Day", r_t: "Aragvi Rafting", r_d: "River rafting through the Aragvi gorge with local instructors and full safety gear.",
+    h_dur: "Private Ride", h_t: "Horseback in the Foothills", h_d: "Private rides across alpine meadows and highland trails, paced to your experience.",
+    b_dur: "1 Day", b_t: "Tbilisi & Mtskheta", b_d: "Old Tbilisi, sulfur baths, ancient capital Mtskheta and Jvari Monastery.",
+    m1_t: "Local guide", m1_d: "History and living stories from a specialist who calls Georgia home.",
+    m2_t: "Local driver", m2_d: "Safe, comfortable travel across mountain passes, valleys and cities.",
+    m3_t: "Local host", m3_d: "Genuine family hospitality with local hosts and traditional winemakers.",
+    m4_t: "Georgian atmosphere", m4_d: "Living tradition woven into every detail of your journey.",
+    out_tag: "International Routes",
+    out_h: "Beyond Georgia",
+    out_p: "We design each journey around your interests, pace and budget, arranged with vetted local partners in every country.",
+    dub: "Dubai, UAE", dub_d: "Modern luxury, desert dunes and Arabian hospitality.", dub_r: "Middle East",
+    jor: "Jordan", jor_d: "Petra, Wadi Rum and timeless desert heritage.", jor_r: "Middle East",
+    egy: "Egypt", egy_d: "Pharaonic monuments, the Nile and the Red Sea.", egy_r: "North Africa",
+    ken: "Kenya", ken_d: "Private safaris, wildlife and cultural encounters.", ken_r: "East Africa",
+    uga: "Uganda", uga_d: "Gorilla trekking, crater lakes and equatorial adventure.", uga_r: "East Africa",
+    tan: "Tanzania", tan_d: "Serengeti plains, Kilimanjaro and Zanzibar coast.", tan_r: "East Africa",
+    select_dest: "Select destination →",
+    out_n: "You can travel independently with full on-ground local support, or accompanied by an experienced travel representative. The choice is yours.",
+    bk_tag: "Start Your Journey",
+    bk_h: "Plan your route with us",
+    bk_p: "Fill in a few quick details and send directly via WhatsApp or email. We respond personally with a tailored itinerary.",
+    dir_h: "Direct Contact",
+    dir_p: "Prefer a direct message or call? Reach us anytime on WhatsApp or email.",
+    copy: "Copy", copied: "Copied",
+    lbl_name: "Your Name", ph_name: "Enter your name",
+    lbl_trip: "Destination / Route",
+    lbl_date: "Preferred Dates", ph_date: "e.g. May 2026 or flexible",
+    lbl_guests: "Travelers", ph_guests: "e.g. 2 adults",
+    lbl_comp: "I would like an accompanying travel representative",
+    lbl_note: "Notes or Special Interests", ph_note: "Tell us about your pace, interests, or questions...",
+    trip0: "Select a route or destination",
+    trip_in: "In Georgia", trip_out: "Beyond Georgia", trip_c: "Custom Middle East & Africa Journey",
+    btn_wa: "Send via WhatsApp", btn_mail: "Send via Email",
+    foot: "© 2026 Two Roots Travel Georgia"
+  },
+  ka: {
+    badge: "ინდივიდუალური ტურები და ადგილობრივი გამოცდილება",
+    nav_in: "აღმოაჩინე საქართველო", nav_out: "საქართველოს მიღმა", nav_book: "კონტაქტი",
+    h1: "ორი ფესვი. ერთი გზა.",
+    lead: "კერძო მოგზაურობა საქართველოში და პირადად დაგეგმილი მოგზაურობები საქართველოდან ახლო აღმოსავლეთსა და აფრიკაში.",
+    d1_t: "აღმოაჩინე საქართველო", d1_d: "კერძო მარშრუტები ადგილობრივ გიდთან, მძღოლთან და მასპინძელთან ერთად",
+    d2_t: "საქართველოს მიღმა", d2_d: "დუბაი, იორდანია, ეგვიპტე, კენია, უგანდა და ტანზანია",
+    in_tag: "მოგზაურობა საქართველოში",
+    in_h: "საქართველო ქართველებთან ერთად",
+    in_p: "სტუმრებს ემსახურებიან მხოლოდ ადგილობრივები, ამიტომ საჭმელიც, ისტორიებიც და მასპინძლობაც ნამდვილად ქართული რჩება.",
+    k_dur: "1–2 დღე", k_t: "ყაზბეგი და გერგეთის სამება", k_d: "ანანური, ჟინვალის წყალსაცავი და გერგეთის სამება მყინვარწვერის ფონზე.",
+    w_dur: "1–2 დღე", w_t: "კახეთი და ქვევრის ღვინო", w_d: "სიღნაღი, თელავი და საოჯახო მარნები, ქართული სუფრით დასასრულს.",
+    r_dur: "ნახევარი / სრული დღე", r_t: "ჯომარდობა არაგვზე", r_d: "ჯომარდობა არაგვის ხეობაში ადგილობრივ ინსტრუქტორებთან და სრული აღჭურვილობით.",
+    h_dur: "კერძო გასეირნება", h_t: "ცხენებით მთისძირში", h_d: "კერძო საცხენოსნო გასეირნება მდელოებსა და მთის ბილიკებზე, თქვენი გამოცდილების შესაბამისი ტემპით.",
+    b_dur: "1 დღე", b_t: "თბილისი და მცხეთა", b_d: "ძველი თბილისი, გოგირდის აბანოები, უძველესი მცხეთა და ჯვრის მონასტერი.",
+    m1_t: "ადგილობრივი გიდი", m1_d: "ისტორია და ამბები სპეციალისტისგან, რომელიც აქ ცხოვრობს.",
+    m2_t: "ადგილობრივი მძღოლი", m2_d: "უსაფრთხო მგზავრობა მთის გზებზე, ხეობებსა და ქალაქებში.",
+    m3_t: "ადგილობრივი მასპინძელი", m3_d: "საოჯახო სტუმართმოყვარეობა მასპინძლებისა და მეღვინეების თანხლებით.",
+    m4_t: "ქართული ატმოსფერო", m4_d: "ტრადიცია მოგზაურობის ყველა დეტალში.",
+    out_tag: "საერთაშორისო მიმართულებები",
+    out_h: "საქართველოს მიღმა",
+    out_p: "თითოეულ მოგზაურობას ვგეგმავთ თქვენი ინტერესების, ტემპისა და ბიუჯეტის მიხედვით და ვაწყობთ თითოეულ ქვეყანაში გადამოწმებულ ადგილობრივ პარტნიორებთან ერთად.",
+    dub: "დუბაი, არაბთა გაერთიანებული საამიროები", dub_d: "თანამედროვე ფუფუნება, უდაბნო და არაბული სტუმართმოყვარეობა.", dub_r: "ახლო აღმოსავლეთი",
+    jor: "იორდანია", jor_d: "პეტრა, ვადი რამი და უძველესი მემკვიდრეობა.", jor_r: "ახლო აღმოსავლეთი",
+    egy: "ეგვიპტე", egy_d: "ფარაონთა ძეგლები, ნილოსი და წითელი ზღვა.", egy_r: "ჩრდილოეთ აფრიკა",
+    ken: "კენია", ken_d: "ველურ ბუნებაში მოგზაურობა და კულტურული შეხვედრები.", ken_r: "აღმოსავლეთ აფრიკა",
+    uga: "უგანდა", uga_d: "გორილების ძიება, ტბები და თავგადასავალი.", uga_r: "აღმოსავლეთ აფრიკა",
+    tan: "ტანზანია", tan_d: "სერენგეტი, კილიმანჯარო და ზანზიბარი.", tan_r: "აღმოსავლეთ აფრიკა",
+    select_dest: "მიმართულების არჩევა →",
+    out_n: "შეგიძლიათ იმოგზაუროთ დამოუკიდებლად სრული ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად. არჩევანი თქვენია.",
+    bk_tag: "დაიწყეთ მოგზაურობა",
+    bk_h: "დაგეგმეთ მარშრუტი ჩვენთან ერთად",
+    bk_p: "შეავსეთ რამდენიმე მარტივი ველი და გაგზავნეთ პირდაპირ WhatsApp-ით ან ელფოსტით. გიპასუხებთ თქვენზე მორგებული პროგრამით.",
+    dir_h: "პირდაპირი კავშირი",
+    dir_p: "გირჩევნიათ პირდაპირ მოგვწეროთ ან დაგვირეკოთ? დაგვიკავშირდით ნებისმიერ დროს.",
+    copy: "კოპირება", copied: "დაკოპირდა",
+    lbl_name: "თქვენი სახელი", ph_name: "ჩაწერეთ სახელი",
+    lbl_trip: "მიმართულება / ტური",
+    lbl_date: "სასურველი თარიღი", ph_date: "მაგ: მაისი 2026 ან მოქნილი",
+    lbl_guests: "მოგზაურთა რაოდენობა", ph_guests: "მაგ: 2 ზრდასრული",
+    lbl_comp: "მსურს გამოცდილი თანმხლები წარმომადგენლის თანხლება",
+    lbl_note: "დამატებითი სურვილები", ph_note: "მოგვწერეთ თქვენი ინტერესების ან კითხვების შესახებ...",
+    trip0: "აირჩიეთ ტური ან ქვეყანა",
+    trip_in: "საქართველოში", trip_out: "საქართველოს მიღმა", trip_c: "ინდივიდუალური ტური ახლო აღმოსავლეთსა და აფრიკაში",
+    btn_wa: "გაგზავნა WhatsApp-ით", btn_mail: "გაგზავნა ელფოსტით",
+    foot: "© 2026 Two Roots Travel Georgia"
+  },
+  ru: {
+    badge: "Частные путешествия и местная экспертиза",
+    nav_in: "Откройте Грузию", nav_out: "За пределы Грузии", nav_book: "Контакты",
+    h1: "Два корня. Один путь.",
+    lead: "Частные путешествия по Грузии и лично спланированные поездки из Грузии на Ближний Восток и в Африку.",
+    d1_t: "Откройте Грузию", d1_d: "Частные маршруты с местным гидом, водителем и хозяином",
+    d2_t: "За пределы Грузии", d2_d: "Дубай, Иордания, Египет, Кения, Уганда и Танзания",
+    in_tag: "Маршруты по Грузии",
+    in_h: "Грузия вместе с грузинами",
+    in_p: "Гостей обслуживают только местные жители, поэтому еда, рассказы и гостеприимство остаются по-настоящему грузинскими.",
+    k_dur: "1–2 дня", k_t: "Казбеги и церковь Гергети", k_d: "Крепость Ананури, Жинвальское водохранилище и церковь Гергети на фоне Казбека.",
+    w_dur: "1–2 дня", w_t: "Кахетия и вино из квеври", w_d: "Сигнахи, Телави и семейные марани, а в конце — настоящая грузинская супра.",
+    r_dur: "Полдня / День", r_t: "Рафтинг по Арагви", r_d: "Сплав по ущелью Арагви с местными инструкторами и полным снаряжением.",
+    h_dur: "Частная прогулка", h_t: "Верхом в предгорьях", h_d: "Частные конные прогулки по лугам и горным тропам в комфортном для вас темпе.",
+    b_dur: "1 день", b_t: "Тбилиси и Мцхета", b_d: "Старый Тбилиси, серные бани, древняя Мцхета и монастырь Джвари.",
+    m1_t: "Местный гид", m1_d: "История и живые рассказы от специалиста, который живёт здесь.",
+    m2_t: "Местный водитель", m2_d: "Безопасные поездки по горным дорогам, долинам и городам.",
+    m3_t: "Местный хозяин", m3_d: "Семейное гостеприимство с хозяевами и виноделами.",
+    m4_t: "Грузинская атмосфера", m4_d: "Традиции в каждой детали путешествия.",
+    out_tag: "Международные направления",
+    out_h: "За пределы Грузии",
+    out_p: "Мы планируем каждую поездку под ваши интересы, темп и бюджет и организуем её с проверенными местными партнёрами в каждой стране.",
+    dub: "Дубай, ОАЭ", dub_d: "Современная роскошь, пустыня и арабское гостеприимство.", dub_r: "Ближний Восток",
+    jor: "Иордания", jor_d: "Петра, Вади-Рам и древнее наследие.", jor_r: "Ближний Восток",
+    egy: "Египет", egy_d: "Памятники фараонов, Нил и Красное море.", egy_r: "Северная Африка",
+    ken: "Кения", ken_d: "Сафари, дикая природа и встречи с местной культурой.", ken_r: "Восточная Африка",
+    uga: "Уганда", uga_d: "Встречи с гориллами, озёра и приключения.", uga_r: "Восточная Африка",
+    tan: "Танзания", tan_d: "Серенгети, Килиманджаро и Занзибар.", tan_r: "Восточная Африка",
+    select_dest: "Выбрать направление →",
+    out_n: "Вы можете путешествовать самостоятельно при полной местной поддержке или вместе с опытным представителем. Выбор за вами.",
+    bk_tag: "Начните путешествие",
+    bk_h: "Спланируйте маршрут с нами",
+    bk_p: "Заполните несколько простых полей и отправьте заявку в WhatsApp или на почту. Мы ответим индивидуальным маршрутом.",
+    dir_h: "Прямая связь",
+    dir_p: "Предпочитаете написать напрямую? Свяжитесь с нами в WhatsApp или по электронной почте.",
+    copy: "Копировать", copied: "Скопировано",
+    lbl_name: "Ваше имя", ph_name: "Введите ваше имя",
+    lbl_trip: "Направление / Маршрут",
+    lbl_date: "Желаемые даты", ph_date: "Напр. май 2026 или гибкие",
+    lbl_guests: "Путешественники", ph_guests: "Напр. 2 взрослых",
+    lbl_comp: "Мне нужен опытный сопровождающий представитель",
+    lbl_note: "Пожелания и интересы", ph_note: "Расскажите о ваших интересах или задайте вопрос...",
+    trip0: "Выберите маршрут или страну",
+    trip_in: "По Грузии", trip_out: "За пределы Грузии", trip_c: "Индивидуальная поездка на Ближний Восток и в Африку",
+    btn_wa: "Отправить в WhatsApp", btn_mail: "Отправить по почте",
+    foot: "© 2026 Two Roots Travel Georgia"
+  },
+  ar: {
+    badge: "سفر خاص وخبرة محلية أصيلة",
+    nav_in: "اكتشف جورجيا", nav_out: "ما وراء جورجيا", nav_book: "تواصل معنا",
+    h1: "جذران. رحلة واحدة.",
+    lead: "سفر خاص داخل جورجيا، ورحلات مخططة شخصياً من جورجيا إلى الشرق الأوسط وأفريقيا.",
+    d1_t: "اكتشف جورجيا", d1_d: "مسارات خاصة مع مرشد وسائق ومضيف محليين",
+    d2_t: "ما وراء جورجيا", d2_d: "دبي والأردن ومصر وكينيا وأوغندا وتنزانيا",
+    in_tag: "رحلات داخل جورجيا",
+    in_h: "جورجيا مع الجورجيين",
+    in_p: "يخدم الضيوف أهل البلد وحدهم، فيبقى الطعام والحكايات والاستقبال جورجياً أصيلاً.",
+    k_dur: "يوم – يومان", k_t: "كازبيغي وكنيسة غيرغيتي", k_d: "قلعة أنونوري وبحيرة جينفالي وكنيسة غيرغيتي أمام جبل كازبيك.",
+    w_dur: "يوم – يومان", w_t: "كاخيتي ونبيذ القفيفري", w_d: "سيغناغي وتيلافي والأقبية العائلية، وتُختتم بمائدة سوبرا جورجية.",
+    r_dur: "نصف يوم / يوم", r_t: "التجديف في نهر أراغفي", r_d: "تجديف في وادي أراغفي مع مرشدين محليين ومعدات أمان كاملة.",
+    h_dur: "جولة خاصة", h_t: "ركوب الخيل في السفوح", h_d: "جولات خاصة على المروج والمسارات الجبلية بوتيرة تناسب خبرتك.",
+    b_dur: "يوم واحد", b_t: "تبليسي وماتسخيتا", b_d: "تبليسي القديمة والحمامات الكبريتية وماتسخيتا ودير جفاري.",
+    m1_t: "مرشد محلي", m1_d: "تاريخ وحكايات من مختص يعيش هنا.",
+    m2_t: "سائق محلي", m2_d: "تنقل آمن على الطرق الجبلية وفي الوديان والمدن.",
+    m3_t: "مضيف محلي", m3_d: "ضيافة عائلية مع مضيفين وصناع نبيذ.",
+    m4_t: "أجواء جورجية", m4_d: "التقاليد حاضرة في كل تفصيل من الرحلة.",
+    out_tag: "وجهات دولية",
+    out_h: "ما وراء جورجيا",
+    out_p: "نخطط كل رحلة وفق اهتماماتك ووتيرتك وميزانيتك، وننظمها مع شركاء محليين موثوقين في كل بلد.",
+    dub: "دبي، الإمارات", dub_d: "فخامة عصرية وصحراء وضيافة عربية.", dub_r: "الشرق الأوسط",
+    jor: "الأردن", jor_d: "البتراء ووادي رم وتراث عريق.", jor_r: "الشرق الأوسط",
+    egy: "مصر", egy_d: "آثار الفراعنة والنيل والبحر الأحمر.", egy_r: "شمال أفريقيا",
+    ken: "كينيا", ken_d: "رحلات السفاري والحياة البرية واللقاءات الثقافية.", ken_r: "شرق أفريقيا",
+    uga: "أوغندا", uga_d: "رحلات الغوريلا والبحيرات والمغامرة.", uga_r: "شرق أفريقيا",
+    tan: "تنزانيا", tan_d: "سيرينغيتي وكليمنجارو وزنجبار.", tan_r: "شرق أفريقيا",
+    select_dest: "اختر الوجهة ←",
+    out_n: "يمكنك السفر باستقلالية مع دعم محلي كامل، أو برفقة ممثل سفر ذي خبرة. القرار لك.",
+    bk_tag: "ابدأ رحلتك",
+    bk_h: "خطط مسارك معنا",
+    bk_p: "أدخل تفاصيل بسيطة وأرسل طلبك مباشرة عبر واتساب أو البريد الإلكتروني، وسنرد عليك بمسار مخصص.",
+    dir_h: "تواصل مباشر",
+    dir_p: "تفضل المراسلة المباشرة؟ تواصل معنا في أي وقت عبر واتساب أو البريد الإلكتروني.",
+    copy: "نسخ", copied: "تم النسخ",
+    lbl_name: "الاسم الكامل", ph_name: "أدخل اسمك",
+    lbl_trip: "الوجهة / المسار",
+    lbl_date: "التواريخ المفضلة", ph_date: "مثال: مايو 2026 أو مرن",
+    lbl_guests: "عدد المسافرين", ph_guests: "مثال: شخصان بالغان",
+    lbl_comp: "أرغب بمرافقة ممثل سفر ذي خبرة",
+    lbl_note: "ملاحظات أو اهتمامات خاصة", ph_note: "أخبرنا عن اهتماماتك أو أسئلتك...",
+    trip0: "اختر مساراً أو وجهة",
+    trip_in: "داخل جورجيا", trip_out: "ما وراء جورجيا", trip_c: "رحلة مخصصة إلى الشرق الأوسط وأفريقيا",
+    btn_wa: "إرسال عبر واتساب", btn_mail: "إرسال عبر البريد",
+    foot: "© 2026 Two Roots Travel Georgia"
+  }
+};
+
+let lang = "en";
+
+function selectTripAndScroll(val) {
+  const sel = document.getElementById("fTrip");
+  if (sel) sel.value = val;
+  document.getElementById("book").scrollIntoView({ behavior: "smooth" });
+}
+
+function setLang(l) {
+  lang = T[l] ? l : "en";
+  const d = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-i]").forEach(e => {
+    if (d[e.dataset.i] !== undefined) e.textContent = d[e.dataset.i];
+  });
+  document.querySelectorAll("[data-ph]").forEach(e => {
+    if (d[e.dataset.ph] !== undefined) e.placeholder = d[e.dataset.ph];
+  });
+  document.querySelectorAll(".langs button").forEach(b => {
+    b.setAttribute("aria-pressed", b.dataset.lang === lang);
+  });
+
+  // Render Outbound Destinations
+  document.getElementById("destList").innerHTML = DEST_DATA.map(item => {
+    const k = item.key;
+    return `
+      <article class="dest-card" onclick="selectTripAndScroll('${k}')">
+        <img src="${item.img}" alt="${d[k]}" loading="lazy" onerror="this.style.display='none'">
+        <div class="dest-top"><span class="dest-region">${d[k + "_r"]}</span></div>
+        <div class="dest-bot">
+          <h3>${d[k]}</h3>
+          <p>${d[k + "_d"]}</p>
+          <span class="dest-cta">${d.select_dest}</span>
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  // Populate Select
+  const sel = document.getElementById("fTrip");
+  const cur = sel.value;
+  sel.innerHTML = `<option value="" disabled selected>${d.trip0}</option>` +
+    `<optgroup label="${d.trip_in}">${IN_KEYS.map(k => `<option value="${k}">${d[k]}</option>`).join("")}</optgroup>` +
+    `<optgroup label="${d.trip_out}">${DEST_DATA.map(x => `<option value="${x.key}">${d[x.key]}</option>`).join("")}<option value="custom">${d.trip_c}</option></optgroup>`;
+  if (cur) sel.value = cur;
+
+  try { localStorage.setItem("tr_lang", lang); } catch (_) {}
+}
+
+// Card click to pre-select Georgia tour
+document.querySelectorAll("[data-select]").forEach(card => {
+  card.addEventListener("click", () => selectTripAndScroll(card.dataset.select));
+});
+
+// Language switchers
+document.querySelectorAll(".langs button").forEach(b => {
+  b.addEventListener("click", () => setLang(b.dataset.lang));
+});
+
+// Copy buttons
+document.querySelectorAll(".copy-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    navigator.clipboard?.writeText(btn.dataset.copy);
+    const orig = btn.textContent;
+    btn.textContent = T[lang].copied;
+    setTimeout(() => btn.textContent = T[lang].copy, 1800);
+  });
+});
+
+// Build clean message
+function buildMessage() {
+  const g = id => document.getElementById(id).value.trim();
+  const sel = document.getElementById("fTrip");
+  const trip = sel.value ? sel.options[sel.selectedIndex].text : "";
+  const comp = document.getElementById("fComp").checked ? "Yes (Accompanying representative requested)" : "";
+
+  return [
+    "Two Roots Travel Georgia — Inquiry",
+    g("fName") && "Name: " + g("fName"),
+    trip && "Destination: " + trip,
+    g("fDate") && "Dates: " + g("fDate"),
+    g("fGuests") && "Travelers: " + g("fGuests"),
+    comp && "Representative: " + comp,
+    g("fNote") && "Notes: " + g("fNote")
+  ].filter(Boolean).join("\n");
+}
+
+document.getElementById("sendWa").addEventListener("click", () => {
+  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(buildMessage()), "_blank", "noopener");
+});
+
+document.getElementById("sendMail").addEventListener("click", () => {
+  const sel = document.getElementById("fTrip");
+  const subject = "Two Roots Travel Georgia" + (sel.value ? " — " + sel.options[sel.selectedIndex].text : "");
+  location.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(buildMessage());
+});
+
+// Scroll Reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add("in");
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+// Init
+let startLang = "en";
+try { startLang = localStorage.getItem("tr_lang") || "en"; } catch (_) {}
+setLang(startLang);
+</script>
+</body>
+  </html>
