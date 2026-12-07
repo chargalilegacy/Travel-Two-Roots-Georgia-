@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ka" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two Roots Travel Georgia</title>
-<meta name="description" content="Private journeys across Georgia and personally curated voyages to the Middle East and exotic Africa.">
+<meta name="description" content="კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.">
 <meta name="theme-color" content="#142625">
-<link rel="icon" href="1000034499.jpg">
+<link rel="icon" href="4.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
@@ -18,11 +18,11 @@
   --card: #ffffff;
   --gold: #c5a467;
   --gold-lt: #e3ca9b;
-  --line: rgba(197, 164, 103, 0.24);
+  --line: rgba(197, 164, 103, 0.25);
   --ink: #152322;
   --mute: #536563;
   --light: #f6f8f7;
-  --light-mute: rgba(246, 248, 247, 0.74);
+  --light-mute: rgba(246, 248, 247, 0.75);
   --serif: 'Noto Serif Georgian', Georgia, serif;
   --sans: 'Noto Sans Georgian', system-ui, -apple-system, sans-serif;
   --r: 16px;
@@ -60,7 +60,7 @@ header {
   justify-content: space-between;
   gap: 16px;
   padding: 9px 20px;
-  background: rgba(16, 31, 30, 0.82);
+  background: rgba(16, 31, 30, 0.84);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--line);
@@ -92,7 +92,7 @@ header {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-nav { display: flex; gap: 26px; font-size: 14.5px; font-weight: 500; color: rgba(255, 255, 255, 0.86); }
+nav { display: flex; gap: 26px; font-size: 14.5px; font-weight: 500; color: rgba(255, 255, 255, 0.88); }
 nav a:hover { color: var(--gold-lt); }
 
 .langs {
@@ -104,22 +104,42 @@ nav a:hover { color: var(--gold-lt); }
   padding: 3px;
 }
 .langs button {
-  background: none; border: 0; color: rgba(255, 255, 255, 0.78);
+  background: none; border: 0; color: rgba(255, 255, 255, 0.8);
   font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 100px;
   cursor: pointer; transition: var(--tr);
 }
 .langs button[aria-pressed=true] { background: var(--gold); color: var(--bg); }
 
-/* Hero */
+/* Hero with Banner (#3) & Emblem (#2) */
 .hero {
+  position: relative;
   min-height: 100svh;
   display: flex;
   align-items: center;
   padding: 125px 4% 76px;
-  background: radial-gradient(circle at 82% 38%, rgba(36, 72, 70, 0.62) 0%, var(--bg) 70%);
+  background: var(--bg);
   color: var(--light);
+  overflow: hidden;
+}
+.hero-banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.24;
+  pointer-events: none;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 75% 40%, rgba(23, 43, 42, 0.45) 0%, rgba(16, 31, 30, 0.94) 75%);
+  pointer-events: none;
 }
 .hero-inner {
+  position: relative;
+  z-index: 2;
   width: min(1240px, 100%);
   margin: 0 auto;
   display: grid;
@@ -131,7 +151,7 @@ nav a:hover { color: var(--gold-lt); }
   display: inline-block;
   padding: 5px 14px;
   border-radius: 100px;
-  background: rgba(197, 164, 103, 0.12);
+  background: rgba(197, 164, 103, 0.14);
   border: 1px solid var(--line);
   color: var(--gold-lt);
   font-size: 12px;
@@ -163,12 +183,12 @@ nav a:hover { color: var(--gold-lt); }
 .door {
   padding: 20px 22px;
   border-radius: var(--r);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--line);
   transition: var(--tr);
 }
 .door:hover {
-  background: rgba(197, 164, 103, 0.14);
+  background: rgba(197, 164, 103, 0.15);
   border-color: var(--gold);
   transform: translateY(-3px);
 }
@@ -184,17 +204,14 @@ nav a:hover { color: var(--gold-lt); }
 [dir=rtl] .door h3::after { content: "←"; }
 .door span { font-size: 13.5px; color: var(--light-mute); display: block; }
 
-.hero-emblem {
-  display: flex;
-  justify-content: center;
-}
+.hero-emblem { display: flex; justify-content: center; }
 .emblem-circle {
-  width: min(390px, 78vw);
+  width: min(370px, 76vw);
   aspect-ratio: 1;
   border-radius: 50%;
   padding: 12px;
   border: 1px solid var(--line);
-  background: radial-gradient(circle, rgba(197, 164, 103, 0.14) 0%, transparent 72%);
+  background: radial-gradient(circle, rgba(197, 164, 103, 0.16) 0%, transparent 72%);
   box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
 }
 .emblem-circle img {
@@ -207,7 +224,7 @@ nav a:hover { color: var(--gold-lt); }
 /* Sections */
 section { padding: 96px 4%; }
 .wrap { max-width: 1240px; margin: 0 auto; }
-.sec-head { max-width: 700px; margin-bottom: 48px; }
+.sec-head { max-width: 720px; margin-bottom: 48px; }
 .sec-tag {
   display: inline-block;
   font-size: 12px;
@@ -225,19 +242,19 @@ section { padding: 96px 4%; }
 }
 .sec-head p { font-size: 17px; color: var(--mute); }
 
-/* Tours Grid */
-.tours-grid {
+/* Cards Grid */
+.cards-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-.tour-card {
+.route-card {
   position: relative;
   border-radius: var(--r);
   overflow: hidden;
   background: var(--surface);
   color: #fff;
-  min-height: 330px;
+  min-height: 325px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -246,8 +263,8 @@ section { padding: 96px 4%; }
   box-shadow: 0 12px 28px rgba(16, 31, 30, 0.08);
   transition: var(--tr);
 }
-.tour-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(16, 31, 30, 0.16); }
-.tour-card img {
+.route-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(16, 31, 30, 0.16); }
+.route-card img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -255,15 +272,15 @@ section { padding: 96px 4%; }
   object-fit: cover;
   transition: transform 0.75s ease;
 }
-.tour-card:hover img { transform: scale(1.05); }
-.tour-card::after {
+.route-card:hover img { transform: scale(1.05); }
+.route-card::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(16, 31, 30, 0.08) 25%, rgba(16, 31, 30, 0.94) 100%);
+  background: linear-gradient(180deg, rgba(16, 31, 30, 0.08) 22%, rgba(16, 31, 30, 0.94) 100%);
 }
-.tour-body { position: relative; z-index: 2; }
-.tour-badge {
+.route-body { position: relative; z-index: 2; }
+.route-badge {
   display: inline-block;
   padding: 4px 11px;
   border-radius: 100px;
@@ -275,8 +292,8 @@ section { padding: 96px 4%; }
   font-weight: 600;
   margin-bottom: 10px;
 }
-.tour-card h3 { font-family: var(--serif); font-size: 22px; margin-bottom: 7px; }
-.tour-card p { font-size: 14px; color: rgba(255, 255, 255, 0.84); margin-bottom: 12px; }
+.route-card h3 { font-family: var(--serif); font-size: 21px; margin-bottom: 7px; }
+.route-card p { font-size: 14px; color: rgba(255, 255, 255, 0.85); margin-bottom: 12px; }
 .read-more {
   display: inline-flex;
   align-items: center;
@@ -332,17 +349,17 @@ section { padding: 96px 4%; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.35;
+  opacity: 0.36;
   transition: var(--tr);
 }
 .dest-card::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(16, 31, 30, 0.35) 0%, rgba(16, 31, 30, 0.94) 100%);
+  background: linear-gradient(180deg, rgba(16, 31, 30, 0.32) 0%, rgba(16, 31, 30, 0.94) 100%);
 }
 .dest-card:hover { border-color: var(--gold); transform: translateY(-4px); }
-.dest-card:hover img { opacity: 0.55; transform: scale(1.04); }
+.dest-card:hover img { opacity: 0.56; transform: scale(1.04); }
 .dest-top, .dest-bot { position: relative; z-index: 2; }
 .dest-region {
   display: inline-block;
@@ -356,7 +373,7 @@ section { padding: 96px 4%; }
   border-radius: 100px;
   border: 1px solid var(--line);
 }
-.dest-bot h3 { font-family: var(--serif); font-size: 24px; color: #fff; margin-bottom: 5px; }
+.dest-bot h3 { font-family: var(--serif); font-size: 23px; color: #fff; margin-bottom: 5px; }
 .dest-bot p { font-size: 14px; color: var(--light-mute); margin-bottom: 12px; }
 
 .out-note {
@@ -465,12 +482,12 @@ section { padding: 96px 4%; }
 .btn-sec { background: transparent; color: var(--ink); border-color: rgba(21, 35, 34, 0.25); }
 .btn-sec:hover { background: var(--surface); color: #fff; border-color: var(--surface); }
 
-/* Detail Modal (Opens when user wants to read more) */
+/* Detail Modal */
 .modal-backdrop {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: rgba(10, 20, 19, 0.75);
+  background: rgba(10, 20, 19, 0.76);
   backdrop-filter: blur(8px);
   display: none;
   align-items: center;
@@ -490,7 +507,7 @@ section { padding: 96px 4%; }
 }
 .modal-hero {
   width: 100%;
-  height: 240px;
+  height: 245px;
   object-fit: cover;
   background: var(--surface);
 }
@@ -503,7 +520,7 @@ section { padding: 96px 4%; }
   letter-spacing: 0.08em;
   margin-bottom: 6px;
 }
-.modal-card h3 { font-family: var(--serif); font-size: 26px; margin-bottom: 12px; color: var(--ink); }
+.modal-card h3 { font-family: var(--serif); font-size: 25px; margin-bottom: 12px; color: var(--ink); }
 .modal-card p { font-size: 15.5px; color: var(--mute); line-height: 1.75; margin-bottom: 24px; }
 .modal-close {
   position: absolute;
@@ -536,13 +553,13 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
   .hero-inner { grid-template-columns: 1fr; }
   .hero-emblem { order: -1; justify-content: flex-start; }
   .emblem-circle { width: 120px; padding: 5px; }
-  .tours-grid, .dest-grid { grid-template-columns: 1fr 1fr; }
+  .cards-grid, .dest-grid { grid-template-columns: 1fr 1fr; }
   .pillars { grid-template-columns: 1fr 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .logo small { display: none; }
-  .tours-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors { grid-template-columns: 1fr; }
+  .cards-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors { grid-template-columns: 1fr; }
   .contact-box, .form-box, .modal-body { padding: 22px; }
 }
 </style>
@@ -551,7 +568,8 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
 
 <header>
   <a class="logo" href="#top">
-    <img src="1000034499.jpg" alt="Two Roots Logo" onerror="this.src='4.jpg'">
+    <!-- #2 ლოგო -->
+    <img src="4.jpg" alt="Two Roots Logo">
     <span>Two Roots<small>Travel Georgia</small></span>
   </a>
   <nav>
@@ -560,16 +578,17 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
     <a href="#book" data-i="nav_book"></a>
   </nav>
   <div class="langs" role="group" aria-label="Language">
-    <button type="button" data-lang="en">EN</button>
     <button type="button" data-lang="ka">ქარ</button>
+    <button type="button" data-lang="en">EN</button>
     <button type="button" data-lang="ru">РУС</button>
     <button type="button" data-lang="ar">عربي</button>
   </div>
 </header>
 
 <main id="top">
-  <!-- HERO -->
+  <!-- HERO (#3 ბანერი + #2 ლოგო) -->
   <div class="hero">
+    <img class="hero-banner-bg" src="file_0000000014408211b33bac4432c295f6.png" alt="Two Roots Banner" onerror="this.style.display='none'">
     <div class="hero-inner">
       <div>
         <div class="kicker" data-i="kicker"></div>
@@ -588,13 +607,13 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
       </div>
       <div class="hero-emblem">
         <div class="emblem-circle">
-          <img src="1000034499.jpg" alt="Two Roots Emblem" onerror="this.src='4.jpg'">
+          <img src="4.jpg" alt="Two Roots Emblem">
         </div>
       </div>
     </div>
   </div>
 
-  <!-- GEORGIA TOURS -->
+  <!-- GEORGIA ROUTES -->
   <section id="georgia">
     <div class="wrap">
       <div class="sec-head">
@@ -603,7 +622,7 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
         <p data-i="in_p"></p>
       </div>
 
-      <div class="tours-grid" id="georgiaGrid"></div>
+      <div class="cards-grid" id="georgiaGrid"></div>
 
       <div class="pillars">
         <div class="pillar"><strong data-i="m1_t"></strong><span data-i="m1_d"></span></div>
@@ -614,7 +633,7 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
     </div>
   </section>
 
-  <!-- BEYOND GEORGIA (MIDDLE EAST & EXOTIC AFRICA) -->
+  <!-- MIDDLE EAST & EXOTIC AFRICA -->
   <section class="out" id="beyond">
     <div class="wrap">
       <div class="sec-head">
@@ -629,7 +648,7 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
     </div>
   </section>
 
-  <!-- CONTACT & SIMPLE INQUIRY FORM -->
+  <!-- CONTACT & FORM -->
   <section id="book">
     <div class="wrap">
       <div class="sec-head">
@@ -707,7 +726,7 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
   </section>
 </main>
 
-<!-- DETAIL MODAL (Reads full info without forcing form jump) -->
+<!-- DETAIL MODAL -->
 <div class="modal-backdrop" id="detailModal" aria-hidden="true">
   <div class="modal-card" role="dialog" aria-modal="true">
     <button type="button" class="modal-close" id="closeModal" aria-label="Close">×</button>
@@ -738,315 +757,323 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
 const WA = "995599426782";
 const MAIL = "tworoots.travel.georgia@gmail.com";
 
-/* Map Georgia tours cleanly to uploaded visuals */
-const GEORGIA_TOURS = [
-  { key: "psh", img: "file_0000000063d4821195e5cd40c747a1d5.png" },
-  { key: "kaz", img: "file_1792875184538.png" },
-  { key: "kak", img: "file_00000000d518820e9dc464b24bda4ee4.png" },
-  { key: "raf", img: "file_0000000014408211b33bac4432c295f6.png" },
-  { key: "hrs", img: "file_00000000d86c8211b409cdc9969d0029.png" },
-  { key: "tbl", img: "4.jpg" }
+/*
+  სიის მიხედვით განაწილება რეპოზიტორიის ამჟამინდელ ფაილებზე:
+  4.jpg -> ლოგო
+  file_0000000014408211b33bac4432c295f6.png -> ბანერი / სტუმრის დახვედრა
+  file_0000000063d4821195e5cd40c747a1d5.png -> ჩარგალი / ვაჟა-ფშაველა
+  file_00000000d518820e9dc464b24bda4ee4.png -> ყაზბეთი / სუფრა
+  file_00000000d86c8211b409cdc9969d0029.png -> ცხენებით მთაში / ჯომარდობა
+  Screenshot_20261106_164300_ChatGPT.jpg..Screenshot_20261204_224628_Facebook.jpg -> საერთაშორისო მიმართულებები
+*/
+const GEORGIA_ROUTES = [
+  { key: "psh", img: "file_0000000063d4821195e5cd40c747a1d5.png" }, // ჩარგალი და ვაჟა-ფშაველა
+  { key: "kaz", img: "file_00000000d518820e9dc464b24bda4ee4.png" }, // ყაზბეგი / მთა
+  { key: "hrs", img: "file_00000000d86c8211b409cdc9969d0029.png" }, // ცხენებით მთაში
+  { key: "raf", img: "file_00000000d86c8211b409cdc9969d0029.png" }, // ჯომარდობა
+  { key: "hos", img: "file_0000000014408211b33bac4432c295f6.png" }, // სტუმრის დახვედრა და სუფრა
+  { key: "shat", img: "Screenshot_20261201_192622_Gallery.jpg" }  // მაღალმთიანი ხედები და მიმოსვლა
 ];
 
-const DEST_LIST = [
-  { key: "dub", img: "Screenshot_20261106_164300_ChatGPT.jpg" },
-  { key: "jor", img: "Screenshot_20261130_091925_ChatGPT.jpg" },
+const OUT_DESTS = [
+  { key: "ken", img: "Screenshot_20261106_164300_ChatGPT.jpg" },
+  { key: "uga", img: "Screenshot_20261130_091925_ChatGPT.jpg" },
+  { key: "tan", img: "Screenshot_20261204_224628_Facebook.jpg" },
   { key: "egy", img: "Screenshot_20261201_192622_Gallery.jpg" },
-  { key: "ken", img: "Screenshot_20261204_224628_Facebook.jpg" },
-  { key: "uga", img: "file_00000000d86c8211b409cdc9969d0029.png" },
-  { key: "tan", img: "file_0000000063d4821195e5cd40c747a1d5.png" }
+  { key: "dub", img: "Screenshot_20261106_164300_ChatGPT.jpg" },
+  { key: "jor", img: "Screenshot_20261130_091925_ChatGPT.jpg" }
 ];
 
 const T = {
   ka: {
-    kicker: "კერძო მოგზაურობები და ინდივიდუალური მარშრუტები",
-    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და აფრიკა", nav_book: "კონტაქტი",
+    kicker: "კერძო მოგზაურობები და პირადი მარშრუტები",
+    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_book: "კონტაქტი",
     h1: "ორი ფესვი. ერთი გზა.",
     lead: "კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.",
-    d1_t: "მოგზაურობა საქართველოში", d1_d: "მთა, ღვინო, ისტორია და მასპინძლობა",
-    d2_t: "ახლო აღმოსავლეთი და აფრიკა", d2_d: "დუბაი, იორდანია, ეგვიპტე, კენია, უგანდა და ტანზანია",
-    in_tag: "შიდა მარშრუტები",
-    in_h: "საქართველო — თავისი ნამდვილი რიტმით",
-    in_p: "თითოეული მარშრუტი იქმნება ადგილობრივი გამოცდილებით, მშვიდ ტემპში და იმ ატმოსფეროთი, რომელიც საქართველოს გამორჩეულს ხდის. დააჭირეთ ბარათს ვრცელი აღწერის წასაკითხად.",
+    d1_t: "მოგზაურობა საქართველოში", d1_d: "მთა, ხეობები, ჩარგალი და ადგილობრივი გამოცდილება",
+    d2_t: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", d2_d: "კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი და იორდანია",
+    in_tag: "საქართველო",
+    in_h: "მარშრუტები საქართველოში",
+    in_p: "დააჭირეთ ბარათს დეტალური აღწერის სანახავად. დაჯავშნაზე მხოლოდ მას შემდეგ გადახვალთ, რაც ინფორმაციას გაეცნობით.",
 
-    psh_m: "1–2 დღე · კულტურა და ბუნება",
-    psh_t: "ფშავ-ხევსურეთი: ჩარგალი და ვაჟა-ფშაველა",
-    psh_d: "მოგზაურობა ფშავ-ხევსურეთის მაღალმთიანეთში, ჩარგალში — ვაჟა-ფშაველას სახლ-მუზეუმის მონახულება, პოეტის სამყაროსა და მთის ბუნების სიღრმისეული გაცნობა, ხევსურული კოშკებისა და ხეობების ხედები.",
+    psh_m: "ჩარგალი · ფშავ-ხევსურეთი",
+    psh_t: "ჩარგალი და ვაჟა-ფშაველას ბუნება და შემოქმედება",
+    psh_d: "მოგზაურობა ჩარგალში, ვაჟა-ფშაველას სახლ-მუზეუმის მონახულება, პოეტის სამყაროსა და მთის ბუნების გაცნობა, ფშავ-ხევსურეთის ხეობებისა და კულტურული გარემოს აღმოჩენა.",
 
-    kaz_m: "1–2 დღე · მაღალმთიანეთი",
-    kaz_t: "ყაზბეგი და გერგეთის სამება",
-    kaz_d: "გზა მთისკენ, ალპური ხედები და გერგეთის სამება მყინვარწვერის ფონზე — მშვიდი და შთამბეჭდავი მარშრუტი ბუნების მოყვარულთათვის.",
+    kaz_m: "მაღალმთიანეთი",
+    kaz_t: "ყაზბეგის ხედები და მთის მარშრუტები",
+    kaz_d: "პანორამული ხედები მთიდან, სუფთა ჰაერი და მშვიდი გადაადგილება მაღალმთიან მარშრუტებზე.",
 
-    kak_m: "1–2 დღე · მეღვინეობა და სუფრა",
-    kak_t: "კახეთი და ქვევრის ღვინო",
-    kak_d: "ისტორიული ქალაქები, საოჯახო მარნები, ქვევრის ტრადიციული დაყენების წესი და ტრადიციული ქართული მასპინძლობა.",
-
-    raf_m: "ნახევარი / სრული დღე · აქტიური სპორტი",
-    raf_t: "ჯომარდობა არაგვზე",
-    raf_d: "დინამიკური საწყლოსნო თავგადასავალი არაგვის ხეობაში გამოცდილი ინსტრუქტორებისა და სრული უსაფრთხოების აღჭურვილობის თანხლებით.",
-
-    hrs_m: "კერძო გასეირნება · მთის ბილიკები",
+    hrs_m: "მთის ბილიკები",
     hrs_t: "ცხენებით გასეირნება მთაში",
-    hrs_d: "ინდივიდუალური საცხენოსნო მარშრუტი მთის მდელოებსა და ბილიკებზე, სტუმრის გამოცდილებასა და სასურველ ტემპზე მორგებული.",
+    hrs_d: "კერძო საცხენოსნო გასეირნება მთის ბილიკებსა და მდელოებზე, სტუმრის გამოცდილებასა და სასურველ ტემპზე მორგებული.",
 
-    tbl_m: "1 დღე · ქალაქი და ისტორია",
-    tbl_t: "თბილისი და მცხეთა",
-    tbl_d: "ძველი თბილისის ქუჩები, ისტორიული კოლორიტი, ძველი დედაქალაქი მცხეთა და ჯვრის მონასტერი ერთ დღიან კომფორტულ მარშრუტში.",
+    raf_m: "მდინარე და ხეობა",
+    raf_t: "ჯომარდობა",
+    raf_d: "აქტიური დაშვება მდინარეზე გამოცდილი ინსტრუქტორებისა და უსაფრთხოების წესების სრული დაცვით.",
 
-    m1_t: "ადგილობრივი მეგზური", m1_d: "მარშრუტის ისტორიული და კულტურული კონტექსტი ადგილზე მცხოვრები სპეციალისტისგან.",
-    m2_t: "გამოცდილი მძღოლი", m2_d: "მშვიდი და უსაფრთხო გადაადგილება მთის გზებსა და ქალაქებში.",
-    m3_t: "ოჯახური მასპინძლობა", m3_d: "გულწრფელი დახვედრა ადგილობრივ ოჯახებსა და მარნებში.",
-    m4_t: "გააზრებული ტემპი", m4_d: "ზედმეტი აჩქარების გარეშე — თითოეული გაჩერება შინაარსიანია.",
+    hos_m: "დახვედრა და სუფრა",
+    hos_t: "სტუმრის დახვედრა და ტრადიციული სუფრა",
+    hos_d: "გულთბილი დახვედრა, ადგილობრივი კერძები, ტრადიციული სუფრა და მშვიდი მასპინძლობა.",
+
+    shat_m: "გზები და გადაფრენები",
+    shat_t: "მთის ხედები და მიმოსვლის მარშრუტები",
+    shat_d: "გააზრებული ლოგისტიკა და მარშრუტების დაგეგმვა — მათ შორის მაღალმთიანი მიმართულებებისა და გადაადგილების წერტილების გათვალისწინებით.",
+
+    m1_t: "ადგილობრივი მეგზური", m1_d: "მარშრუტის ისტორიული და კულტურული კონტექსტი.",
+    m2_t: "გამოცდილი მძღოლი", m2_d: "უსაფრთხო და მშვიდი მგზავრობა მთის გზებზე.",
+    m3_t: "დახვედრა და მასპინძლობა", m3_d: "ყურადღებიანი დახვედრა ჩამოსვლის პირველივე წუთიდან.",
+    m4_t: "პირადი დაგეგმვა", m4_d: "მარშრუტი ერგება თქვენს ტემპსა და ინტერესებს.",
 
     out_tag: "საერთაშორისო მიმართულებები",
     out_h: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა",
-    out_p: "თითოეულ მოგზაურობას ვგეგმავთ თქვენი ინტერესების, რიტმისა და ბიუჯეტის მიხედვით — გადამოწმებულ ადგილობრივ პარტნიორებთან ერთად.",
+    out_p: "პირადად დაგეგმილი მარშრუტები — დამოუკიდებლად ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
 
-    dub: "დუბაი, არაბთა გაერთიანებული საამიროები", dub_d: "თანამედროვე არქიტექტურა, უდაბნოს საღამოები და აღმოსავლური კომფორტი.", dub_r: "ახლო აღმოსავლეთი",
-    jor: "იორდანია", jor_d: "პეტრა, ვადი რამის უდაბნო და უძველესი ისტორიული ძეგლები.", jor_r: "ახლო აღმოსავლეთი",
-    egy: "ეგვიპტე", egy_d: "ფარაონთა მემკვიდრეობა, ნილოსი და წითელი ზღვის სანაპირო.", egy_r: "ეგზოტიკური აფრიკა",
-    ken: "კენია", ken_d: "კლასიკური საფარი, ველური ბუნება და ეგზოტიკური პეიზაჟები.", ken_r: "ეგზოტიკური აფრიკა",
-    uga: "უგანდა", uga_d: "მთის გორილების სამყარო, ტბები და ხელუხლებელი ბუნება.", ken_r: "ეგზოტიკური აფრიკა", uga_r: "ეგზოტიკური აფრიკა",
-    tan: "ტანზანია", tan_d: "სერენგეტი, კილიმანჯაროს სიახლოვე და ზანზიბარის ოკეანე.", tan_r: "ეგზოტიკური აფრიკა",
+    ken: "კენია", ken_d: "საფარი, ველური ბუნება და ეგზოტიკური აფრიკული მარშრუტები.", ken_r: "ეგზოტიკური აფრიკა",
+    uga: "უგანდა", uga_d: "ბუნებრივი პეიზაჟები, ტბები და თავგადასავლების მარშრუტები.", uga_r: "ეგზოტიკური აფრიკა",
+    tan: "ტანზანია", tan_d: "სავანა, ველური ბუნება და სანაპირო დასვენება.", tan_r: "ეგზოტიკური აფრიკა",
+    egy: "ეგვიპტე", egy_d: "ძველი ისტორიული ძეგლები, ნილოსი და წითელი ზღვა.", egy_r: "ეგზოტიკური აფრიკა",
+    dub: "დუბაი", dub_d: "თანამედროვე ქალაქი, უდაბნო და კომფორტული დასვენება.", dub_r: "ახლო აღმოსავლეთი",
+    jor: "იორდანია", jor_d: "უდაბნო, ისტორიული ძეგლები და მშვიდი აღმოსავლური გარემო.", jor_r: "ახლო აღმოსავლეთი",
 
-    out_more: "ვრცლად →",
-    out_n: "შეგიძლიათ იმოგზაუროთ დამოუკიდებლად სრული ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
+    out_more: "ინფორმაციის ნახვა →",
+    out_n: "შეგიძლიათ იმოგზაუროთ ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
 
     bk_tag: "დაჯავშნა და კონტაქტი",
-    bk_h: "მოგვწერეთ სასურველი მარშრუტი",
-    bk_p: "შეავსეთ მარტივი ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
+    bk_h: "მოგვწერეთ",
+    bk_p: "შეავსეთ მოკლე ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
     dir_h: "პირდაპირი კონტაქტი",
     dir_p: "დაგვიკავშირდით პირდაპირ WhatsApp-ზე, ტელეფონით ან ელფოსტით.",
     copy: "კოპირება", copied: "დაკოპირდა",
     lbl_name: "სახელი", ph_name: "თქვენი სახელი",
-    lbl_trip: "მიმართულება",
-    lbl_date: "თარიღები", ph_date: "მაგ: ივნისი 2026 ან მოქნილი",
+    lbl_trip: "მარშრუტი / მიმართულება",
+    lbl_date: "თარიღები", ph_date: "მაგ: ივლისი 2026 ან მოქნილი",
     lbl_guests: "სტუმრები", ph_guests: "მაგ: 2 სტუმარი",
     lbl_comp: "მსურს თანმხლები წარმომადგენელი",
-    lbl_note: "დამატებითი ინფორმაცია", ph_note: "მოგვწერეთ სურვილები ან კითხვები...",
-    trip0: "აირჩიეთ მიმართულება",
+    lbl_note: "დამატებითი ინფორმაცია", ph_note: "თქვენი სურვილები ან კითხვები...",
+    trip0: "აირჩიეთ მარშრუტი",
     trip_in: "საქართველო", trip_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", trip_c: "ინდივიდუალური მარშრუტი",
     btn_wa: "გაგზავნა WhatsApp-ით", btn_mail: "გაგზავნა ელფოსტით",
-    m_book: "ამ მარშრუტის დაჯავშნა", m_close: "დახურვა",
+    m_book: "დაჯავშნაზე გადასვლა", m_close: "დახურვა",
     foot: "© 2026 Two Roots Travel Georgia"
   },
 
   en: {
     kicker: "Private Journeys & Personal Itineraries",
-    nav_in: "Georgia", nav_out: "Middle East & Africa", nav_book: "Contact",
+    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_book: "Contact",
     h1: "Two roots. One journey.",
     lead: "Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa.",
-    d1_t: "Travel in Georgia", d1_d: "Highlands, wine, heritage and warm hospitality",
-    d2_t: "Middle East & Exotic Africa", d2_d: "Dubai, Jordan, Egypt, Kenya, Uganda and Tanzania",
-    in_tag: "In Georgia",
-    in_h: "Georgia, in its true rhythm",
-    in_p: "Every itinerary is crafted around local knowledge, unhurried pacing and authentic atmosphere. Click any card to read full details first.",
+    d1_t: "Travel in Georgia", d1_d: "Mountains, valleys, Chargali & local experience",
+    d2_t: "Middle East & Exotic Africa", d2_d: "Kenya, Uganda, Tanzania, Egypt, Dubai & Jordan",
+    in_tag: "Georgia",
+    in_h: "Routes Across Georgia",
+    in_p: "Click any card to read full details first. You only move to the booking form when you choose to proceed.",
 
-    psh_m: "1–2 Days · Heritage & Nature",
-    psh_t: "Pshav-Khevsureti: Chargali & Vazha-Pshavela",
-    psh_d: "Journey into Pshav-Khevsureti and Chargali to visit Vazha-Pshavela's house museum, explore the poet's world and mountain inspiration, and take in highland valleys and stone towers.",
+    psh_m: "Chargali · Pshav-Khevsureti",
+    psh_t: "Chargali: Vazha-Pshavela's Nature & Works",
+    psh_d: "Visit Chargali and Vazha-Pshavela's house museum, explore the poet's world and mountain nature, and experience Pshav-Khevsureti landscapes.",
 
-    kaz_m: "1–2 Days · High Mountains",
-    kaz_t: "Kazbegi & Gergeti Trinity",
-    kaz_d: "Scenic mountain drive, alpine views and Gergeti Trinity Church set against Mount Kazbek at a calm, unhurried pace.",
+    kaz_m: "High Mountains",
+    kaz_t: "Kazbegi Views & Mountain Routes",
+    kaz_d: "Highland vistas, crisp mountain air and unhurried travel through mountain routes.",
 
-    kak_m: "1–2 Days · Wine & Supra",
-    kak_t: "Kakheti & Qvevri Wine",
-    kak_d: "Historic towns, family cellars, traditional qvevri winemaking and genuine Georgian hospitality.",
-
-    raf_m: "Half / Full Day · River Adventure",
-    raf_t: "Aragvi River Rafting",
-    raf_d: "Rafting through the Aragvi gorge with experienced local instructors and full safety equipment.",
-
-    hrs_m: "Private Ride · Mountain Trails",
+    hrs_m: "Mountain Trails",
     hrs_t: "Horseback Riding in the Mountains",
-    hrs_d: "Private rides across mountain meadows and highland trails, tailored to your riding experience and preferred pace.",
+    hrs_d: "Private rides along mountain trails and meadows, paced to your riding experience.",
 
-    tbl_m: "1 Day · City & Heritage",
-    tbl_t: "Tbilisi & Mtskheta",
-    tbl_d: "Historic Old Tbilisi, city character, ancient capital Mtskheta and Jvari Monastery in a well-paced day trip.",
+    raf_m: "River & Gorge",
+    raf_t: "River Rafting",
+    raf_d: "Guided river rafting with experienced local instructors and safety equipment.",
 
-    m1_t: "Local specialist", m1_d: "Cultural and historical context from someone who lives here.",
-    m2_t: "Experienced driver", m2_d: "Safe, steady driving along mountain roads and city routes.",
-    m3_t: "Family hospitality", m3_d: "Warm welcomes in family cellars and local homes.",
-    m4_t: "Thoughtful pace", m4_d: "No rushing—every stop has meaning and room to breathe.",
+    hos_m: "Welcome & Supra",
+    hos_t: "Guest Welcome & Traditional Supra",
+    hos_d: "Warm arrival, local dishes, traditional supra and genuine hospitality.",
 
-    out_tag: "International Voyages",
+    shat_m: "Routes & Connections",
+    shat_t: "Highland Views & Travel Connections",
+    shat_d: "Thoughtful route planning and local connections across mountain and regional travel points.",
+
+    m1_t: "Local guide", m1_d: "Cultural and historical context on the route.",
+    m2_t: "Experienced driver", m2_d: "Safe, steady mountain and road driving.",
+    m3_t: "Warm welcome", m3_d: "Attentive hospitality from arrival.",
+    m4_t: "Personal planning", m4_d: "Tailored to your pace and interests.",
+
+    out_tag: "International Routes",
     out_h: "Middle East & Exotic Africa",
-    out_p: "Each journey is tailored to your interests, rhythm and budget, arranged with vetted local partners in every destination.",
+    out_p: "Personally planned journeys — independent with local support or accompanied by a travel representative.",
 
-    dub: "Dubai, UAE", dub_d: "Modern landmarks, desert evenings and Arabian comfort.", dub_r: "Middle East",
-    jor: "Jordan", jor_d: "Petra, Wadi Rum desert and timeless ancient sites.", jor_r: "Middle East",
-    egy: "Egypt", egy_d: "Pharaonic heritage, the Nile and the Red Sea coast.", egy_r: "Exotic Africa",
-    ken: "Kenya", ken_d: "Classic safaris, wildlife and exotic landscapes.", ken_r: "Exotic Africa",
-    uga: "Uganda", uga_d: "Mountain gorillas, crater lakes and lush wilderness.", uga_r: "Exotic Africa",
-    tan: "Tanzania", tan_d: "Serengeti plains, Kilimanjaro views and Zanzibar.", tan_r: "Exotic Africa",
+    ken: "Kenya", ken_d: "Safari, wildlife and exotic African journeys.", ken_r: "Exotic Africa",
+    uga: "Uganda", uga_d: "Natural scenery, lakes and adventure routes.", uga_r: "Exotic Africa",
+    tan: "Tanzania", tan_d: "Savanna, wildlife and coastal relaxation.", tan_r: "Exotic Africa",
+    egy: "Egypt", egy_d: "Ancient monuments, the Nile and the Red Sea.", egy_r: "Exotic Africa",
+    dub: "Dubai", dub_d: "Modern city life, desert and comfort.", dub_r: "Middle East",
+    jor: "Jordan", jor_d: "Desert landscapes, heritage sites and calm hospitality.", jor_r: "Middle East",
 
-    out_more: "Read more →",
-    out_n: "Travel independently with full local support, or accompanied by an experienced travel representative.",
+    out_more: "Read details →",
+    out_n: "Travel with local support or accompanied by an experienced travel representative.",
 
     bk_tag: "Booking & Contact",
-    bk_h: "Share your travel plans",
-    bk_p: "Complete the simple form below and send via WhatsApp or email.",
+    bk_h: "Get in Touch",
+    bk_p: "Complete the short form and send via WhatsApp or email.",
     dir_h: "Direct Contact",
-    dir_p: "Reach out directly by WhatsApp, phone or email.",
+    dir_p: "Reach us directly via WhatsApp, phone or email.",
     copy: "Copy", copied: "Copied",
     lbl_name: "Name", ph_name: "Your name",
-    lbl_trip: "Destination",
-    lbl_date: "Dates", ph_date: "e.g. June 2026 or flexible",
+    lbl_trip: "Route / Destination",
+    lbl_date: "Dates", ph_date: "e.g. July 2026 or flexible",
     lbl_guests: "Guests", ph_guests: "e.g. 2 guests",
     lbl_comp: "Include an accompanying travel representative",
-    lbl_note: "Notes", ph_note: "Interests, questions or special requests...",
-    trip0: "Choose a destination",
+    lbl_note: "Notes", ph_note: "Your preferences or questions...",
+    trip0: "Select a route",
     trip_in: "Georgia", trip_out: "Middle East & Exotic Africa", trip_c: "Custom Itinerary",
     btn_wa: "Send via WhatsApp", btn_mail: "Send via Email",
-    m_book: "Book this route", m_close: "Close",
+    m_book: "Proceed to booking", m_close: "Close",
     foot: "© 2026 Two Roots Travel Georgia"
   },
 
   ru: {
-    kicker: "Частные путешествия и личные маршруты",
-    nav_in: "Грузия", nav_out: "Ближний Восток и Африка", nav_book: "Контакты",
+    kicker: "Частные поездки и личные маршруты",
+    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_book: "Контакты",
     h1: "Два корня. Один путь.",
     lead: "Частные путешествия по Грузии и лично спланированные поездки на Ближний Восток и в экзотическую Африку.",
-    d1_t: "Путешествия по Грузии", d1_d: "Горы, вино, наследие и тёплое гостеприимство",
-    d2_t: "Ближний Восток и экзотическая Африка", d2_d: "Дубай, Иордания, Египет, Кения, Уганда и Танзания",
-    in_tag: "По Грузии",
-    in_h: "Грузия — в своём истинном ритме",
-    in_p: "Каждый маршрут строится на местном опыте, спокойном темпе и живой атмосфере. Нажмите на карточку, чтобы прочитать подробнее.",
+    d1_t: "Путешествия по Грузии", d1_d: "Горы, ущелья, Чаргали и местный опыт",
+    d2_t: "Ближний Восток и экзотическая Африка", d2_d: "Кения, Уганда, Танзания, Египет, Дубай и Иордания",
+    in_tag: "Грузия",
+    in_h: "Маршруты по Грузии",
+    in_p: "Нажмите на карточку, чтобы сначала прочитать подробности. Переход к бронированию — только по вашему выбору.",
 
-    psh_m: "1–2 дня · Культура и природа",
-    psh_t: "Пшав-Хевсуретия: Чаргали и Важа-Пшавела",
-    psh_d: "Поездка в Пшав-Хевсуретию и Чаргали: посещение дома-музея Важа-Пшавелы, знакомство с миром поэта и горной природой, виды ущелий и башен.",
+    psh_m: "Чаргали · Пшав-Хевсуретия",
+    psh_t: "Чаргали: природа и творчество Важа-Пшавелы",
+    psh_d: "Поездка в Чаргали, посещение дома-музея Важа-Пшавелы, знакомство с миром поэта, горной природой и маршрутами Пшав-Хевсуретии.",
 
-    kaz_m: "1–2 дня · Высокогорье",
-    kaz_t: "Казбеги и церковь Гергети",
-    kaz_d: "Горная дорога, альпийские панорамы и храм Гергети на фоне Казбека в спокойном, размеренном темпе.",
+    kaz_m: "Высокогорье",
+    kaz_t: "Виды Казбеги и горные маршруты",
+    kaz_d: "Горные панорамы, свежий воздух и спокойное путешествие по высокогорным направлениям.",
 
-    kak_m: "1–2 дня · Вино и супра",
-    kak_t: "Кахетия и вино из квеври",
-    kak_d: "Исторические городки, семейные марани, традиции виноделия в квеври и искреннее грузинское гостеприимство.",
-
-    raf_m: "Полдня / День · Активный маршрут",
-    raf_t: "Рафтинг по Арагви",
-    raf_d: "Сплав по ущелью Арагви с опытными местными инструкторами и полным снаряжением безопасности.",
-
-    hrs_m: "Частная прогулка · Горные тропы",
+    hrs_m: "Горные тропы",
     hrs_t: "Конные прогулки в горах",
-    hrs_d: "Индивидуальные маршруты верхом по горным лугам и тропам с учётом вашего опыта и комфортного темпа.",
+    hrs_d: "Индивидуальные конные прогулки по горным тропам и лугам в комфортном темпе.",
 
-    tbl_m: "1 день · Город и история",
-    tbl_t: "Тбилиси и Мцхета",
-    tbl_d: "Старый Тбилиси, колорит города, древняя столица Мцхета и монастырь Джвари в одном насыщенном маршруте.",
+    raf_m: "Река и ущелье",
+    raf_t: "Рафтинг",
+    raf_d: "Сплав по реке с опытными местными инструкторами и снаряжением безопасности.",
 
-    m1_t: "Местный знаток", m1_d: "История и контекст от специалиста, живущего здесь.",
-    m2_t: "Опытный водитель", m2_d: "Безопасные поездки по горным дорогам и городам.",
-    m3_t: "Семейный приём", m3_d: "Искреннее гостеприимство в семейных марани и домах.",
-    m4_t: "Продуманный темп", m4_d: "Без спешки — каждая остановка осмысленна.",
+    hos_m: "Приём и супра",
+    hos_t: "Встреча гостей и традиционная супра",
+    hos_d: "Тёплый приём, местные блюда, традиционная супра и внимательное гостеприимство.",
+
+    shat_m: "Маршруты и перелёты",
+    shat_t: "Горные виды и транспортные маршруты",
+    shat_d: "Продуманная логистика и планирование маршрутов с учётом горных и региональных точек.",
+
+    m1_t: "Местный гид", m1_d: "Исторический и культурный контекст маршрута.",
+    m2_t: "Опытный водитель", m2_d: "Безопасные поездки по горным дорогам.",
+    m3_t: "Тёплый приём", m3_d: "Внимательная встреча с момента прибытия.",
+    m4_t: "Личный подход", m4_d: "Маршрут под ваш ритм и интересы.",
 
     out_tag: "Зарубежные направления",
     out_h: "Ближний Восток и экзотическая Африка",
-    out_p: "Каждая поездка планируется под ваши интересы, ритм и бюджет совместно с проверенными местными партнёрами.",
+    out_p: "Лично спланированные поездки — самостоятельно с местной поддержкой или в сопровождении представителя.",
 
-    dub: "Дубай, ОАЭ", dub_d: "Современная архитектура, вечера в пустыне и комфорт.", dub_r: "Ближний Восток",
-    jor: "Иордания", jor_d: "Петра, пустыня Вади-Рам и древнее наследие.", jor_r: "Ближний Восток",
-    egy: "Египет", egy_d: "Наследие фараонов, Нил и побережье Красного моря.", egy_r: "Экзотическая Африка",
-    ken: "Кения", ken_d: "Классическое сафари, дикая природа и экзотические пейзажи.", ken_r: "Экзотическая Африка",
-    uga: "Уганда", uga_d: "Горные гориллы, кратерные озёра и природа.", uga_r: "Экзотическая Африка",
-    tan: "Танзания", tan_d: "Серенгети, виды на Килиманджаро и Занзибар.", tan_r: "Экзотическая Африка",
+    ken: "Кения", ken_d: "Сафари, дикая природа и экзотические африканские маршруты.", ken_r: "Экзотическая Африка",
+    uga: "Уганда", uga_d: "Природные пейзажи, озёра и маршруты приключений.", uga_r: "Экзотическая Африка",
+    tan: "Танзания", tan_d: "Саванна, дикая природа и отдых у побережья.", tan_r: "Экзотическая Африка",
+    egy: "Египет", egy_d: "Древние памятники, Нил и Красное море.", egy_r: "Экзотическая Африка",
+    dub: "Дубай", dub_d: "Современный город, пустыня и комфорт.", dub_r: "Ближний Восток",
+    jor: "Иордания", jor_d: "Пустыня, исторические места и восточное гостеприимство.", jor_r: "Ближний Восток",
 
     out_more: "Подробнее →",
-    out_n: "Путешествуйте самостоятельно при полной местной поддержке или в сопровождении опытного представителя.",
+    out_n: "Путешествуйте с местной поддержкой или в сопровождении опытного представителя.",
 
     bk_tag: "Заявка и контакты",
-    bk_h: "Расскажите о желаемом маршруте",
-    bk_p: "Заполните простую форму и отправьте в WhatsApp или на почту.",
+    bk_h: "Напишите нам",
+    bk_p: "Заполните короткую форму и отправьте в WhatsApp или на почту.",
     dir_h: "Прямые контакты",
-    dir_p: "Свяжитесь с нами напрямую в WhatsApp, по телефону или email.",
+    dir_p: "Свяжитесь с нами в WhatsApp, по телефону или email.",
     copy: "Копировать", copied: "Скопировано",
     lbl_name: "Имя", ph_name: "Ваше имя",
-    lbl_trip: "Направление",
-    lbl_date: "Даты", ph_date: "Напр. июнь 2026 или гибко",
+    lbl_trip: "Маршрут / Направление",
+    lbl_date: "Даты", ph_date: "Напр. июль 2026 или гибко",
     lbl_guests: "Гости", ph_guests: "Напр. 2 гостя",
     lbl_comp: "Нужен сопровождающий представитель",
-    lbl_note: "Комментарий", ph_note: "Пожелания, вопросы или детали...",
-    trip0: "Выберите направление",
+    lbl_note: "Комментарий", ph_note: "Ваши пожелания или вопросы...",
+    trip0: "Выберите маршрут",
     trip_in: "Грузия", trip_out: "Ближний Восток и экзотическая Африка", trip_c: "Индивидуальный маршрут",
     btn_wa: "Отправить в WhatsApp", btn_mail: "Отправить по почте",
-    m_book: "Забронировать маршрут", m_close: "Закрыть",
+    m_book: "Перейти к бронированию", m_close: "Закрыть",
     foot: "© 2026 Two Roots Travel Georgia"
   },
 
   ar: {
-    kicker: "رحلات خاصة ومسارات مخططة بعناية",
-    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا", nav_book: "تواصل معنا",
+    kicker: "رحلات خاصة ومسارات شخصية",
+    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_book: "تواصل معنا",
     h1: "جذران. رحلة واحدة.",
     lead: "رحلات خاصة داخل جورجيا ورحلات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
-    d1_t: "رحلات داخل جورجيا", d1_d: "مرتفعات ونبيذ وتراث وضيافة أصيلة",
-    d2_t: "الشرق الأوسط وأفريقيا الاستوائية", d2_d: "دبي والأردن ومصر وكينيا وأوغندا وتنزانيا",
-    in_tag: "داخل جورجيا",
-    in_h: "جورجيا بإيقاعها الحقيقي",
-    in_p: "يُصمَّم كل مسار وفق الخبرة المحلية ووتيرة هادئة وأجواء حقيقية. اضغط على أي بطاقة لقراءة التفاصيل أولاً.",
+    d1_t: "رحلات داخل جورجيا", d1_d: "جبال ووديان وتشارغالي وتجربة محلية",
+    d2_t: "الشرق الأوسط وأفريقيا الاستوائية", d2_d: "كينيا وأوغندا وتنزانيا ومصر ودبي والأردن",
+    in_tag: "جورجيا",
+    in_h: "مسارات داخل جورجيا",
+    in_p: "اضغط على أي بطاقة لقراءة التفاصيل أولاً، ثم انتقل إلى الحجز متى ما رغبت.",
 
-    psh_m: "يوم – يومان · ثقافة وطبيعة",
-    psh_t: "بشاف-خيفسوريتي: تشارغالي وفاجا بشافيلا",
-    psh_d: "رحلة إلى بشاف-خيفسوريتي وتشارغالي لزيارة منزل متحف الشاعر فاجا بشافيلا والتعرف على عالمه وإلهامه الجبلي والوديان والأبراج الحجرية.",
+    psh_m: "تشارغالي · بشاف-خيفسوريتي",
+    psh_t: "تشارغالي: طبيعة وأعمال فاجا بشافيلا",
+    psh_d: "زيارة تشارغالي ومنزل متحف الشاعر فاجا بشافيلا والتعرف على عالمه والطبيعة الجبلية ومسارات بشاف-خيفسوريتي.",
 
-    kaz_m: "يوم – يومان · المرتفعات",
-    kaz_t: "كازبيغي وكنيسة غيرغيتي",
-    kaz_d: "طريق جبلي خلاب وإطلالات ألبية وكنيسة غيرغيتي أمام جبل كازبيك بوتيرة مريحة وهادئة.",
+    kaz_m: "المرتفعات",
+    kaz_t: "إطلالات كازبيغي ومسارات الجبال",
+    kaz_d: "مناظر جبلية وهواء نقي وتنقل هادئ عبر المرتفعات.",
 
-    kak_m: "يوم – يومان · نبيذ وضيافة",
-    kak_t: "كاخيتي ونبيذ القفيفري",
-    kak_d: "مدن تاريخية وأقبية عائلية وتقاليد صناعة النبيذ في القفيفري وضيافة جورجية دافئة.",
-
-    raf_m: "نصف يوم / يوم كامل · مغامرة نهرية",
-    raf_t: "التجديف في نهر أراغفي",
-    raf_d: "تجديف ممتع في وادي أراغفي مع مدربين محليين ذوي خبرة ومعدات أمان متكاملة.",
-
-    hrs_m: "جولة خاصة · مسارات جبلية",
+    hrs_m: "مسارات جبلية",
     hrs_t: "ركوب الخيل في الجبال",
-    hrs_d: "جولات خيل خاصة عبر المروج والمسارات الجبلية بما يناسب خبرتك ووتيرتك المفضلة.",
+    hrs_d: "جولات خيل خاصة عبر المسارات والمروج الجبلية بما يناسب خبرتك.",
 
-    tbl_m: "يوم واحد · مدينة وتراث",
-    tbl_t: "تبليسي وماتسخيتا",
-    tbl_d: "تبليسي القديمة وطابعها التاريخي وعاصمة ماتسخيتا القديمة ودير جفاري في رحلة يومية متوازنة.",
+    raf_m: "نهر ووادي",
+    raf_t: "التجديف النهري",
+    raf_d: "تجديف نهري بإشراف مدربين محليين ومعدات أمان.",
 
-    m1_t: "خبير محلي", m1_d: "سياق تاريخي وثقافي من مختص يعيش هنا.",
-    m2_t: "سائق خبير", m2_d: "تنقل آمن ومريح في الطرق الجبلية والمدن.",
-    m3_t: "ضيافة عائلية", m3_d: "استقبال صادق في الأقبية والبيوت المحلية.",
-    m4_t: "وتيرة مدروسة", m4_d: "بلا استعجال — لكل محطة معناها الخاص.",
+    hos_m: "استقبال وسوبرا",
+    hos_t: "استقبال الضيوف والمائدة التقليدية",
+    hos_d: "استقبال دافئ وأطباق محلية ومائدة تقليدية وضيافة صادقة.",
+
+    shat_m: "مسارات وتنقلات",
+    shat_t: "إطلالات جبلية ونقاط التنقل",
+    shat_d: "تخطيط مدروس للمسارات ونقاط التنقل الجبلية والإقليمية.",
+
+    m1_t: "مرشد محلي", m1_d: "سياق تاريخي وثقافي للمسار.",
+    m2_t: "سائق خبير", m2_d: "تنقل آمن ومريح في الطرق الجبلية.",
+    m3_t: "استقبال دافئ", m3_d: "عناية بالضيف منذ لحظة الوصول.",
+    m4_t: "تخطيط شخصي", m4_d: "مسار يناسب وتيرتك واهتماماتك.",
 
     out_tag: "وجهات دولية",
     out_h: "الشرق الأوسط وأفريقيا الاستوائية",
-    out_p: "نخطط كل رحلة حسب اهتماماتك ووتيرتك وميزانيتك بالتعاون مع شركاء محليين موثوقين.",
+    out_p: "رحلات مخططة شخصياً — مستقلة بدعم محلي أو برفقة ممثل سفر.",
 
-    dub: "دبي، الإمارات", dub_d: "معالم عصرية وأمسيات صحراوية وراحة متكاملة.", dub_r: "الشرق الأوسط",
-    jor: "الأردن", jor_d: "البتراء وصحراء وادي رم ومواقع أثرية عريقة.", jor_r: "الشرق الأوسط",
-    egy: "مصر", egy_d: "آثار الفراعنة والنيل وساحل البحر الأحمر.", egy_r: "أفريقيا الاستوائية",
-    ken: "كينيا", ken_d: "رحلات سفاري وحياة برية ومناظر طبيعية خلابة.", ken_r: "أفريقيا الاستوائية",
-    uga: "أوغندا", uga_d: "غوريلا الجبال وبحيرات الفوهات والطبيعة الخضراء.", uga_r: "أفريقيا الاستوائية",
-    tan: "تنزانيا", tan_d: "سهول سيرينغيتي وإطلالات كليمنجارو وزنجبار.", tan_r: "أفريقيا الاستوائية",
+    ken: "كينيا", ken_d: "سفاري وحياة برية ومسارات أفريقية استوائية.", ken_r: "أفريقيا الاستوائية",
+    uga: "أوغندا", uga_d: "مناظر طبيعية وبحيرات ومسارات مغامرة.", uga_r: "أفريقيا الاستوائية",
+    tan: "تنزانيا", tan_d: "سافانا وحياة برية واستجمام ساحلي.", tan_r: "أفريقيا الاستوائية",
+    egy: "مصر", egy_d: "آثار قديمة والنيل والبحر الأحمر.", egy_r: "أفريقيا الاستوائية",
+    dub: "دبي", dub_d: "مدينة عصرية وصحراء وراحة.", dub_r: "الشرق الأوسط",
+    jor: "الأردن", jor_d: "صحراء ومواقع تراثية وضيافة هادئة.", jor_r: "الشرق الأوسط",
 
-    out_more: "اقرأ المزيد ←",
-    out_n: "يمكنك السفر باستقلالية بدعم محلي كامل أو برفقة ممثل سفر ذي خبرة.",
+    out_more: "قراءة التفاصيل ←",
+    out_n: "سافر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
 
     bk_tag: "الحجز والتواصل",
-    bk_h: "شاركنا خطة رحلتك",
-    bk_p: "املأ النموذج البسيط وأرسله عبر واتساب أو البريد الإلكتروني.",
+    bk_h: "تواصل معنا",
+    bk_p: "املأ النموذج القصير وأرسله عبر واتساب أو البريد الإلكتروني.",
     dir_h: "تواصل مباشر",
     dir_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
     copy: "نسخ", copied: "تم النسخ",
-    lbl_name: "الاسم", ph_name: "اسمك الكريم",
-    lbl_trip: "الوجهة",
-    lbl_date: "التواريخ", ph_date: "مثال: يونيو 2026 أو مرن",
+    lbl_name: "الاسم", ph_name: "اسمك",
+    lbl_trip: "المسار / الوجهة",
+    lbl_date: "التواريخ", ph_date: "مثال: يوليو 2026 أو مرن",
     lbl_guests: "الضيوف", ph_guests: "مثال: ضيفان",
     lbl_comp: "أرغب بمرافقة ممثل سفر",
-    lbl_note: "ملاحظات", ph_note: "الاهتمامات أو الأسئلة أو التفاصيل...",
-    trip0: "اختر الوجهة",
+    lbl_note: "ملاحظات", ph_note: "رغباتك أو أسئلتك...",
+    trip0: "اختر المسار",
     trip_in: "جورجيا", trip_out: "الشرق الأوسط وأفريقيا الاستوائية", trip_c: "مسار مخصص",
     btn_wa: "إرسال عبر واتساب", btn_mail: "إرسال عبر البريد",
-    m_book: "احجز هذا المسار", m_close: "إغلاق",
+    m_book: "الانتقال إلى الحجز", m_close: "إغلاق",
     foot: "© 2026 Two Roots Travel Georgia"
   }
 };
@@ -1103,14 +1130,13 @@ function setLang(l) {
     b.setAttribute("aria-pressed", b.dataset.lang === lang);
   });
 
-  // Render Georgia tours
-  document.getElementById("georgiaGrid").innerHTML = GEORGIA_TOURS.map(item => {
+  document.getElementById("georgiaGrid").innerHTML = GEORGIA_ROUTES.map(item => {
     const k = item.key;
     return `
-      <article class="tour-card" onclick="openDetail('${k}','${item.img}','${d[k + "_m"]}','${d[k + "_t"]}','${d[k + "_d"]}')">
+      <article class="route-card" onclick="openDetail('${k}','${item.img}','${d[k + "_m"]}','${d[k + "_t"]}','${d[k + "_d"]}')">
         <img src="${item.img}" alt="${d[k + "_t"]}" loading="lazy" onerror="this.style.display='none'">
-        <div class="tour-body">
-          <span class="tour-badge">${d[k + "_m"]}</span>
+        <div class="route-body">
+          <span class="route-badge">${d[k + "_m"]}</span>
           <h3>${d[k + "_t"]}</h3>
           <p>${d[k + "_d"]}</p>
           <span class="read-more">${d.out_more}</span>
@@ -1119,8 +1145,7 @@ function setLang(l) {
     `;
   }).join("");
 
-  // Render Outbound destinations
-  document.getElementById("destGrid").innerHTML = DEST_LIST.map(item => {
+  document.getElementById("destGrid").innerHTML = OUT_DESTS.map(item => {
     const k = item.key;
     return `
       <article class="dest-card" onclick="openDetail('${k}','${item.img}','${d[k + "_r"]}','${d[k]}','${d[k + "_d"]}')">
@@ -1135,13 +1160,12 @@ function setLang(l) {
     `;
   }).join("");
 
-  // Populate select
   const sel = document.getElementById("fTrip");
   const prev = sel.value;
   sel.innerHTML =
     `<option value="" disabled selected>${d.trip0}</option>` +
-    `<optgroup label="${d.trip_in}">${GEORGIA_TOURS.map(x => `<option value="${x.key}">${d[x.key + "_t"]}</option>`).join("")}</optgroup>` +
-    `<optgroup label="${d.trip_out}">${DEST_LIST.map(x => `<option value="${x.key}">${d[x.key]}</option>`).join("")}<option value="custom">${d.trip_c}</option></optgroup>`;
+    `<optgroup label="${d.trip_in}">${GEORGIA_ROUTES.map(x => `<option value="${x.key}">${d[x.key + "_t"]}</option>`).join("")}</optgroup>` +
+    `<optgroup label="${d.trip_out}">${OUT_DESTS.map(x => `<option value="${x.key}">${d[x.key]}</option>`).join("")}<option value="custom">${d.trip_c}</option></optgroup>`;
   if (prev) sel.value = prev;
 
   try { localStorage.setItem("tr_lang", lang); } catch (_) {}
