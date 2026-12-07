@@ -1,39 +1,50 @@
-# 🌍 Two Roots Travel Georgia
+# Two Roots Travel Georgia
 
-**ორი ფესვი. ერთი გზა.** · **Two roots. One journey.**  
-*Private journeys across Georgia — including Chargali, Vazha-Pshavela & Pshav-Khevsureti — and personally planned routes to the Middle East and exotic Africa.*
+**ორი ფესვი. ერთი გზა.** — კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.
 
----
-
-## ✨ Overview
-
-**Two Roots Travel Georgia** connects private journeys across Georgia with personally planned routes to the **Middle East** and **exotic Africa**.
-
-* **Routes Across Georgia:** Includes **Chargali: Vazha-Pshavela's Nature & Works** (Pshav-Khevsureti), **Kazbegi Views & Mountain Routes**, **Horseback Riding in the Mountains**, **River Rafting**, **Guest Welcome & Traditional Supra**, and **Highland Views & Travel Connections**.
-* **Middle East & Exotic Africa:** Personally planned routes to **Kenya, Uganda, Tanzania, Egypt, Dubai, and Jordan** — either independent with local support or accompanied by an experienced travel representative.
+საიტი შექმნილია როგორც ერთგვერდიანი მრავალენოვანი ვებგვერდი (`index.html`), ოთხი ენის მხარდაჭერით: **ქართული (KA)**, **ინგლისური (EN)**, **რუსული (RU)** და **არაბული (AR — RTL განლაგებით)**.
 
 ---
 
-## 🚀 Key Features
+## ძირითადი სექციები
 
-* **Read-First Detail Modal:** Clicking any route or destination opens a dedicated detail window first so visitors can read full information before choosing to proceed to booking.
-* **4-Language Interface & RTL:** Instant switching across **Georgian (`ქარ`)**, **English (`EN`)**, **Russian (`РУС`)**, and **Arabic (`عربي`)**, including automatic `RTL` layout for Arabic.
-* **Direct Inquiry & Contact:** Simple inquiry form with one-click **WhatsApp** and **Email** sending, direct contact cards, and one-click copy buttons.
+* **Hero & ნავიგაცია:** სწრაფი გადასვლა საქართველოს მარშრუტებზე (`#georgia`), ახლო აღმოსავლეთისა და აფრიკის მიმართულებებზე (`#beyond`) და დაჯავშნის ფორმაზე (`#book`).
+* **მარშრუტები საქართველოში (`#georgia`):**
+  * ჩარგალი და ვაჟა-ფშაველას ბუნება და შემოქმედება
+  * ყაზბეგის ხედები და მთის მარშრუტები
+  * ცხენებით გასეირნება მთაში
+  * ჯომარდობა
+  * სტუმრის დახვედრა და ტრადიციული სუფრა
+  * მთის ხედები და მიმოსვლის მარშრუტები
+* **ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა (`#beyond`):**
+  * **აფრიკა:** კენია, უგანდა, ტანზანია, ეგვიპტე
+  * **ახლო აღმოსავლეთი:** დუბაი, იორდანია
+  * **აღმოსავლეთ აფრიკის პარტნიორი:** [Great Times Tours & Travel](https://greattimestravel.co.ke/)
+* **დეტალური მოდალური ფანჯარა (`#detailModal`):** თითოეულ ბარათზე დაჭერისას იხსნება მოდალური ფანჯარა აღწერით და პირდაპირი გადასვლით დაჯავშნის ფორმაზე.
+* **დაჯავშნა და კონტაქტი (`#book`):** მოკლე განაცხადის ფორმა, რომელიც აგენერირებს შეტყობინებას და აგზავნის **WhatsApp**-ით ან **ელფოსტით**, ასევე კონტაქტების სწრაფი კოპირების ღილაკები.
 
 ---
 
-## 📁 Repository Files
+## რეპოზიტორიის მედია ფაილები
 
-```text
-Travel-Two-Roots-Georgia-/
-├── index.html                                    # Main static web application (HTML, CSS, JS, i18n)
-├── README.md                                     # Repository documentation
-├── 4.jpg                                         # Brand emblem / logo
-├── Screenshot_20261106_164300_ChatGPT.jpg        # Visual asset
-├── Screenshot_20261130_091925_ChatGPT.jpg        # Visual asset
-├── Screenshot_20261201_192622_Gallery.jpg        # Visual asset
-├── Screenshot_20261204_224628_Facebook.jpg       # Visual asset
-├── file_0000000014408211b33bac4432c295f6.png     # Visual asset
-├── file_0000000063d4821195e5cd40c747a1d5.png     # Visual asset
-├── file_00000000d518820e9dc464b24bda4ee4.png     # Visual asset
-└── file_00000000d86c8211b409cdc9969d0029.png     # Visual asset
+საიტზე გამოყენებული სურათების ფაილები განთავსებულია რეპოზიტორიის ძირითად დირექტორიაში:
+
+* `Screenshot_20261130_091925_ChatGPT.jpg` — ლოგო და ემბლემა
+* `Screenshot_20261201_192622_Gallery.jpg` — ჩარგალი · ფშავ-ხევსურეთი
+* `Screenshot_20261106_164300_ChatGPT.jpg` — მაღალმთიანეთი (ყაზბეგი)
+* `file_0000000063d4821195e5cd40c747a1d5.png` — მთის ბილიკები (ცხენებით გასეირნება)
+* `file_0000000014408211b33bac4432c295f6.png` — მდინარე და ხეობა (ჯომარდობა)
+* `file_00000000d518820e9dc464b24bda4ee4.png` — დახვედრა და სუფრა
+* `Screenshot_20261204_224628_Facebook.jpg` — გზები და გადაფრენები
+* `Screenshot_20261201_191014_Chrome.jpg` — პარტნიორი: Great Times Tours & Travel
+* `IMG-20260624-WA0009.jpg` — კენია
+* `file_00000000311482119bb9a60fa70fd6ab.png` — უგანდა
+* `file_000000009090821195a8fd0b1d17a9ba.png` — ტანზანია
+* `file_00000000488882119be3ce6b40bf8e3e.png` — ეგვიპტე
+
+---
+
+## კონტაქტი
+
+* **WhatsApp / ტელეფონი:** `+995 599 42 67 82`
+* **ელფოსტა:** `tworoots.travel.georgia@gmail.com`
