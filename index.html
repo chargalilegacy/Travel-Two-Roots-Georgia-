@@ -6,7 +6,7 @@
 <title>Two Roots Travel Georgia</title>
 <meta name="description" content="კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.">
 <meta name="theme-color" content="#142625">
-<link rel="icon" href="4.jpg">
+<link rel="icon" href="Screenshot_20261130_091925_ChatGPT.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
@@ -110,32 +110,16 @@ nav a:hover { color: var(--gold-lt); }
 }
 .langs button[aria-pressed=true] { background: var(--gold); color: var(--bg); }
 
-/* Hero with Banner (#3) & Emblem (#2) */
+/* Hero */
 .hero {
   position: relative;
   min-height: 100svh;
   display: flex;
   align-items: center;
   padding: 125px 4% 76px;
-  background: var(--bg);
+  background: radial-gradient(circle at 78% 42%, rgba(36, 72, 70, 0.55) 0%, var(--bg) 74%);
   color: var(--light);
   overflow: hidden;
-}
-.hero-banner-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.24;
-  pointer-events: none;
-}
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 75% 40%, rgba(23, 43, 42, 0.45) 0%, rgba(16, 31, 30, 0.94) 75%);
-  pointer-events: none;
 }
 .hero-inner {
   position: relative;
@@ -252,9 +236,10 @@ section { padding: 96px 4%; }
   position: relative;
   border-radius: var(--r);
   overflow: hidden;
-  background: var(--surface);
+  background: linear-gradient(155deg, var(--surface) 0%, var(--bg) 100%);
+  border: 1px solid var(--line);
   color: #fff;
-  min-height: 325px;
+  min-height: 290px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -263,7 +248,7 @@ section { padding: 96px 4%; }
   box-shadow: 0 12px 28px rgba(16, 31, 30, 0.08);
   transition: var(--tr);
 }
-.route-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(16, 31, 30, 0.16); }
+.route-card:hover { transform: translateY(-5px); border-color: var(--gold); box-shadow: 0 20px 40px rgba(16, 31, 30, 0.16); }
 .route-card img {
   position: absolute;
   inset: 0;
@@ -273,19 +258,18 @@ section { padding: 96px 4%; }
   transition: transform 0.75s ease;
 }
 .route-card:hover img { transform: scale(1.05); }
-.route-card::after {
+.route-card.has-img::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(16, 31, 30, 0.08) 22%, rgba(16, 31, 30, 0.94) 100%);
+  background: linear-gradient(180deg, rgba(16, 31, 30, 0.12) 20%, rgba(16, 31, 30, 0.94) 100%);
 }
 .route-body { position: relative; z-index: 2; }
 .route-badge {
   display: inline-block;
   padding: 4px 11px;
   border-radius: 100px;
-  background: rgba(197, 164, 103, 0.25);
-  backdrop-filter: blur(6px);
+  background: rgba(197, 164, 103, 0.22);
   border: 1px solid rgba(197, 164, 103, 0.45);
   color: var(--gold-lt);
   font-size: 11.5px;
@@ -333,9 +317,9 @@ section { padding: 96px 4%; }
   position: relative;
   border-radius: var(--r);
   overflow: hidden;
-  background: var(--surface);
+  background: linear-gradient(160deg, rgba(23, 43, 42, 0.95) 0%, rgba(16, 31, 30, 0.98) 100%);
   border: 1px solid var(--line);
-  min-height: 245px;
+  min-height: 230px;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -352,7 +336,7 @@ section { padding: 96px 4%; }
   opacity: 0.36;
   transition: var(--tr);
 }
-.dest-card::after {
+.dest-card.has-img::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -507,10 +491,12 @@ section { padding: 96px 4%; }
 }
 .modal-hero {
   width: 100%;
-  height: 245px;
+  height: 220px;
   object-fit: cover;
   background: var(--surface);
+  display: none;
 }
+.modal-hero.show { display: block; }
 .modal-body { padding: 26px 28px 30px; }
 .modal-meta {
   font-size: 12px;
@@ -568,8 +554,7 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
 
 <header>
   <a class="logo" href="#top">
-    <!-- #2 ლოგო -->
-    <img src="4.jpg" alt="Two Roots Logo">
+    <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Logo">
     <span>Two Roots<small>Travel Georgia</small></span>
   </a>
   <nav>
@@ -586,9 +571,8 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
 </header>
 
 <main id="top">
-  <!-- HERO (#3 ბანერი + #2 ლოგო) -->
+  <!-- HERO -->
   <div class="hero">
-    <img class="hero-banner-bg" src="file_0000000014408211b33bac4432c295f6.png" alt="Two Roots Banner" onerror="this.style.display='none'">
     <div class="hero-inner">
       <div>
         <div class="kicker" data-i="kicker"></div>
@@ -607,7 +591,7 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
       </div>
       <div class="hero-emblem">
         <div class="emblem-circle">
-          <img src="4.jpg" alt="Two Roots Emblem">
+          <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Emblem">
         </div>
       </div>
     </div>
@@ -730,7 +714,7 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
 <div class="modal-backdrop" id="detailModal" aria-hidden="true">
   <div class="modal-card" role="dialog" aria-modal="true">
     <button type="button" class="modal-close" id="closeModal" aria-label="Close">×</button>
-    <img class="modal-hero" id="mImg" src="" alt="" onerror="this.style.display='none'">
+    <img class="modal-hero" id="mImg" src="" alt="">
     <div class="modal-body">
       <div class="modal-meta" id="mMeta"></div>
       <h3 id="mTitle"></h3>
@@ -758,30 +742,25 @@ const WA = "995599426782";
 const MAIL = "tworoots.travel.georgia@gmail.com";
 
 /*
-  სიის მიხედვით განაწილება რეპოზიტორიის ამჟამინდელ ფაილებზე:
-  4.jpg -> ლოგო
-  file_0000000014408211b33bac4432c295f6.png -> ბანერი / სტუმრის დახვედრა
-  file_0000000063d4821195e5cd40c747a1d5.png -> ჩარგალი / ვაჟა-ფშაველა
-  file_00000000d518820e9dc464b24bda4ee4.png -> ყაზბეთი / სუფრა
-  file_00000000d86c8211b409cdc9969d0029.png -> ცხენებით მთაში / ჯომარდობა
-  Screenshot_20261106_164300_ChatGPT.jpg..Screenshot_20261204_224628_Facebook.jpg -> საერთაშორისო მიმართულებები
+  როცა სათითაოდ ატვირთავ ახალ ფოტოებს, უბრალოდ ჩაწერე ფაილის სახელი შესაბამის ველში:
+  მაგალითად: img: "chargali.jpg"
 */
 const GEORGIA_ROUTES = [
-  { key: "psh", img: "file_0000000063d4821195e5cd40c747a1d5.png" }, // ჩარგალი და ვაჟა-ფშაველა
-  { key: "kaz", img: "file_00000000d518820e9dc464b24bda4ee4.png" }, // ყაზბეგი / მთა
-  { key: "hrs", img: "file_00000000d86c8211b409cdc9969d0029.png" }, // ცხენებით მთაში
-  { key: "raf", img: "file_00000000d86c8211b409cdc9969d0029.png" }, // ჯომარდობა
-  { key: "hos", img: "file_0000000014408211b33bac4432c295f6.png" }, // სტუმრის დახვედრა და სუფრა
-  { key: "shat", img: "Screenshot_20261201_192622_Gallery.jpg" }  // მაღალმთიანი ხედები და მიმოსვლა
+  { key: "psh", img: "" },
+  { key: "kaz", img: "" },
+  { key: "hrs", img: "" },
+  { key: "raf", img: "" },
+  { key: "hos", img: "" },
+  { key: "shat", img: "" }
 ];
 
 const OUT_DESTS = [
-  { key: "ken", img: "Screenshot_20261106_164300_ChatGPT.jpg" },
-  { key: "uga", img: "Screenshot_20261130_091925_ChatGPT.jpg" },
-  { key: "tan", img: "Screenshot_20261204_224628_Facebook.jpg" },
-  { key: "egy", img: "Screenshot_20261201_192622_Gallery.jpg" },
-  { key: "dub", img: "Screenshot_20261106_164300_ChatGPT.jpg" },
-  { key: "jor", img: "Screenshot_20261130_091925_ChatGPT.jpg" }
+  { key: "ken", img: "" },
+  { key: "uga", img: "" },
+  { key: "tan", img: "" },
+  { key: "egy", img: "" },
+  { key: "dub", img: "" },
+  { key: "jor", img: "" }
 ];
 
 const T = {
@@ -818,7 +797,7 @@ const T = {
 
     shat_m: "გზები და გადაფრენები",
     shat_t: "მთის ხედები და მიმოსვლის მარშრუტები",
-    shat_d: "გააზრებული ლოგისტიკა და მარშრუტების დაგეგმვა — მათ შორის მაღალმთიანი მიმართულებებისა და გადაადგილების წერტილების გათვალისწინებით.",
+    shat_d: "გააზრებული ლოგისტიკა და მარშრუტების დაგეგმვა მაღალმთიანი და რეგიონული მიმართულებების გათვალისწინებით.",
 
     m1_t: "ადგილობრივი მეგზური", m1_d: "მარშრუტის ისტორიული და კულტურული კონტექსტი.",
     m2_t: "გამოცდილი მძღოლი", m2_d: "უსაფრთხო და მშვიდი მგზავრობა მთის გზებზე.",
@@ -1089,8 +1068,14 @@ const mDesc = document.getElementById("mDesc");
 
 function openDetail(key, imgSrc, metaText, titleText, descText) {
   activeRouteKey = key;
-  mImg.src = imgSrc;
-  mImg.alt = titleText;
+  if (imgSrc) {
+    mImg.src = imgSrc;
+    mImg.alt = titleText;
+    mImg.classList.add("show");
+  } else {
+    mImg.removeAttribute("src");
+    mImg.classList.remove("show");
+  }
   mMeta.textContent = metaText || "";
   mTitle.textContent = titleText;
   mDesc.textContent = descText;
@@ -1132,9 +1117,10 @@ function setLang(l) {
 
   document.getElementById("georgiaGrid").innerHTML = GEORGIA_ROUTES.map(item => {
     const k = item.key;
+    const hasImg = Boolean(item.img);
     return `
-      <article class="route-card" onclick="openDetail('${k}','${item.img}','${d[k + "_m"]}','${d[k + "_t"]}','${d[k + "_d"]}')">
-        <img src="${item.img}" alt="${d[k + "_t"]}" loading="lazy" onerror="this.style.display='none'">
+      <article class="route-card ${hasImg ? "has-img" : ""}" onclick="openDetail('${k}','${item.img}','${d[k + "_m"]}','${d[k + "_t"]}','${d[k + "_d"]}')">
+        ${hasImg ? `<img src="${item.img}" alt="${d[k + "_t"]}" loading="lazy" onerror="this.style.display='none'">` : ""}
         <div class="route-body">
           <span class="route-badge">${d[k + "_m"]}</span>
           <h3>${d[k + "_t"]}</h3>
@@ -1147,9 +1133,10 @@ function setLang(l) {
 
   document.getElementById("destGrid").innerHTML = OUT_DESTS.map(item => {
     const k = item.key;
+    const hasImg = Boolean(item.img);
     return `
-      <article class="dest-card" onclick="openDetail('${k}','${item.img}','${d[k + "_r"]}','${d[k]}','${d[k + "_d"]}')">
-        <img src="${item.img}" alt="${d[k]}" loading="lazy" onerror="this.style.display='none'">
+      <article class="dest-card ${hasImg ? "has-img" : ""}" onclick="openDetail('${k}','${item.img}','${d[k + "_r"]}','${d[k]}','${d[k + "_d"]}')">
+        ${hasImg ? `<img src="${item.img}" alt="${d[k]}" loading="lazy" onerror="this.style.display='none'">` : ""}
         <div class="dest-top"><span class="dest-region">${d[k + "_r"]}</span></div>
         <div class="dest-bot">
           <h3>${d[k]}</h3>
