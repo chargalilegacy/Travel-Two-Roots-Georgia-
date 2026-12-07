@@ -371,6 +371,32 @@ section { padding: 96px 4%; }
   max-width: 780px;
 }
 
+.partner-box {
+  margin-top: 20px;
+  padding: 18px 22px;
+  border-radius: var(--r);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+  max-width: 480px;
+}
+.partner-img {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: var(--r-sm);
+  margin-bottom: 14px;
+  border: 1px solid var(--line);
+}
+.partner-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--gold-lt);
+}
+.partner-link:hover { color: #fff; text-decoration: underline; }
+
 /* Contact & Simple Form */
 .contact-grid {
   display: grid;
@@ -629,6 +655,11 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
       <div class="dest-grid" id="destGrid"></div>
 
       <div class="out-note" data-i="out_n"></div>
+
+      <div class="partner-box">
+        <img class="partner-img" src="Screenshot_20261201_191014_Chrome.jpg" alt="Great Times Tours & Travel" loading="lazy">
+        <a class="partner-link" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" data-i="partner_lbl"></a>
+      </div>
     </div>
   </section>
 
@@ -750,6 +781,7 @@ const MAIL = "tworoots.travel.georgia@gmail.com";
   - მდინარე და ხეობა: file_0000000014408211b33bac4432c295f6.png
   - დახვედრა და სუფრა: file_00000000d518820e9dc464b24bda4ee4.png
   - გზები და გადაფრენები: Screenshot_20261204_224628_Facebook.jpg
+  - პარტნიორი (Great Times Tours & Travel): Screenshot_20261201_191014_Chrome.jpg
 */
 const GEORGIA_ROUTES = [
   { key: "psh", img: "Screenshot_20261201_192622_Gallery.jpg" },
@@ -823,6 +855,7 @@ const T = {
 
     out_more: "ინფორმაციის ნახვა →",
     out_n: "შეგიძლიათ იმოგზაუროთ ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
+    partner_lbl: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
 
     bk_tag: "დაჯავშნა და კონტაქტი",
     bk_h: "მოგვწერეთ",
@@ -896,6 +929,7 @@ const T = {
 
     out_more: "Read details →",
     out_n: "Travel with local support or accompanied by an experienced travel representative.",
+    partner_lbl: "East Africa Partner: Great Times Tours & Travel →",
 
     bk_tag: "Booking & Contact",
     bk_h: "Get in Touch",
@@ -969,6 +1003,7 @@ const T = {
 
     out_more: "Подробнее →",
     out_n: "Путешествуйте с местной поддержкой или в сопровождении опытного представителя.",
+    partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
 
     bk_tag: "Заявка и контакты",
     bk_h: "Напишите нам",
@@ -1042,6 +1077,7 @@ const T = {
 
     out_more: "قراءة التفاصيل ←",
     out_n: "سافر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
+    partner_lbl: "شريك شرق أفريقيا: Great Times Tours & Travel ←",
 
     bk_tag: "الحجز والتواصل",
     bk_h: "تواصل معنا",
