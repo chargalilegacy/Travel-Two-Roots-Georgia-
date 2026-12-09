@@ -2,581 +2,651 @@
 <html lang="ka" dir="ltr">
 <head>
   <meta name="google-site-verification" content="EKtzLUUIFb171YRPf-fmQpMjeMGwP_SbsoS4cINYA4E" />
-  <meta name="google-site-verification" content="EKtzLUUIFb171YRPf-fmQpMjeMGwP_SbsoS4cINYA4E" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Two Roots Travel Georgia</title>
-<meta name="description" content="კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.">
-<meta name="theme-color" content="#142625">
-<link rel="icon" href="Screenshot_20261130_091925_ChatGPT.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg: #101f1e;
-  --surface: #172b2a;
-  --paper: #f4f6f4;
-  --card: #ffffff;
-  --gold: #c5a467;
-  --gold-lt: #e3ca9b;
-  --line: rgba(197, 164, 103, 0.25);
-  --ink: #152322;
-  --mute: #536563;
-  --light: #f6f8f7;
-  --light-mute: rgba(246, 248, 247, 0.75);
-  --serif: 'Noto Serif Georgian', Georgia, serif;
-  --sans: 'Noto Sans Georgian', system-ui, -apple-system, sans-serif;
-  --r: 16px;
-  --r-sm: 10px;
-  --tr: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two Roots Travel Georgia</title>
+  <meta name="description" content="კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.">
+  <meta name="theme-color" content="#142625">
+  <link rel="icon" href="Screenshot_20261130_091925_ChatGPT.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #101f1e;
+      --surface: #172b2a;
+      --paper: #f4f6f4;
+      --card: #ffffff;
+      --gold: #c5a467;
+      --gold-lt: #e3ca9b;
+      --line: rgba(197, 164, 103, 0.25);
+      --ink: #152322;
+      --mute: #536563;
+      --light: #f6f8f7;
+      --light-mute: rgba(246, 248, 247, 0.75);
+      --serif: 'Noto Serif Georgian', Georgia, serif;
+      --sans: 'Noto Sans Georgian', system-ui, -apple-system, sans-serif;
+      --r: 16px;
+      --r-sm: 10px;
+      --tr: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 86px; }
-body {
-  font-family: var(--sans);
-  color: var(--ink);
-  background: var(--paper);
-  line-height: 1.65;
-  font-size: 16px;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-}
-[dir=rtl] body { font-family: 'Noto Naskh Arabic', var(--sans); line-height: 1.85; }
-[dir=rtl] h1, [dir=rtl] h2, [dir=rtl] h3 { font-family: 'Noto Naskh Arabic', var(--serif); }
-a { color: inherit; text-decoration: none; }
-img { max-width: 100%; display: block; }
-button, input, select, textarea { font: inherit; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body {
+      font-family: var(--sans);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+      font-size: 16px;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    [dir=rtl] body { font-family: 'Noto Naskh Arabic', var(--sans); line-height: 1.85; }
+    [dir=rtl] h1, [dir=rtl] h2, [dir=rtl] h3 { font-family: 'Noto Naskh Arabic', var(--serif); }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button, input, select, textarea { font: inherit; }
 
-/* Header */
-header {
-  position: fixed;
-  top: 14px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(1240px, 92%);
-  z-index: 90;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 9px 20px;
-  background: rgba(16, 31, 30, 0.84);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--line);
-  border-radius: 100px;
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
-}
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: #fff;
-  font-family: var(--serif);
-  font-weight: 700;
-  font-size: 16.5px;
-}
-.logo img {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 1.5px solid var(--gold);
-}
-.logo small {
-  display: block;
-  font-family: var(--sans);
-  font-weight: 400;
-  font-size: 11px;
-  color: var(--gold-lt);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-nav { display: flex; gap: 26px; font-size: 14.5px; font-weight: 500; color: rgba(255, 255, 255, 0.88); }
-nav a:hover { color: var(--gold-lt); }
+    /* Header */
+    header {
+      position: fixed;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1240px, 92%);
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 9px 20px;
+      background: rgba(16, 31, 30, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--line);
+      border-radius: 100px;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #fff;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 16.5px;
+    }
+    .logo img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--gold);
+    }
+    .logo small {
+      display: block;
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: 11px;
+      color: var(--gold-lt);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    nav { display: flex; gap: 26px; font-size: 14.5px; font-weight: 500; color: rgba(255, 255, 255, 0.88); }
+    nav a:hover { color: var(--gold-lt); }
 
-.langs {
-  display: flex;
-  gap: 2px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid var(--line);
-  border-radius: 100px;
-  padding: 3px;
-}
-.langs button {
-  background: none; border: 0; color: rgba(255, 255, 255, 0.8);
-  font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 100px;
-  cursor: pointer; transition: var(--tr);
-}
-.langs button[aria-pressed=true] { background: var(--gold); color: var(--bg); }
+    .langs {
+      display: flex;
+      gap: 2px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--line);
+      border-radius: 100px;
+      padding: 3px;
+    }
+    .langs button {
+      background: none; border: 0; color: rgba(255, 255, 255, 0.8);
+      font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 100px;
+      cursor: pointer; transition: var(--tr);
+    }
+    .langs button[aria-pressed=true] { background: var(--gold); color: var(--bg); }
 
-/* Hero */
-.hero {
-  position: relative;
-  min-height: 100svh;
-  display: flex;
-  align-items: center;
-  padding: 125px 4% 76px;
-  background: radial-gradient(circle at 78% 42%, rgba(36, 72, 70, 0.55) 0%, var(--bg) 74%);
-  color: var(--light);
-  overflow: hidden;
-}
-.hero-inner {
-  position: relative;
-  z-index: 2;
-  width: min(1240px, 100%);
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 44px;
-  align-items: center;
-}
-.kicker {
-  display: inline-block;
-  padding: 5px 14px;
-  border-radius: 100px;
-  background: rgba(197, 164, 103, 0.14);
-  border: 1px solid var(--line);
-  color: var(--gold-lt);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: 20px;
-}
-.hero h1 {
-  font-family: var(--serif);
-  font-size: clamp(40px, 6vw, 78px);
-  line-height: 1.1;
-  font-weight: 700;
-  margin-bottom: 20px;
-  color: #fff;
-}
-.hero p.lead {
-  font-size: clamp(17px, 1.75vw, 19px);
-  color: var(--light-mute);
-  max-width: 560px;
-  margin-bottom: 34px;
-}
-.doors {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  max-width: 640px;
-}
-.door {
-  padding: 20px 22px;
-  border-radius: var(--r);
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--line);
-  transition: var(--tr);
-}
-.door:hover {
-  background: rgba(197, 164, 103, 0.15);
-  border-color: var(--gold);
-  transform: translateY(-3px);
-}
-.door h3 {
-  font-family: var(--serif);
-  font-size: 19px;
-  color: var(--gold-lt);
-  margin-bottom: 6px;
-  display: flex;
-  justify-content: space-between;
-}
-.door h3::after { content: "→"; font-family: var(--sans); font-size: 17px; }
-[dir=rtl] .door h3::after { content: "←"; }
-.door span { font-size: 13.5px; color: var(--light-mute); display: block; }
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: 125px 4% 76px;
+      background: radial-gradient(circle at 78% 42%, rgba(36, 72, 70, 0.55) 0%, var(--bg) 74%);
+      color: var(--light);
+      overflow: hidden;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: min(1240px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 100px;
+      background: rgba(197, 164, 103, 0.14);
+      border: 1px solid var(--line);
+      color: var(--gold-lt);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(40px, 6vw, 78px);
+      line-height: 1.1;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+    .hero p.lead {
+      font-size: clamp(17px, 1.75vw, 19px);
+      color: var(--light-mute);
+      max-width: 560px;
+      margin-bottom: 34px;
+    }
+    .doors {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      max-width: 640px;
+    }
+    .door {
+      padding: 20px 22px;
+      border-radius: var(--r);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--line);
+      transition: var(--tr);
+    }
+    .door:hover {
+      background: rgba(197, 164, 103, 0.15);
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+    .door h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      color: var(--gold-lt);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .door h3::after { content: "→"; font-family: var(--sans); font-size: 17px; }
+    [dir=rtl] .door h3::after { content: "←"; }
+    .door span { font-size: 13.5px; color: var(--light-mute); display: block; }
 
-.hero-emblem { display: flex; justify-content: center; }
-.emblem-circle {
-  width: min(370px, 76vw);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  padding: 12px;
-  border: 1px solid var(--line);
-  background: radial-gradient(circle, rgba(197, 164, 103, 0.16) 0%, transparent 72%);
-  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
-}
-.emblem-circle img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-}
+    .hero-emblem { display: flex; justify-content: center; }
+    .emblem-circle {
+      width: min(370px, 76vw);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      padding: 12px;
+      border: 1px solid var(--line);
+      background: radial-gradient(circle, rgba(197, 164, 103, 0.16) 0%, transparent 72%);
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
+    }
+    .emblem-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
 
-/* Sections */
-section { padding: 96px 4%; }
-.wrap { max-width: 1240px; margin: 0 auto; }
-.sec-head { max-width: 720px; margin-bottom: 48px; }
-.sec-tag {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 8px;
-}
-.sec-head h2 {
-  font-family: var(--serif);
-  font-size: clamp(30px, 4.2vw, 48px);
-  line-height: 1.15;
-  margin-bottom: 14px;
-}
-.sec-head p { font-size: 17px; color: var(--mute); }
+    /* Sections */
+    section { padding: 96px 4%; }
+    .wrap { max-width: 1240px; margin: 0 auto; }
+    .sec-head { max-width: 720px; margin-bottom: 48px; }
+    .sec-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .sec-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(30px, 4.2vw, 48px);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .sec-head p { font-size: 17px; color: var(--mute); }
 
-/* Cards Grid */
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-.route-card {
-  position: relative;
-  border-radius: var(--r);
-  overflow: hidden;
-  background: linear-gradient(155deg, var(--surface) 0%, var(--bg) 100%);
-  border: 1px solid var(--line);
-  color: #fff;
-  min-height: 290px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 24px;
-  cursor: pointer;
-  box-shadow: 0 12px 28px rgba(16, 31, 30, 0.08);
-  transition: var(--tr);
-}
-.route-card:hover { transform: translateY(-5px); border-color: var(--gold); box-shadow: 0 20px 40px rgba(16, 31, 30, 0.16); }
-.route-card img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.75s ease;
-}
-.route-card:hover img { transform: scale(1.05); }
-.route-card.has-img::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(16, 31, 30, 0.12) 20%, rgba(16, 31, 30, 0.94) 100%);
-}
-.route-body { position: relative; z-index: 2; }
-.route-badge {
-  display: inline-block;
-  padding: 4px 11px;
-  border-radius: 100px;
-  background: rgba(197, 164, 103, 0.22);
-  border: 1px solid rgba(197, 164, 103, 0.45);
-  color: var(--gold-lt);
-  font-size: 11.5px;
-  font-weight: 600;
-  margin-bottom: 10px;
-}
-.route-card h3 { font-family: var(--serif); font-size: 21px; margin-bottom: 7px; }
-.route-card p { font-size: 14px; color: rgba(255, 255, 255, 0.85); margin-bottom: 12px; }
-.read-more {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--gold-lt);
-}
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .route-card {
+      position: relative;
+      border-radius: var(--r);
+      overflow: hidden;
+      background: linear-gradient(155deg, var(--surface) 0%, var(--bg) 100%);
+      border: 1px solid var(--line);
+      color: #fff;
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 24px;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(16, 31, 30, 0.08);
+      transition: var(--tr);
+    }
+    .route-card:hover { transform: translateY(-5px); border-color: var(--gold); box-shadow: 0 20px 40px rgba(16, 31, 30, 0.16); }
+    .route-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.75s ease;
+    }
+    .route-card:hover img { transform: scale(1.05); }
+    .route-card.has-img::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16, 31, 30, 0.12) 20%, rgba(16, 31, 30, 0.94) 100%);
+    }
+    .route-body { position: relative; z-index: 2; }
+    .route-badge {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 100px;
+      background: rgba(197, 164, 103, 0.22);
+      border: 1px solid rgba(197, 164, 103, 0.45);
+      color: var(--gold-lt);
+      font-size: 11.5px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .route-card h3 { font-family: var(--serif); font-size: 21px; margin-bottom: 7px; }
+    .route-card p { font-size: 14px; color: rgba(255, 255, 255, 0.85); margin-bottom: 12px; }
+    .read-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-lt);
+    }
 
-/* Pillars */
-.pillars {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-  margin-top: 44px;
-}
-.pillar {
-  background: var(--card);
-  padding: 22px;
-  border-radius: var(--r);
-  border: 1px solid rgba(21, 35, 34, 0.08);
-}
-.pillar strong { display: block; font-family: var(--serif); font-size: 18px; color: var(--ink); margin-bottom: 6px; }
-.pillar span { font-size: 14px; color: var(--mute); display: block; }
+    /* Pillars */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 44px;
+    }
+    .pillar {
+      background: var(--card);
+      padding: 22px;
+      border-radius: var(--r);
+      border: 1px solid rgba(21, 35, 34, 0.08);
+    }
+    .pillar strong { display: block; font-family: var(--serif); font-size: 18px; color: var(--ink); margin-bottom: 6px; }
+    .pillar span { font-size: 14px; color: var(--mute); display: block; }
 
-/* Outbound Section */
-.out { background: var(--bg); color: var(--light); }
-.out .sec-head h2 { color: #fff; }
-.out .sec-head p { color: var(--light-mute); }
+    /* Outbound Section */
+    .out { background: var(--bg); color: var(--light); }
+    .out .sec-head h2 { color: #fff; }
+    .out .sec-head p { color: var(--light-mute); }
 
-.dest-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-.dest-card {
-  position: relative;
-  border-radius: var(--r);
-  overflow: hidden;
-  background: linear-gradient(160deg, rgba(23, 43, 42, 0.95) 0%, rgba(16, 31, 30, 0.98) 100%);
-  border: 1px solid var(--line);
-  min-height: 230px;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  cursor: pointer;
-  transition: var(--tr);
-}
-.dest-card img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.42;
-  transition: var(--tr);
-}
-.dest-card.has-img::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(16, 31, 30, 0.28) 0%, rgba(16, 31, 30, 0.94) 100%);
-}
-.dest-card:hover { border-color: var(--gold); transform: translateY(-4px); }
-.dest-card:hover img { opacity: 0.62; transform: scale(1.04); }
-.dest-top, .dest-bot { position: relative; z-index: 2; }
-.dest-region {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--gold-lt);
-  background: rgba(16, 31, 30, 0.72);
-  padding: 4px 11px;
-  border-radius: 100px;
-  border: 1px solid var(--line);
-}
-.dest-bot h3 { font-family: var(--serif); font-size: 23px; color: #fff; margin-bottom: 5px; }
-.dest-bot p { font-size: 14px; color: var(--light-mute); margin-bottom: 12px; }
+    /* Private Aviation Section */
+    .private-aviation {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin: 0 0 36px;
+      padding: 22px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+    }
+    .private-aviation-image {
+      flex: 1.15;
+      overflow: hidden;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--line);
+    }
+    .private-aviation-image img {
+      width: 100%;
+      height: 245px;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .private-aviation:hover .private-aviation-image img {
+      transform: scale(1.03);
+    }
+    .private-aviation-content {
+      flex: 1;
+    }
+    .private-aviation-content span {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+    }
+    .private-aviation-content h2 {
+      font-family: var(--serif);
+      font-size: 24px;
+      line-height: 1.25;
+      margin: 10px 0 12px;
+      color: #fff;
+    }
+    .private-aviation-content p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--light-mute);
+      margin: 0;
+    }
+    @media (max-width: 700px) {
+      .private-aviation {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+        padding: 16px;
+        margin-bottom: 28px;
+      }
+      .private-aviation-image,
+      .private-aviation-content {
+        width: 100%;
+      }
+      .private-aviation-image img {
+        height: 210px;
+      }
+      .private-aviation-content h2 {
+        font-size: 21px;
+      }
+    }
 
-.out-note {
-  margin-top: 32px;
-  padding: 20px 24px;
-  border-radius: var(--r);
-  background: rgba(255, 255, 255, 0.04);
-  border-inline-start: 3px solid var(--gold);
-  color: var(--light-mute);
-  font-size: 15px;
-  max-width: 780px;
-}
+    .dest-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .dest-card {
+      position: relative;
+      border-radius: var(--r);
+      overflow: hidden;
+      background: linear-gradient(160deg, rgba(23, 43, 42, 0.95) 0%, rgba(16, 31, 30, 0.98) 100%);
+      border: 1px solid var(--line);
+      min-height: 230px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: var(--tr);
+    }
+    .dest-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.42;
+      transition: var(--tr);
+    }
+    .dest-card.has-img::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16, 31, 30, 0.28) 0%, rgba(16, 31, 30, 0.94) 100%);
+    }
+    .dest-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+    .dest-card:hover img { opacity: 0.62; transform: scale(1.04); }
+    .dest-top, .dest-bot { position: relative; z-index: 2; }
+    .dest-region {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      background: rgba(16, 31, 30, 0.72);
+      padding: 4px 11px;
+      border-radius: 100px;
+      border: 1px solid var(--line);
+    }
+    .dest-bot h3 { font-family: var(--serif); font-size: 23px; color: #fff; margin-bottom: 5px; }
+    .dest-bot p { font-size: 14px; color: var(--light-mute); margin-bottom: 12px; }
 
-.partner-box {
-  margin-top: 20px;
-  padding: 18px 22px;
-  border-radius: var(--r);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--line);
-  max-width: 480px;
-}
-.partner-img {
-  width: 100%;
-  max-height: 240px;
-  object-fit: cover;
-  border-radius: var(--r-sm);
-  margin-bottom: 14px;
-  border: 1px solid var(--line);
-}
-.partner-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 14.5px;
-  font-weight: 600;
-  color: var(--gold-lt);
-}
-.partner-link:hover { color: #fff; text-decoration: underline; }
+    .out-note {
+      margin-top: 32px;
+      padding: 20px 24px;
+      border-radius: var(--r);
+      background: rgba(255, 255, 255, 0.04);
+      border-inline-start: 3px solid var(--gold);
+      color: var(--light-mute);
+      font-size: 15px;
+      max-width: 780px;
+    }
 
-/* Contact & Simple Form */
-.contact-grid {
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 36px;
-  align-items: start;
-}
-.contact-box {
-  background: var(--bg);
-  color: var(--light);
-  padding: 32px;
-  border-radius: var(--r);
-  border: 1px solid var(--line);
-}
-.contact-box h3 { font-family: var(--serif); font-size: 24px; color: var(--gold-lt); margin-bottom: 10px; }
-.contact-box p { color: var(--light-mute); font-size: 14.5px; margin-bottom: 24px; }
-.c-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 14px 16px;
-  border-radius: var(--r-sm);
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--line);
-  margin-bottom: 12px;
-}
-.c-row small { display: block; font-size: 11px; color: var(--gold-lt); text-transform: uppercase; letter-spacing: 0.06em; }
-.c-row strong { font-size: 14.5px; color: #fff; font-weight: 500; word-break: break-all; }
-.copy-btn {
-  background: rgba(255, 255, 255, 0.12);
-  border: 0;
-  color: #fff;
-  font-size: 12px;
-  padding: 5px 11px;
-  border-radius: 100px;
-  cursor: pointer;
-  margin-inline-start: 8px;
-  flex-shrink: 0;
-}
-.copy-btn:hover { background: var(--gold); color: var(--bg); }
+    .partner-box {
+      margin-top: 20px;
+      padding: 18px 22px;
+      border-radius: var(--r);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line);
+      max-width: 480px;
+    }
+    .partner-img {
+      width: 100%;
+      max-height: 240px;
+      object-fit: cover;
+      border-radius: var(--r-sm);
+      margin-bottom: 14px;
+      border: 1px solid var(--line);
+    }
+    .partner-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--gold-lt);
+    }
+    .partner-link:hover { color: #fff; text-decoration: underline; }
 
-.form-box {
-  background: var(--card);
-  padding: 32px;
-  border-radius: var(--r);
-  border: 1px solid rgba(21, 35, 34, 0.08);
-  box-shadow: 0 16px 36px rgba(16, 31, 30, 0.05);
-}
-.f-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.f-field { display: flex; flex-direction: column; gap: 5px; }
-.f-field.full { grid-column: 1 / -1; }
-.f-field label { font-size: 12.5px; font-weight: 600; color: var(--ink); }
-.f-field input, .f-field select, .f-field textarea {
-  width: 100%;
-  padding: 12px 14px;
-  border-radius: var(--r-sm);
-  border: 1px solid rgba(21, 35, 34, 0.18);
-  background: #fafbfa;
-  color: var(--ink);
-  font-size: 14.5px;
-}
-.f-field input:focus, .f-field select:focus, .f-field textarea:focus {
-  outline: none;
-  border-color: var(--gold);
-  background: #fff;
-}
-.f-field textarea { min-height: 84px; resize: vertical; }
+    /* Contact & Simple Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .contact-box {
+      background: var(--bg);
+      color: var(--light);
+      padding: 32px;
+      border-radius: var(--r);
+      border: 1px solid var(--line);
+    }
+    .contact-box h3 { font-family: var(--serif); font-size: 24px; color: var(--gold-lt); margin-bottom: 10px; }
+    .contact-box p { color: var(--light-mute); font-size: 14.5px; margin-bottom: 24px; }
+    .c-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-radius: var(--r-sm);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--line);
+      margin-bottom: 12px;
+    }
+    .c-row small { display: block; font-size: 11px; color: var(--gold-lt); text-transform: uppercase; letter-spacing: 0.06em; }
+    .c-row strong { font-size: 14.5px; color: #fff; font-weight: 500; word-break: break-all; }
+    .copy-btn {
+      background: rgba(255, 255, 255, 0.12);
+      border: 0;
+      color: #fff;
+      font-size: 12px;
+      padding: 5px 11px;
+      border-radius: 100px;
+      cursor: pointer;
+      margin-inline-start: 8px;
+      flex-shrink: 0;
+    }
+    .copy-btn:hover { background: var(--gold); color: var(--bg); }
 
-.check-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 14px;
-  border-radius: var(--r-sm);
-  background: #f4f6f4;
-  font-size: 14px;
-  cursor: pointer;
-}
-.check-row input { width: 17px; height: 17px; accent-color: var(--bg); }
+    .form-box {
+      background: var(--card);
+      padding: 32px;
+      border-radius: var(--r);
+      border: 1px solid rgba(21, 35, 34, 0.08);
+      box-shadow: 0 16px 36px rgba(16, 31, 30, 0.05);
+    }
+    .f-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .f-field { display: flex; flex-direction: column; gap: 5px; }
+    .f-field.full { grid-column: 1 / -1; }
+    .f-field label { font-size: 12.5px; font-weight: 600; color: var(--ink); }
+    .f-field input, .f-field select, .f-field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--r-sm);
+      border: 1px solid rgba(21, 35, 34, 0.18);
+      background: #fafbfa;
+      color: var(--ink);
+      font-size: 14.5px;
+    }
+    .f-field input:focus, .f-field select:focus, .f-field textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: #fff;
+    }
+    .f-field textarea { min-height: 84px; resize: vertical; }
 
-.f-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
-.btn {
-  padding: 14px 20px;
-  border-radius: 100px;
-  font-weight: 600;
-  font-size: 14.5px;
-  cursor: pointer;
-  border: 1.5px solid transparent;
-  transition: var(--tr);
-}
-.btn-main { background: var(--surface); color: #fff; }
-.btn-main:hover { background: var(--gold); color: var(--bg); }
-.btn-sec { background: transparent; color: var(--ink); border-color: rgba(21, 35, 34, 0.25); }
-.btn-sec:hover { background: var(--surface); color: #fff; border-color: var(--surface); }
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: var(--r-sm);
+      background: #f4f6f4;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .check-row input { width: 17px; height: 17px; accent-color: var(--bg); }
 
-/* Detail Modal */
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 200;
-  background: rgba(10, 20, 19, 0.76);
-  backdrop-filter: blur(8px);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-.modal-backdrop.open { display: flex; }
-.modal-card {
-  width: min(640px, 100%);
-  max-height: 88svh;
-  overflow-y: auto;
-  background: var(--card);
-  color: var(--ink);
-  border-radius: var(--r);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
-  position: relative;
-}
-.modal-hero {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  background: var(--surface);
-  display: none;
-}
-.modal-hero.show { display: block; }
-.modal-body { padding: 26px 28px 30px; }
-.modal-meta {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin-bottom: 6px;
-}
-.modal-card h3 { font-family: var(--serif); font-size: 25px; margin-bottom: 12px; color: var(--ink); }
-.modal-card p { font-size: 15.5px; color: var(--mute); line-height: 1.75; margin-bottom: 24px; }
-.modal-close {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 0;
-  background: rgba(16, 31, 30, 0.78);
-  color: #fff;
-  font-size: 18px;
-  cursor: pointer;
-}
-[dir=rtl] .modal-close { right: auto; left: 14px; }
-.modal-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .f-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+    .btn {
+      padding: 14px 20px;
+      border-radius: 100px;
+      font-weight: 600;
+      font-size: 14.5px;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: var(--tr);
+    }
+    .btn-main { background: var(--surface); color: #fff; }
+    .btn-main:hover { background: var(--gold); color: var(--bg); }
+    .btn-sec { background: transparent; color: var(--ink); border-color: rgba(21, 35, 34, 0.25); }
+    .btn-sec:hover { background: var(--surface); color: #fff; border-color: var(--surface); }
 
-/* Footer */
-footer {
-  background: #0a1413;
-  color: rgba(255, 255, 255, 0.65);
-  padding: 38px 4%;
-  font-size: 14px;
-}
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
-footer a { color: var(--gold-lt); margin-inline-start: 20px; }
+    /* Detail Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(10, 20, 19, 0.76);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      width: min(640px, 100%);
+      max-height: 88svh;
+      overflow-y: auto;
+      background: var(--card);
+      color: var(--ink);
+      border-radius: var(--r);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+      position: relative;
+    }
+    .modal-hero {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: var(--surface);
+      display: none;
+    }
+    .modal-hero.show { display: block; }
+    .modal-body { padding: 26px 28px 30px; }
+    .modal-meta {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+    .modal-card h3 { font-family: var(--serif); font-size: 25px; margin-bottom: 12px; color: var(--ink); }
+    .modal-card p { font-size: 15.5px; color: var(--mute); line-height: 1.75; margin-bottom: 24px; }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(16, 31, 30, 0.78);
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    [dir=rtl] .modal-close { right: auto; left: 14px; }
+    .modal-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
-@media (max-width: 960px) {
-  nav { display: none; }
-  .hero-inner { grid-template-columns: 1fr; }
-  .hero-emblem { order: -1; justify-content: flex-start; }
-  .emblem-circle { width: 120px; padding: 5px; }
-  .cards-grid, .dest-grid { grid-template-columns: 1fr 1fr; }
-  .pillars { grid-template-columns: 1fr 1fr; }
-  .contact-grid { grid-template-columns: 1fr; }
-}
-@media (max-width: 600px) {
-  .logo small { display: none; }
-  .cards-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors { grid-template-columns: 1fr; }
-  .contact-box, .form-box, .modal-body { padding: 22px; }
-}
-</style>
+    /* Footer */
+    footer {
+      background: #0a1413;
+      color: rgba(255, 255, 255, 0.65);
+      padding: 38px 4%;
+      font-size: 14px;
+    }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+    footer a { color: var(--gold-lt); margin-inline-start: 20px; }
+
+    @media (max-width: 960px) {
+      nav { display: none; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-emblem { order: -1; justify-content: flex-start; }
+      .emblem-circle { width: 120px; padding: 5px; }
+      .cards-grid, .dest-grid { grid-template-columns: 1fr 1fr; }
+      .pillars { grid-template-columns: 1fr 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .logo small { display: none; }
+      .cards-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors { grid-template-columns: 1fr; }
+      .contact-box, .form-box, .modal-body { padding: 22px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -653,6 +723,26 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
         <h2 data-i="out_h"></h2>
         <p data-i="out_p"></p>
       </div>
+
+      <!-- PRIVATE AVIATION SECTION -->
+      <section class="private-aviation" aria-label="Private Aviation and Exclusive Travel">
+        <div class="private-aviation-image">
+          <img
+            src="Screenshot_20261204_224628_Facebook.jpg"
+            alt="Private aviation and exclusive travel"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="private-aviation-content">
+          <span data-i="av_tag">EXCLUSIVE TRAVEL EXPERIENCE</span>
+          <h2 data-i="av_h">Private Aviation &amp; Exclusive Travel</h2>
+          <p data-i="av_p">
+            პირადი ავიაციის ესთეტიკა და ინდივიდუალური
+            მოგზაურობის გამოცდილება.
+          </p>
+        </div>
+      </section>
 
       <div class="dest-grid" id="destGrid"></div>
 
@@ -774,23 +864,6 @@ footer a { color: var(--gold-lt); margin-inline-start: 20px; }
 const WA = "995599426782";
 const MAIL = "tworoots.travel.georgia@gmail.com";
 
-/*
-  ატვირთული ფოტოები:
-  - ლოგო: Screenshot_20261130_091925_ChatGPT.jpg
-  - ჩარგალი · ფშავ-ხევსურეთი: Screenshot_20261201_192622_Gallery.jpg
-  - მაღალმთიანეთი: Screenshot_20261106_164300_ChatGPT.jpg
-  - მთის ბილიკები: file_0000000063d4821195e5cd40c747a1d5.png
-  - მდინარე და ხეობა: file_0000000014408211b33bac4432c295f6.png
-  - დახვედრა და სუფრა: file_00000000d518820e9dc464b24bda4ee4.png
-  - გზები და გადაფრენები: Screenshot_20261204_224628_Facebook.jpg
-  - პარტნიორი (Great Times Tours & Travel): Screenshot_20261201_191014_Chrome.jpg
-  - კენია: IMG-20260624-WA0009.jpg
-  - უგანდა: file_00000000311482119bb9a60fa70fd6ab.png
-  - ტანზანია: file_000000009090821195a8fd0b1d17a9ba.png
-  - ეგვიპტე: file_00000000488882119be3ce6b40bf8e3e.png
-  - დუბაი: file_000000009eec82119b1fa3bf0834d77d.png
-  - იორდანია: file_00000000a33c8211894fcb81bf6c32e8.png
-*/
 const GEORGIA_ROUTES = [
   { key: "psh", img: "Screenshot_20261201_192622_Gallery.jpg" },
   { key: "kaz", img: "Screenshot_20261106_164300_ChatGPT.jpg" },
@@ -854,6 +927,10 @@ const T = {
     out_h: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა",
     out_p: "პირადად დაგეგმილი მარშრუტები — დამოუკიდებლად ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
 
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
+    av_h: "Private Aviation & Exclusive Travel",
+    av_p: "პირადი ავიაციის ესთეტიკა, კონფიდენციალური ლოგისტიკა და ინდივიდუალური მოგზაურობის გამოცდილება საერთაშორისო მიმართულებებზე.",
+
     ken: "კენია", ken_d: "საფარი, ველური ბუნება და ეგზოტიკური აფრიკული მარშრუტები.", ken_r: "ეგზოტიკური აფრიკა",
     uga: "უგანდა", uga_d: "ბუნებრივი პეიზაჟები, ტბები და თავგადასავლების მარშრუტები.", uga_r: "ეგზოტიკური აფრიკა",
     tan: "ტანზანია", tan_d: "სავანა, ველური ბუნება და სანაპირო დასვენება.", tan_r: "ეგზოტიკური აფრიკა",
@@ -873,7 +950,7 @@ const T = {
     copy: "კოპირება", copied: "დაკოპირდა",
     lbl_name: "სახელი", ph_name: "თქვენი სახელი",
     lbl_trip: "მარშრუტი / მიმართულება",
-    lbl_date: "თარიღები", ph_date: "მაგ: ივლისი 2026 ან მოქნილი",
+    lbl_date: "თარიღები", ph_date: "მაგ: 2026 ან მოქნილი",
     lbl_guests: "სტუმრები", ph_guests: "მაგ: 2 სტუმარი",
     lbl_comp: "მსურს თანმხლები წარმომადგენელი",
     lbl_note: "დამატებითი ინფორმაცია", ph_note: "თქვენი სურვილები ან კითხვები...",
@@ -928,6 +1005,10 @@ const T = {
     out_h: "Middle East & Exotic Africa",
     out_p: "Personally planned journeys — independent with local support or accompanied by a travel representative.",
 
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
+    av_h: "Private Aviation & Exclusive Travel",
+    av_p: "Bespoke private aviation aesthetics, discreet coordination, and tailored journeys across international routes.",
+
     ken: "Kenya", ken_d: "Safari, wildlife and exotic African journeys.", ken_r: "Exotic Africa",
     uga: "Uganda", uga_d: "Natural scenery, lakes and adventure routes.", uga_r: "Exotic Africa",
     tan: "Tanzania", tan_d: "Savanna, wildlife and coastal relaxation.", tan_r: "Exotic Africa",
@@ -947,158 +1028,166 @@ const T = {
     copy: "Copy", copied: "Copied",
     lbl_name: "Name", ph_name: "Your name",
     lbl_trip: "Route / Destination",
-    lbl_date: "Dates", ph_date: "e.g. July 2026 or flexible",
+    lbl_date: "Dates", ph_date: "e.g. Flexible dates",
     lbl_guests: "Guests", ph_guests: "e.g. 2 guests",
     lbl_comp: "Include an accompanying travel representative",
     lbl_note: "Notes", ph_note: "Your preferences or questions...",
     trip0: "Select a route",
-    trip_in: "Georgia", trip_out: "Middle East & Exotic Africa", trip_c: "Custom Itinerary",
+    trip_in: "Georgia", trip_out: "Middle East & Exotic Africa", trip_c: "Custom itinerary",
     btn_wa: "Send via WhatsApp", btn_mail: "Send via Email",
-    m_book: "Proceed to booking", m_close: "Close",
+    m_book: "Proceed to Booking", m_close: "Close",
     foot: "© 2026 Two Roots Travel Georgia"
   },
 
   ru: {
-    kicker: "Частные поездки и личные маршруты",
+    kicker: "Частные путешествия и индивидуальные маршруты",
     nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_book: "Контакты",
     h1: "Два корня. Один путь.",
-    lead: "Частные путешествия по Грузии и лично спланированные поездки на Ближний Восток и в экзотическую Африку.",
+    lead: "Частные путешествия по Грузии и индивидуальные маршруты на Ближний Восток и в экзотическую Африку.",
     d1_t: "Путешествия по Грузии", d1_d: "Горы, ущелья, Чаргали и местный опыт",
     d2_t: "Ближний Восток и экзотическая Африка", d2_d: "Кения, Уганда, Танзания, Египет, Дубай и Иордания",
     in_tag: "Грузия",
     in_h: "Маршруты по Грузии",
-    in_p: "Нажмите на карточку, чтобы сначала прочитать подробности. Переход к бронированию — только по вашему выбору.",
+    in_p: "Нажмите на карточку, чтобы прочитать подробности. К форме заявки вы перейдёте после ознакомления.",
 
-    psh_m: "Чаргали · Пшав-Хевсуретия",
-    psh_t: "Чаргали: природа и творчество Важа-Пшавелы",
-    psh_d: "Поездка в Чаргали, посещение дома-музея Важа-Пшавелы, знакомство с миром поэта, горной природой и маршрутами Пшав-Хевсуретии.",
+    psh_m: "Чаргали · Пшав-Хевсурети",
+    psh_t: "Чаргали: природа и творчество Важа Пшавела",
+    psh_d: "Поездка в Чаргали, посещение дома-музея Важа Пшавела, знакомство с миром поэта, горной природой и долинами Пшав-Хевсурети.",
 
     kaz_m: "Высокогорье",
     kaz_t: "Виды Казбеги и горные маршруты",
-    kaz_d: "Горные панорамы, свежий воздух и спокойное путешествие по высокогорным направлениям.",
+    kaz_d: "Панорамные горные виды, чистый воздух и спокойное путешествие по высокогорным маршрутам.",
 
     hrs_m: "Горные тропы",
     hrs_t: "Конные прогулки в горах",
-    hrs_d: "Индивидуальные конные прогулки по горным тропам и лугам в комфортном темпе.",
+    hrs_d: "Индивидуальные прогулки верхом по горным тропам и лугам с учётом вашего опыта и темпа.",
 
     raf_m: "Река и ущелье",
     raf_t: "Рафтинг",
-    raf_d: "Сплав по реке с опытными местными инструкторами и снаряжением безопасности.",
+    raf_d: "Сплав по реке в сопровождении опытных инструкторов и с соблюдением правил безопасности.",
 
-    hos_m: "Приём и супра",
+    hos_m: "Встреча и супра",
     hos_t: "Встреча гостей и традиционная супра",
-    hos_d: "Тёплый приём, местные блюда, традиционная супра и внимательное гостеприимство.",
+    hos_d: "Тёплый приём, местные блюда, традиционная супра и искреннее гостеприимство.",
 
-    shat_m: "Маршруты и перелёты",
+    shat_m: "Дороги и перелёты",
     shat_t: "Горные виды и транспортные маршруты",
-    shat_d: "Продуманная логистика и планирование маршрутов с учётом горных и региональных точек.",
+    shat_d: "Продуманная логистика и планирование поездок между высокогорными и региональными точками.",
 
     m1_t: "Местный гид", m1_d: "Исторический и культурный контекст маршрута.",
-    m2_t: "Опытный водитель", m2_d: "Безопасные поездки по горным дорогам.",
-    m3_t: "Тёплый приём", m3_d: "Внимательная встреча с момента прибытия.",
-    m4_t: "Личный подход", m4_d: "Маршрут под ваш ритм и интересы.",
+    m2_t: "Опытный водитель", m2_d: "Безопасное и спокойное вождение в горах.",
+    m3_t: "Тёплый приём", m3_d: "Внимательная встреча с первых минут.",
+    m4_t: "Личный план", m4_d: "Маршрут под ваш темп и интересы.",
 
-    out_tag: "Зарубежные направления",
+    out_tag: "Международные направления",
     out_h: "Ближний Восток и экзотическая Африка",
-    out_p: "Лично спланированные поездки — самостоятельно с местной поддержкой или в сопровождении представителя.",
+    out_p: "Индивидуальные маршруты — самостоятельно при местной поддержке или в сопровождении представителя.",
+
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
+    av_h: "Private Aviation & Exclusive Travel",
+    av_p: "Эстетика частной авиации, продуманная логистика и индивидуальный формат путешествий по международным направлениям.",
 
     ken: "Кения", ken_d: "Сафари, дикая природа и экзотические африканские маршруты.", ken_r: "Экзотическая Африка",
-    uga: "Уганда", uga_d: "Природные пейзажи, озёра и маршруты приключений.", uga_r: "Экзотическая Африка",
-    tan: "Танзания", tan_d: "Саванна, дикая природа и отдых у побережья.", tan_r: "Экзотическая Африка",
+    uga: "Уганда", uga_d: "Природные пейзажи, озёра и приключенческие маршруты.", uga_r: "Экзотическая Африка",
+    tan: "Танзания", tan_d: "Саванна, дикая природа и отдых на побережье.", tan_r: "Экзотическая Африка",
     egy: "Египет", egy_d: "Древние памятники, Нил и Красное море.", egy_r: "Экзотическая Африка",
-    dub: "Дубай", dub_d: "Современный город, пустыня и комфорт.", dub_r: "Ближний Восток",
-    jor: "Иордания", jor_d: "Пустыня, исторические места и восточное гостеприимство.", jor_r: "Ближний Восток",
+    dub: "Дубай", dub_d: "Современный мегаполис, пустыня и комфорт.", dub_r: "Ближний Восток",
+    jor: "Иордания", jor_d: "Пустынные пейзажи, исторические места и спокойный приём.", jor_r: "Ближний Восток",
 
     out_more: "Подробнее →",
-    out_n: "Путешествуйте с местной поддержкой или в сопровождении опытного представителя.",
+    out_n: "Путешествуйте при местной поддержке или в сопровождении опытного представителя.",
     partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
 
     bk_tag: "Заявка и контакты",
-    bk_h: "Напишите нам",
-    bk_p: "Заполните короткую форму и отправьте в WhatsApp или на почту.",
+    bk_h: "Свяжитесь с нами",
+    bk_p: "Заполните короткую форму и отправьте через WhatsApp или по электронной почте.",
     dir_h: "Прямые контакты",
-    dir_p: "Свяжитесь с нами в WhatsApp, по телефону или email.",
+    dir_p: "Свяжитесь с нами напрямую в WhatsApp, по телефону или по почте.",
     copy: "Копировать", copied: "Скопировано",
     lbl_name: "Имя", ph_name: "Ваше имя",
-    lbl_trip: "Маршрут / Направление",
-    lbl_date: "Даты", ph_date: "Напр. июль 2026 или гибко",
-    lbl_guests: "Гости", ph_guests: "Напр. 2 гостя",
+    lbl_trip: "Маршрут / направление",
+    lbl_date: "Даты", ph_date: "Напр.: гибкие даты",
+    lbl_guests: "Гости", ph_guests: "Напр.: 2 гостя",
     lbl_comp: "Нужен сопровождающий представитель",
-    lbl_note: "Комментарий", ph_note: "Ваши пожелания или вопросы...",
+    lbl_note: "Дополнительно", ph_note: "Ваши пожелания или вопросы...",
     trip0: "Выберите маршрут",
     trip_in: "Грузия", trip_out: "Ближний Восток и экзотическая Африка", trip_c: "Индивидуальный маршрут",
-    btn_wa: "Отправить в WhatsApp", btn_mail: "Отправить по почте",
-    m_book: "Перейти к бронированию", m_close: "Закрыть",
+    btn_wa: "Отправить в WhatsApp", btn_mail: "Отправить по Email",
+    m_book: "Перейти к заявке", m_close: "Закрыть",
     foot: "© 2026 Two Roots Travel Georgia"
   },
 
   ar: {
-    kicker: "رحلات خاصة ومسارات شخصية",
+    kicker: "رحلات خاصة ومسارات مصممة شخصياً",
     nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_book: "تواصل معنا",
     h1: "جذران. رحلة واحدة.",
-    lead: "رحلات خاصة داخل جورجيا ورحلات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
-    d1_t: "رحلات داخل جورجيا", d1_d: "جبال ووديان وتشارغالي وتجربة محلية",
+    lead: "رحلات خاصة في جورجيا ومسارات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
+    d1_t: "السفر في جورجيا", d1_d: "الجبال والوديان وتشارغالي والتجربة المحلية",
     d2_t: "الشرق الأوسط وأفريقيا الاستوائية", d2_d: "كينيا وأوغندا وتنزانيا ومصر ودبي والأردن",
     in_tag: "جورجيا",
-    in_h: "مسارات داخل جورجيا",
-    in_p: "اضغط على أي بطاقة لقراءة التفاصيل أولاً، ثم انتقل إلى الحجز متى ما رغبت.",
+    in_h: "مسارات في جورجيا",
+    in_p: "اضغط على أي بطاقة لقراءة التفاصيل أولاً. تنتقل إلى نموذج الحجز فقط عندما تختار المتابعة.",
 
     psh_m: "تشارغالي · بشاف-خيفسوريتي",
     psh_t: "تشارغالي: طبيعة وأعمال فاجا بشافيلا",
-    psh_d: "زيارة تشارغالي ومنزل متحف الشاعر فاجا بشافيلا والتعرف على عالمه والطبيعة الجبلية ومسارات بشاف-خيفسوريتي.",
+    psh_d: "زيارة تشارغالي ومتحف فاجا بشافيلا والتعرف على عالم الشاعر وطبيعة الجبال ووديان بشاف-خيفسوريتي.",
 
     kaz_m: "المرتفعات",
     kaz_t: "إطلالات كازبيغي ومسارات الجبال",
-    kaz_d: "مناظر جبلية وهواء نقي وتنقل هادئ عبر المرتفعات.",
+    kaz_d: "إطلالات جبلية وهواء نقي وتنقل هادئ عبر المسارات الجبلية.",
 
-    hrs_m: "مسارات جبلية",
+    hrs_m: "دروب الجبال",
     hrs_t: "ركوب الخيل في الجبال",
-    hrs_d: "جولات خيل خاصة عبر المسارات والمروج الجبلية بما يناسب خبرتك.",
+    hrs_d: "جولات خاصة على الخيل بين الدروب والمروج الجبلية بما يناسب خبرتك ووتيرتك.",
 
-    raf_m: "نهر ووادي",
-    raf_t: "التجديف النهري",
-    raf_d: "تجديف نهري بإشراف مدربين محليين ومعدات أمان.",
+    raf_m: "النهر والوادي",
+    raf_t: "التجديف في النهر",
+    raf_d: "تجربة تجديف بإشراف مرشدين محليين ومع الالتزام الكامل بقواعد السلامة.",
 
-    hos_m: "استقبال وسوبرا",
+    hos_m: "الاستقبال والضيافة",
     hos_t: "استقبال الضيوف والمائدة التقليدية",
-    hos_d: "استقبال دافئ وأطباق محلية ومائدة تقليدية وضيافة صادقة.",
+    hos_d: "استقبال دافئ وأطباق محلية ومائدة تقليدية وضيافة أصيلة.",
 
-    shat_m: "مسارات وتنقلات",
-    shat_t: "إطلالات جبلية ونقاط التنقل",
-    shat_d: "تخطيط مدروس للمسارات ونقاط التنقل الجبلية والإقليمية.",
+    shat_m: "الطرق والرحلات",
+    shat_t: "إطلالات الجبال ومسارات التنقل",
+    shat_d: "تنظيم مدروس للمسارات والتنقل بين المرتفعات والوجهات الإقليمية.",
 
     m1_t: "مرشد محلي", m1_d: "سياق تاريخي وثقافي للمسار.",
-    m2_t: "سائق خبير", m2_d: "تنقل آمن ومريح في الطرق الجبلية.",
-    m3_t: "استقبال دافئ", m3_d: "عناية بالضيف منذ لحظة الوصول.",
-    m4_t: "تخطيط شخصي", m4_d: "مسار يناسب وتيرتك واهتماماتك.",
+    m2_t: "سائق خبير", m2_d: "قيادة آمنة ومستقرة في الطرق الجبلية.",
+    m3_t: "استقبال حافل", m3_d: "اهتمام وضيافة منذ لحظة الوصول.",
+    m4_t: "تخطيط شخصي", m4_d: "مسار مصمم حسب وتيرتك واهتماماتك.",
 
-    out_tag: "وجهات دولية",
+    out_tag: "الوجهات الدولية",
     out_h: "الشرق الأوسط وأفريقيا الاستوائية",
-    out_p: "رحلات مخططة شخصياً — مستقلة بدعم محلي أو برفقة ممثل سفر.",
+    out_p: "مسارات مخططة شخصياً — بشكل مستقل مع دعم محلي أو برفقة ممثل سفر.",
 
-    ken: "كينيا", ken_d: "سفاري وحياة برية ومسارات أفريقية استوائية.", ken_r: "أفريقيا الاستوائية",
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
+    av_h: "Private Aviation & Exclusive Travel",
+    av_p: "طابع الطيران الخاص وتنسيق دقيق وتجربة سفر مصممة بعناية عبر الوجهات الدولية.",
+
+    ken: "كينيا", ken_d: "رحلات السفاري والحياة البرية ومسارات أفريقية مميزة.", ken_r: "أفريقيا الاستوائية",
     uga: "أوغندا", uga_d: "مناظر طبيعية وبحيرات ومسارات مغامرة.", uga_r: "أفريقيا الاستوائية",
-    tan: "تنزانيا", tan_d: "سافانا وحياة برية واستجمام ساحلي.", tan_r: "أفريقيا الاستوائية",
-    egy: "مصر", egy_d: "آثار قديمة والنيل والبحر الأحمر.", egy_r: "أفريقيا الاستوائية",
-    dub: "دبي", dub_d: "مدينة عصرية وصحراء وراحة.", dub_r: "الشرق الأوسط",
-    jor: "الأردن", jor_d: "صحراء ومواقع تراثية وضيافة هادئة.", jor_r: "الشرق الأوسط",
+    tan: "تنزانيا", tan_d: "السافانا والحياة البرية والاستجمام الساحلي.", tan_r: "أفريقيا الاستوائية",
+    egy: "مصر", egy_d: "آثار تاريخية عريقة والنيل والبحر الأحمر.", egy_r: "أفريقيا الاستوائية",
+    dub: "دبي", dub_d: "مدينة عصرية وصحراء وإقامة مريحة.", dub_r: "الشرق الأوسط",
+    jor: "الأردن", jor_d: "مناظر صحراوية ومواقع تراثية وضيافة هادئة.", jor_r: "الشرق الأوسط",
 
-    out_more: "قراءة التفاصيل ←",
-    out_n: "سافر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
-    partner_lbl: "شريك شرق أفريقيا: Great Times Tours & Travel ←",
+    out_more: "عرض التفاصيل ←",
+    out_n: "يمكن السفر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
+    partner_lbl: "شريكنا في شرق أفريقيا: Great Times Tours & Travel ←",
 
     bk_tag: "الحجز والتواصل",
     bk_h: "تواصل معنا",
-    bk_p: "املأ النموذج القصير وأرسله عبر واتساب أو البريد الإلكتروني.",
+    bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
     dir_h: "تواصل مباشر",
     dir_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
     copy: "نسخ", copied: "تم النسخ",
     lbl_name: "الاسم", ph_name: "اسمك",
     lbl_trip: "المسار / الوجهة",
-    lbl_date: "التواريخ", ph_date: "مثال: يوليو 2026 أو مرن",
-    lbl_guests: "الضيوف", ph_guests: "مثال: ضيفان",
-    lbl_comp: "أرغب بمرافقة ممثل سفر",
-    lbl_note: "ملاحظات", ph_note: "رغباتك أو أسئلتك...",
+    lbl_date: "التواريخ", ph_date: "مثال: مواعيد مرنة",
+    lbl_guests: "عدد الضيوف", ph_guests: "مثال: ضيفان",
+    lbl_comp: "أرغب في مرافقة ممثل سفر",
+    lbl_note: "معلومات إضافية", ph_note: "تفضيلاتك أو أسئلتك...",
     trip0: "اختر المسار",
     trip_in: "جورجيا", trip_out: "الشرق الأوسط وأفريقيا الاستوائية", trip_c: "مسار مخصص",
     btn_wa: "إرسال عبر واتساب", btn_mail: "إرسال عبر البريد",
@@ -1107,149 +1196,201 @@ const T = {
   }
 };
 
-let lang = "ka";
-let activeRouteKey = "";
+let currentLang = "ka";
+let selectedTripLabel = "";
 
+function applyLang(lang) {
+  currentLang = lang;
+  const dict = T[lang] || T.ka;
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll(".langs button").forEach(btn => {
+    btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+  });
+
+  document.querySelectorAll("[data-i]").forEach(el => {
+    const key = el.dataset.i;
+    if (dict[key] !== undefined) el.textContent = dict[key];
+  });
+
+  document.querySelectorAll("[data-ph]").forEach(el => {
+    const key = el.dataset.ph;
+    if (dict[key] !== undefined) el.placeholder = dict[key];
+  });
+
+  renderGeorgiaCards(dict);
+  renderDestCards(dict);
+  populateTripSelect(dict);
+}
+
+function renderGeorgiaCards(dict) {
+  const grid = document.getElementById("georgiaGrid");
+  grid.innerHTML = GEORGIA_ROUTES.map(item => {
+    const meta = dict[`${item.key}_m`] || "";
+    const title = dict[`${item.key}_t`] || "";
+    const desc = dict[`${item.key}_d`] || "";
+    return `
+      <article class="route-card has-img" data-modal-type="georgia" data-key="${item.key}">
+        <img src="${item.img}" alt="${title}" loading="lazy">
+        <div class="route-body">
+          <span class="route-badge">${meta}</span>
+          <h3>${title}</h3>
+          <p>${desc}</p>
+          <span class="read-more">${dict.out_more}</span>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderDestCards(dict) {
+  const grid = document.getElementById("destGrid");
+  grid.innerHTML = OUT_DESTS.map(item => {
+    const region = dict[`${item.key}_r`] || "";
+    const title = dict[item.key] || "";
+    const desc = dict[`${item.key}_d`] || "";
+    return `
+      <article class="dest-card has-img" data-modal-type="dest" data-key="${item.key}">
+        <img src="${item.img}" alt="${title}" loading="lazy">
+        <div class="dest-top">
+          <span class="dest-region">${region}</span>
+        </div>
+        <div class="dest-bot">
+          <h3>${title}</h3>
+          <p>${desc}</p>
+          <span class="read-more">${dict.out_more}</span>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function populateTripSelect(dict) {
+  const select = document.getElementById("fTrip");
+  const prevVal = select.value;
+  select.innerHTML = `
+    <option value="">${dict.trip0}</option>
+    <option value="${dict.trip_in}">${dict.trip_in}</option>
+    <option value="${dict.trip_out}">${dict.trip_out}</option>
+    <option value="${dict.trip_c}">${dict.trip_c}</option>
+  `;
+  if (prevVal) select.value = prevVal;
+}
+
+/* Modal logic */
 const modal = document.getElementById("detailModal");
 const mImg = document.getElementById("mImg");
 const mMeta = document.getElementById("mMeta");
 const mTitle = document.getElementById("mTitle");
 const mDesc = document.getElementById("mDesc");
 
-function openDetail(key, imgSrc, metaText, titleText, descText) {
-  activeRouteKey = key;
-  if (imgSrc) {
-    mImg.src = imgSrc;
-    mImg.alt = titleText;
-    mImg.classList.add("show");
+function openDetailModal(type, key) {
+  const dict = T[currentLang] || T.ka;
+  if (type === "georgia") {
+    const item = GEORGIA_ROUTES.find(r => r.key === key);
+    mImg.src = item ? item.img : "";
+    mImg.alt = dict[`${key}_t`] || "";
+    mImg.classList.toggle("show", Boolean(item && item.img));
+    mMeta.textContent = dict[`${key}_m`] || "";
+    mTitle.textContent = dict[`${key}_t`] || "";
+    mDesc.textContent = dict[`${key}_d`] || "";
+    selectedTripLabel = `${dict.trip_in}: ${dict[`${key}_t`] || ""}`;
   } else {
-    mImg.removeAttribute("src");
-    mImg.classList.remove("show");
+    const item = OUT_DESTS.find(d => d.key === key);
+    mImg.src = item ? item.img : "";
+    mImg.alt = dict[key] || "";
+    mImg.classList.toggle("show", Boolean(item && item.img));
+    mMeta.textContent = dict[`${key}_r`] || "";
+    mTitle.textContent = dict[key] || "";
+    mDesc.textContent = dict[`${key}_d`] || "";
+    selectedTripLabel = `${dict.trip_out}: ${dict[key] || ""}`;
   }
-  mMeta.textContent = metaText || "";
-  mTitle.textContent = titleText;
-  mDesc.textContent = descText;
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
 }
 
-function closeDetail() {
+function closeDetailModal() {
   modal.classList.remove("open");
   modal.setAttribute("aria-hidden", "true");
 }
 
-document.getElementById("closeModal").addEventListener("click", closeDetail);
-document.getElementById("mCloseBtn").addEventListener("click", closeDetail);
-modal.addEventListener("click", e => { if (e.target === modal) closeDetail(); });
+document.addEventListener("click", e => {
+  const card = e.target.closest("[data-modal-type]");
+  if (card) {
+    openDetailModal(card.dataset.modalType, card.dataset.key);
+    return;
+  }
+
+  const copyBtn = e.target.closest(".copy-btn");
+  if (copyBtn) {
+    const text = copyBtn.dataset.copy;
+    const dict = T[currentLang] || T.ka;
+    navigator.clipboard?.writeText(text).then(() => {
+      const orig = copyBtn.textContent;
+      copyBtn.textContent = dict.copied;
+      setTimeout(() => { copyBtn.textContent = orig || dict.copy; }, 1400);
+    });
+  }
+});
+
+document.getElementById("closeModal").addEventListener("click", closeDetailModal);
+document.getElementById("mCloseBtn").addEventListener("click", closeDetailModal);
+modal.addEventListener("click", e => { if (e.target === modal) closeDetailModal(); });
 
 document.getElementById("mBookBtn").addEventListener("click", () => {
-  const sel = document.getElementById("fTrip");
-  if (activeRouteKey && sel) sel.value = activeRouteKey;
-  closeDetail();
+  const dict = T[currentLang] || T.ka;
+  const select = document.getElementById("fTrip");
+  const matchedOption = Array.from(select.options).find(opt =>
+    selectedTripLabel.startsWith(dict.trip_in) ? opt.value === dict.trip_in : opt.value === dict.trip_out
+  );
+  if (matchedOption) select.value = matchedOption.value;
+
+  const note = document.getElementById("fNote");
+  if (selectedTripLabel && !note.value.includes(selectedTripLabel)) {
+    note.value = note.value ? `${selectedTripLabel}\n${note.value}` : selectedTripLabel;
+  }
+  closeDetailModal();
   document.getElementById("book").scrollIntoView({ behavior: "smooth" });
 });
 
-function setLang(l) {
-  lang = T[l] ? l : "ka";
-  const d = T[lang];
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-
-  document.querySelectorAll("[data-i]").forEach(e => {
-    if (d[e.dataset.i] !== undefined) e.textContent = d[e.dataset.i];
-  });
-  document.querySelectorAll("[data-ph]").forEach(e => {
-    if (d[e.dataset.ph] !== undefined) e.placeholder = d[e.dataset.ph];
-  });
-  document.querySelectorAll(".langs button").forEach(b => {
-    b.setAttribute("aria-pressed", b.dataset.lang === lang);
-  });
-
-  document.getElementById("georgiaGrid").innerHTML = GEORGIA_ROUTES.map(item => {
-    const k = item.key;
-    const hasImg = Boolean(item.img);
-    return `
-      <article class="route-card ${hasImg ? "has-img" : ""}" onclick="openDetail('${k}','${item.img}','${d[k + "_m"]}','${d[k + "_t"]}','${d[k + "_d"]}')">
-        ${hasImg ? `<img src="${item.img}" alt="${d[k + "_t"]}" loading="lazy" onerror="this.style.display='none'">` : ""}
-        <div class="route-body">
-          <span class="route-badge">${d[k + "_m"]}</span>
-          <h3>${d[k + "_t"]}</h3>
-          <p>${d[k + "_d"]}</p>
-          <span class="read-more">${d.out_more}</span>
-        </div>
-      </article>
-    `;
-  }).join("");
-
-  document.getElementById("destGrid").innerHTML = OUT_DESTS.map(item => {
-    const k = item.key;
-    const hasImg = Boolean(item.img);
-    return `
-      <article class="dest-card ${hasImg ? "has-img" : ""}" onclick="openDetail('${k}','${item.img}','${d[k + "_r"]}','${d[k]}','${d[k + "_d"]}')">
-        ${hasImg ? `<img src="${item.img}" alt="${d[k]}" loading="lazy" onerror="this.style.display='none'">` : ""}
-        <div class="dest-top"><span class="dest-region">${d[k + "_r"]}</span></div>
-        <div class="dest-bot">
-          <h3>${d[k]}</h3>
-          <p>${d[k + "_d"]}</p>
-          <span class="read-more">${d.out_more}</span>
-        </div>
-      </article>
-    `;
-  }).join("");
-
-  const sel = document.getElementById("fTrip");
-  const prev = sel.value;
-  sel.innerHTML =
-    `<option value="" disabled selected>${d.trip0}</option>` +
-    `<optgroup label="${d.trip_in}">${GEORGIA_ROUTES.map(x => `<option value="${x.key}">${d[x.key + "_t"]}</option>`).join("")}</optgroup>` +
-    `<optgroup label="${d.trip_out}">${OUT_DESTS.map(x => `<option value="${x.key}">${d[x.key]}</option>`).join("")}<option value="custom">${d.trip_c}</option></optgroup>`;
-  if (prev) sel.value = prev;
-
-  try { localStorage.setItem("tr_lang", lang); } catch (_) {}
-}
-
-document.querySelectorAll(".langs button").forEach(b => {
-  b.addEventListener("click", () => setLang(b.dataset.lang));
-});
-
-document.querySelectorAll(".copy-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-    navigator.clipboard?.writeText(btn.dataset.copy);
-    btn.textContent = T[lang].copied;
-    setTimeout(() => { btn.textContent = T[lang].copy; }, 1600);
-  });
-});
-
-function buildMsg() {
-  const g = id => document.getElementById(id).value.trim();
-  const sel = document.getElementById("fTrip");
-  const route = sel.value ? sel.options[sel.selectedIndex].text : "";
-  const comp = document.getElementById("fComp").checked ? "Yes" : "";
+/* Form actions */
+function buildMessage() {
+  const dict = T[currentLang] || T.ka;
+  const name = document.getElementById("fName").value.trim();
+  const trip = document.getElementById("fTrip").value;
+  const date = document.getElementById("fDate").value.trim();
+  const guests = document.getElementById("fGuests").value.trim();
+  const comp = document.getElementById("fComp").checked ? dict.lbl_comp : "";
+  const note = document.getElementById("fNote").value.trim();
 
   return [
     "Two Roots Travel Georgia",
-    g("fName") && "Name: " + g("fName"),
-    route && "Route: " + route,
-    g("fDate") && "Dates: " + g("fDate"),
-    g("fGuests") && "Guests: " + g("fGuests"),
-    comp && "Representative: " + comp,
-    g("fNote") && "Notes: " + g("fNote")
+    name ? `${dict.lbl_name}: ${name}` : "",
+    trip ? `${dict.lbl_trip}: ${trip}` : "",
+    date ? `${dict.lbl_date}: ${date}` : "",
+    guests ? `${dict.lbl_guests}: ${guests}` : "",
+    comp ? `• ${comp}` : "",
+    note ? `${dict.lbl_note}: ${note}` : ""
   ].filter(Boolean).join("\n");
 }
 
 document.getElementById("sendWa").addEventListener("click", () => {
-  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(buildMsg()), "_blank", "noopener");
+  const msg = encodeURIComponent(buildMessage());
+  window.open(`https://wa.me/${WA}?text=${msg}`, "_blank", "noopener");
 });
 
 document.getElementById("sendMail").addEventListener("click", () => {
-  const sel = document.getElementById("fTrip");
-  const subj = "Two Roots Travel Georgia" + (sel.value ? " — " + sel.options[sel.selectedIndex].text : "");
-  location.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(buildMsg());
+  const subject = encodeURIComponent("Two Roots Travel Georgia — Inquiry");
+  const body = encodeURIComponent(buildMessage());
+  window.location.href = `mailto:${MAIL}?subject=${subject}&body=${body}`;
 });
 
-let initLang = "ka";
-try { initLang = localStorage.getItem("tr_lang") || "ka"; } catch (_) {}
-setLang(initLang);
+document.querySelectorAll(".langs button").forEach(btn => {
+  btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+});
+
+applyLang("ka");
 </script>
 </body>
 </html>
