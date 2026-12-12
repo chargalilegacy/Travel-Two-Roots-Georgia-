@@ -1,23 +1,44 @@
-# Two Roots Travel Georgia
+# TWO ROOTS TRAVEL GEORGIA
 
-პირადი და კერძო მოგზაურობების ვებგვერდი, რომელიც აერთიანებს მარშრუტებს საქართველოში (მათ შორის ჩარგალს, ფშავ-ხევსურეთს, მაღალმთიანეთსა და ადგილობრივ აქტივობებს) და პირადად დაგეგმილ მიმართულებებს ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.
+[![Two Roots Travel](https://img.shields.io/badge/TWO_ROOTS-Travel_Georgia-c5a467?style=for-the-badge)](https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/)
+[![Chargali Legacy](https://img.shields.io/badge/CHARGALI_LEGACY-Blog-101f1e?style=for-the-badge)](https://chargali-legacy.blogspot.com/?m=1)
+[![Chargali Select](https://img.shields.io/badge/CHARGALI_SELECT-Platform-172b2a?style=for-the-badge)](https://chargalilegacy.github.io/chargali-select/)
 
-## ძირითადი მახასიათებლები
-* **მრავალენოვანი ინტერფეისი:** მხარდაჭერა ქართული (`ქარ`), ინგლისური (`EN`), რუსული (`РУС`) და არაბული (`عربي`, RTL მიმართულებით) ენებისთვის.
-* **მარშრუტები საქართველოში:** ინტერაქტიული ბარათები და დეტალური მოდალური ფანჯარა თითოეული მიმართულებისთვის.
-* **Private Aviation & Exclusive Travel ბლოკი:** საერთაშორისო მიმართულებების შესავლის შემდეგ და ქვეყნების ჩამონათვალის წინ განთავსებული ბლოკი კერძო ავიაციის თემატიკის ფოტოთი და პარტნიორი ორგანიზაციის ბმულით.
-* **პირდაპირი კონტაქტი და მოთხოვნის ფორმა:** ინფორმაციის კოპირება ერთი დაჭერით, WhatsApp-ითა და ელფოსტით მოთხოვნის გაგზავნის ფორმა და მარშრუტის ავტომატური გადატანა დაჯავშნის ველში.
+> **ორი ფესვი. ერთი გზა.**  
+> **Two roots. One journey.**
 
-## ფაილები და მედია რესურსები
-* `index.html` — სრული სტრუქტურა, სტილები, თარგმანების ლექსიკონი და ინტერაქტიული სკრიპტები.
-* `Screenshot_20261209_000414_ChatGPT.jpg` — `Private Aviation & Exclusive Travel` სექციის კერძო თვითმფრინავის ფოტო (განთავსებული `index.html`-თან ერთად იგივე დირექტორიაში).
-* სხვა ლოკალური ფოტოფაილები — ლოგო, საქართველოს მარშრუტების, საერთაშორისო მიმართულებებისა და პარტნიორი ორგანიზაციის სურათები.
+Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa, with multilingual support (`KA`, `EN`, `RU`, `AR`) including RTL direction for Arabic.
 
-## გამოქვეყნება GitHub Pages-ზე
-1. ატვირთეთ `index.html`, `Screenshot_20261209_000414_ChatGPT.jpg` და ყველა სხვა საჭირო ფოტოფაილი `main` ბრენჩის ძირეულ დირექტორიაში.
-2. რეპოზიტორიის პარამეტრებში (**Settings → Pages**) მიუთითეთ წყაროდ `main` ბრენჩი და `/` (`root`) დირექტორია.
-3. ცვლილებების შენახვის შემდეგ გვერდი ხელმისაწვდომი იქნება GitHub Pages-ის მისამართზე.
+---
 
-## საკონტაქტო ინფორმაცია
-* **WhatsApp / ტელეფონი:** +995 599 42 67 82
-* **ელფოსტა:** tworoots.travel.georgia@gmail.com
+## Quick Links
+
+<p>
+  <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Chargali_Legacy-c5a467?style=for-the-badge" alt="Chargali Legacy">
+  </a>
+  <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Two_Roots_Natakhtari-172b2a?style=for-the-badge" alt="Two Roots Natakhtari">
+  </a>
+  <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Chargali_Select-101f1e?style=for-the-badge" alt="Chargali Select">
+  </a>
+</p>
+
+---
+
+## Sections & Features
+
+* **Georgia Routes (`#georgia`)** — Interactive route cards (`psh`, `kaz`, `hrs`, `raf`, `hos`, `shat`) with detail modal and four core service pillars.
+* **Middle East & Exotic Africa (`#beyond`)** — Private Aviation & Exclusive Travel highlight, destination cards (Kenya, Uganda, Tanzania, Egypt, Dubai, Jordan), and partner link to [Great Times Tours & Travel](https://greattimestravel.co.ke/).
+* **News Window (`#news`)** — Add and delete news posts stored in browser `localStorage` across all four languages.
+* **Booking & Direct Contact (`#book`)** — One-click copy for WhatsApp/Phone (`+995 599 42 67 82`) and Email (`tworoots.travel.georgia@gmail.com`), plus inquiry builder for WhatsApp and Email.
+* **Footer Action Buttons** — Quick links to **Chargali Legacy**, **Two Roots Natakhtari**, and **Chargali Select**.
+
+---
+
+## Contact
+* **WhatsApp / Phone:** `+995 599 42 67 82`
+* **Email:** `tworoots.travel.georgia@gmail.com`
+
+© 2026 **Two Roots Travel Georgia**
