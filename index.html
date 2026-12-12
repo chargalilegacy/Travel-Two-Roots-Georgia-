@@ -470,6 +470,100 @@
     }
     .partner-link:hover { color: #fff; text-decoration: underline; }
 
+    /* News Window */
+    .news-wrap {
+      max-width: 920px;
+      background: var(--card);
+      padding: 32px;
+      border-radius: var(--r);
+      border: 1px solid rgba(21, 35, 34, 0.08);
+      box-shadow: 0 16px 36px rgba(16, 31, 30, 0.05);
+    }
+    .news-form {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .news-form input,
+    .news-form textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--r-sm);
+      border: 1px solid rgba(21, 35, 34, 0.18);
+      background: #fafbfa;
+      color: var(--ink);
+      font-size: 14.5px;
+    }
+    .news-form input:focus,
+    .news-form textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: #fff;
+    }
+    .news-form textarea {
+      min-height: 88px;
+      resize: vertical;
+    }
+    .news-submit {
+      justify-self: start;
+      padding: 12px 24px;
+      border-radius: 100px;
+      border: 0;
+      background: var(--surface);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      transition: var(--tr);
+    }
+    .news-submit:hover {
+      background: var(--gold);
+      color: var(--bg);
+    }
+    .news-list {
+      display: grid;
+      gap: 12px;
+    }
+    .news-item {
+      padding: 16px 18px;
+      border-radius: var(--r-sm);
+      background: #f4f6f4;
+      border: 1px solid rgba(21, 35, 34, 0.08);
+      border-inline-start: 3px solid var(--gold);
+    }
+    .news-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--mute);
+      margin-bottom: 6px;
+    }
+    .news-item h3 {
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .news-item p {
+      font-size: 14.5px;
+      color: var(--mute);
+    }
+    .news-del {
+      background: transparent;
+      border: 1px solid rgba(21, 35, 34, 0.2);
+      color: var(--mute);
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 100px;
+      cursor: pointer;
+    }
+    .news-del:hover {
+      background: var(--surface);
+      color: #fff;
+    }
+
     /* Contact & Simple Form */
     .contact-grid {
       display: grid;
@@ -630,8 +724,25 @@
       padding: 38px 4%;
       font-size: 14px;
     }
-    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
-    footer a { color: var(--gold-lt); margin-inline-start: 20px; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    .foot-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .foot-btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 16px;
+      border-radius: 100px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--line);
+      color: var(--gold-lt);
+      font-size: 13px;
+      font-weight: 600;
+      transition: var(--tr);
+    }
+    .foot-btn:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--bg);
+    }
 
     @media (max-width: 960px) {
       nav { display: none; }
@@ -645,7 +756,7 @@
     @media (max-width: 600px) {
       .logo small { display: none; }
       .cards-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors { grid-template-columns: 1fr; }
-      .contact-box, .form-box, .modal-body { padding: 22px; }
+      .contact-box, .form-box, .modal-body, .news-wrap { padding: 22px; }
     }
   </style>
 </head>
@@ -659,6 +770,7 @@
   <nav>
     <a href="#georgia" data-i="nav_in"></a>
     <a href="#beyond" data-i="nav_out"></a>
+    <a href="#news" data-i="nav_news"></a>
     <a href="#book" data-i="nav_book"></a>
   </nav>
   <div class="langs" role="group" aria-label="Language">
@@ -752,6 +864,26 @@
       <div class="partner-box">
         <img class="partner-img" src="Screenshot_20261201_191014_Chrome.jpg" alt="Great Times Tours & Travel" loading="lazy">
         <a class="partner-link" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" data-i="partner_lbl"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS WINDOW -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag" data-i="nw_tag"></span>
+        <h2 data-i="nw_h"></h2>
+        <p data-i="nw_p"></p>
+      </div>
+
+      <div class="news-wrap">
+        <form class="news-form" id="newsForm" onsubmit="return false">
+          <input type="text" id="newsTitle" data-ph="nw_ph_t" required>
+          <textarea id="newsBody" data-ph="nw_ph_b" required></textarea>
+          <button type="submit" class="news-submit" data-i="nw_btn"></button>
+        </form>
+        <div class="news-list" id="newsList"></div>
       </div>
     </div>
   </section>
@@ -854,9 +986,10 @@
 <footer>
   <div class="wrap">
     <span data-i="foot"></span>
-    <div>
-      <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">Chargali Legacy</a>
-      <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener">Two Roots Natakhtari</a>
+    <div class="foot-btns">
+      <a class="foot-btn" href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">Chargali Legacy</a>
+      <a class="foot-btn" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener">Two Roots Natakhtari</a>
+      <a class="foot-btn" href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener">Chargali Select</a>
     </div>
   </div>
 </footer>
@@ -886,7 +1019,7 @@ const OUT_DESTS = [
 const T = {
   ka: {
     kicker: "კერძო მოგზაურობები და პირადი მარშრუტები",
-    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_book: "კონტაქტი",
+    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_news: "სიახლეები", nav_book: "კონტაქტი",
     h1: "ორი ფესვი. ერთი გზა.",
     lead: "კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.",
     d1_t: "მოგზაურობა საქართველოში", d1_d: "მთა, ხეობები, ჩარგალი და ადგილობრივი გამოცდილება",
@@ -943,6 +1076,14 @@ const T = {
     out_n: "შეგიძლიათ იმოგზაუროთ ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
     partner_lbl: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
 
+    nw_tag: "სიახლეები",
+    nw_h: "სიახლეების ფანჯარა",
+    nw_p: "დაამატეთ ახალი განცხადება ან მარშრუტის განახლება.",
+    nw_ph_t: "სათაური...",
+    nw_ph_b: "ტექსტი...",
+    nw_btn: "დამატება +",
+    nw_del: "წაშლა",
+
     bk_tag: "დაჯავშნა და კონტაქტი",
     bk_h: "მოგვწერეთ",
     bk_p: "შეავსეთ მოკლე ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
@@ -964,7 +1105,7 @@ const T = {
 
   en: {
     kicker: "Private Journeys & Personal Itineraries",
-    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_book: "Contact",
+    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_news: "News", nav_book: "Contact",
     h1: "Two roots. One journey.",
     lead: "Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa.",
     d1_t: "Travel in Georgia", d1_d: "Mountains, valleys, Chargali & local experience",
@@ -1021,6 +1162,14 @@ const T = {
     out_n: "Travel with local support or accompanied by an experienced travel representative.",
     partner_lbl: "East Africa Partner: Great Times Tours & Travel →",
 
+    nw_tag: "News",
+    nw_h: "News Window",
+    nw_p: "Add a new announcement or route update.",
+    nw_ph_t: "Title...",
+    nw_ph_b: "Details...",
+    nw_btn: "Add +",
+    nw_del: "Delete",
+
     bk_tag: "Booking & Contact",
     bk_h: "Get in Touch",
     bk_p: "Complete the short form and send via WhatsApp or email.",
@@ -1042,7 +1191,7 @@ const T = {
 
   ru: {
     kicker: "Частные путешествия и индивидуальные маршруты",
-    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_book: "Контакты",
+    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_news: "Новости", nav_book: "Контакты",
     h1: "Два корня. Один путь.",
     lead: "Частные путешествия по Грузии и индивидуальные маршруты на Ближний Восток и в экзотическую Африку.",
     d1_t: "Путешествия по Грузии", d1_d: "Горы, ущелья, Чаргали и местный опыт",
@@ -1099,6 +1248,14 @@ const T = {
     out_n: "Путешествуйте при местной поддержке или в сопровождении опытного представителя.",
     partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
 
+    nw_tag: "Новости",
+    nw_h: "Окно новостей",
+    nw_p: "Добавьте новое объявление или обновление маршрута.",
+    nw_ph_t: "Заголовок...",
+    nw_ph_b: "Текст...",
+    nw_btn: "Добавить +",
+    nw_del: "Удалить",
+
     bk_tag: "Заявка и контакты",
     bk_h: "Свяжитесь с нами",
     bk_p: "Заполните короткую форму и отправьте через WhatsApp или по электронной почте.",
@@ -1120,7 +1277,7 @@ const T = {
 
   ar: {
     kicker: "رحلات خاصة ومسارات مصممة شخصياً",
-    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_book: "تواصل معنا",
+    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_news: "الأخبار", nav_book: "تواصل معنا",
     h1: "جذران. رحلة واحدة.",
     lead: "رحلات خاصة في جورجيا ومسارات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
     d1_t: "السفر في جورجيا", d1_d: "الجبال والوديان وتشارغالي والتجربة المحلية",
@@ -1177,6 +1334,14 @@ const T = {
     out_n: "يمكن السفر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
     partner_lbl: "شريكنا في شرق أفريقيا: Great Times Tours & Travel ←",
 
+    nw_tag: "الأخبار",
+    nw_h: "نافذة الأخبار",
+    nw_p: "أضف إعلاناً جديداً أو تحديثاً للمسار.",
+    nw_ph_t: "العنوان...",
+    nw_ph_b: "التفاصيل...",
+    nw_btn: "إضافة +",
+    nw_del: "حذف",
+
     bk_tag: "الحجز والتواصل",
     bk_h: "تواصل معنا",
     bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
@@ -1223,6 +1388,7 @@ function applyLang(lang) {
   renderGeorgiaCards(dict);
   renderDestCards(dict);
   populateTripSelect(dict);
+  renderNews();
 }
 
 function renderGeorgiaCards(dict) {
@@ -1278,6 +1444,88 @@ function populateTripSelect(dict) {
   `;
   if (prevVal) select.value = prevVal;
 }
+
+/* News Window logic */
+const NEWS_STORAGE_KEY = "twoRootsTravelNews_v1";
+
+function loadNews() {
+  try {
+    const raw = localStorage.getItem(NEWS_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) return parsed;
+    }
+  } catch (e) {}
+  return [];
+}
+
+function saveNews(items) {
+  try {
+    localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
+  } catch (e) {}
+}
+
+function renderNews() {
+  const dict = T[currentLang] || T.ka;
+  const listEl = document.getElementById("newsList");
+  if (!listEl) return;
+  const items = loadNews();
+  listEl.innerHTML = "";
+  items.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "news-item";
+
+    const meta = document.createElement("div");
+    meta.className = "news-meta";
+
+    const dateSpan = document.createElement("span");
+    dateSpan.textContent = item.date || "";
+
+    const delBtn = document.createElement("button");
+    delBtn.type = "button";
+    delBtn.className = "news-del";
+    delBtn.textContent = dict.nw_del;
+    delBtn.addEventListener("click", () => {
+      const next = loadNews().filter(n => n.id !== item.id);
+      saveNews(next);
+      renderNews();
+    });
+
+    meta.appendChild(dateSpan);
+    meta.appendChild(delBtn);
+
+    const h3 = document.createElement("h3");
+    h3.textContent = item.title;
+
+    const p = document.createElement("p");
+    p.textContent = item.body;
+
+    card.appendChild(meta);
+    card.appendChild(h3);
+    card.appendChild(p);
+    listEl.appendChild(card);
+  });
+}
+
+document.getElementById("newsForm").addEventListener("submit", () => {
+  const titleInput = document.getElementById("newsTitle");
+  const bodyInput = document.getElementById("newsBody");
+  const title = titleInput.value.trim();
+  const body = bodyInput.value.trim();
+  if (!title || !body) return;
+
+  const items = loadNews();
+  items.unshift({
+    id: "n-" + Date.now(),
+    title,
+    body,
+    date: new Date().toISOString().slice(0, 10)
+  });
+  saveNews(items);
+  titleInput.value = "";
+  bodyInput.value = "";
+  renderNews();
+});
 
 /* Modal logic */
 const modal = document.getElementById("detailModal");
