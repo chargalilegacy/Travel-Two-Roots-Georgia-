@@ -1,44 +1,27 @@
-# TWO ROOTS TRAVEL GEORGIA
+# Two Roots Travel Georgia
 
-[![Two Roots Travel](https://img.shields.io/badge/TWO_ROOTS-Travel_Georgia-c5a467?style=for-the-badge)](https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/)
-[![Chargali Legacy](https://img.shields.io/badge/CHARGALI_LEGACY-Blog-101f1e?style=for-the-badge)](https://chargali-legacy.blogspot.com/?m=1)
-[![Chargali Select](https://img.shields.io/badge/CHARGALI_SELECT-Platform-172b2a?style=for-the-badge)](https://chargalilegacy.github.io/chargali-select/)
+ვებ-პლატფორმა **Two Roots Travel Georgia**-სთვის (`index.html`) — მოიცავს კერძო მოგზაურობებს საქართველოში (`#georgia`), პირადად დაგეგმილ მარშრუტებს ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში (`#beyond`), Private Aviation ბლოკს, 6-საათიანი სინქრონიზაციის სიახლეების ფანჯარას (`#news`) და დაჯავშნა/კონტაქტის სექციას (`#book`).
 
-> **ორი ფესვი. ერთი გზა.**  
-> **Two roots. One journey.**
+## ძირითადი სექციები და ფუნქციონალი
 
-Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa, with multilingual support (`KA`, `EN`, `RU`, `AR`) including RTL direction for Arabic.
+* **4-ენოვანი ინტერფეისი (`ქარ` / `EN` / `РУС` / `عربي`):** სრული გადართვა ქართულ, ინგლისურ, რუსულ და არაბულ (`dir="rtl"`) ენებს შორის.
+* **საქართველოს მარშრუტები (`#georgia`):** ინტერაქტიული ბარათები (`ჩარგალი და ვაჟა-ფშაველას ბუნება და შემოქმედება`, `ყაზბეგის ხედები და მთის მარშრუტები`, `ცხენებით გასეირნება მთაში`, `ჯომარდობა`, `სტუმრის დახვედრა და ტრადიციული სუფრა`, `მთის ხედები და მიმოსვლის მარშრუტები`) დეტალური მოდალით (`#detailModal`) და 4 ძირითადი ღირებულებით (`.pillars`).
+* **ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა (`#beyond`):**
+  * **Private Aviation & Exclusive Travel** ბლოკი (`https://raw.githubusercontent.com/chargalilegacy/Two-Roots-Travel-Georgia/main/Screenshot_20261209_000414_ChatGPT.jpg`).
+  * 6 მიმართულების ბარათი: **კენია**, **უგანდა**, **ტანზანია**, **ეგვიპტე**, **დუბაი** და **იორდანია**.
+  * პარტნიორის ბლოკი: **Great Times Tours & Travel** (`Screenshot_20261201_191014_Chrome.jpg` და `https://greattimestravel.co.ke/`).
+* **6-საათიანი სიახლეების ფანჯარა (`#news`):**
+  * `Unified Feed Stand-By · 6h Cycle` ბეიჯი, `ბოლო სინქრონიზაცია` / `შემდეგი 6h ციკლი` დროის მაჩვენებელი (12-საათიანი ფორმატით) და `განახლება (6h Sync)` ღილაკი.
+  * სტატუსის ბლოკი დადასტურებული ჩანაწერების ლოდინის შესახებ (წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები; კატეგორიები A/B/C).
+  * კატეგორიების ფილტრები (`ყველა`, `საქართველო`, `ახლო აღმოსავლეთი და აფრიკა`, `კერძო ავიაცია`), ჩანაწერის დამატების ფორმა (`#newsForm`) და ლოკალური შენახვა `localStorage`-ში (`twoRootsTravelNews_v1` და `twoRootsTravelNewsCache_6h_v1`), 6-საათიანი (`6 * 60 * 60 * 1000` ms) ავტომატური ციკლით.
+* **კონტაქტი და მოთხოვნის გაგზავნა (`#book`):** პირდაპირი კონტაქტები ასლის გადაღების ღილაკებით (`.copy-btn`) და ფორმა (`#form`) **WhatsApp**-ში (`#sendWa`) ან **ელფოსტაზე** (`#sendMail`) გასაგზავნად.
+* **ფუტერი:** ბმულები **Chargali Legacy**, **Two Roots Natakhtari** და **Chargali Select** გვერდებზე.
 
----
+## დისტანციური 6-საათიანი ფიდის კონფიგურაცია (`FEED_INTEGRATION`)
 
-## Quick Links
+`index.html`-ის `<script>` ბლოკში შეგიძლიათ მიუთითოთ დისტანციური JSON ფიდის მისამართი:
 
-<p>
-  <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Chargali_Legacy-c5a467?style=for-the-badge" alt="Chargali Legacy">
-  </a>
-  <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Two_Roots_Natakhtari-172b2a?style=for-the-badge" alt="Two Roots Natakhtari">
-  </a>
-  <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Chargali_Select-101f1e?style=for-the-badge" alt="Chargali Select">
-  </a>
-</p>
-
----
-
-## Sections & Features
-
-* **Georgia Routes (`#georgia`)** — Interactive route cards (`psh`, `kaz`, `hrs`, `raf`, `hos`, `shat`) with detail modal and four core service pillars.
-* **Middle East & Exotic Africa (`#beyond`)** — Private Aviation & Exclusive Travel highlight, destination cards (Kenya, Uganda, Tanzania, Egypt, Dubai, Jordan), and partner link to [Great Times Tours & Travel](https://greattimestravel.co.ke/).
-* **News Window (`#news`)** — Add and delete news posts stored in browser `localStorage` across all four languages.
-* **Booking & Direct Contact (`#book`)** — One-click copy for WhatsApp/Phone (`+995 599 42 67 82`) and Email (`tworoots.travel.georgia@gmail.com`), plus inquiry builder for WhatsApp and Email.
-* **Footer Action Buttons** — Quick links to **Chargali Legacy**, **Two Roots Natakhtari**, and **Chargali Select**.
-
----
-
-## Contact
-* **WhatsApp / Phone:** `+995 599 42 67 82`
-* **Email:** `tworoots.travel.georgia@gmail.com`
-
-© 2026 **Two Roots Travel Georgia**
+```javascript
+const FEED_INTEGRATION = {
+  newsFeedEndpoint: ""
+};
