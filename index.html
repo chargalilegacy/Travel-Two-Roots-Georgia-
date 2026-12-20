@@ -1001,9 +1001,9 @@
   <section id="news" aria-labelledby="editorialHeading">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-tag">Editor's Travel Selection</span>
-        <h2 id="editorialHeading">ავტორისეული პოსტები</h2>
-        <p>„შერჩეული მოგზაურობები, განსაკუთრებული მიმართულებები და ავტორისეული ტურისტული ისტორიები.“</p>
+        <span class="sec-tag" data-i="ed_tag"></span>
+        <h2 id="editorialHeading" data-i="ed_h"></h2>
+        <p data-i="ed_p"></p>
       </div>
 
       <div class="editorial-wrap" id="editorialFeatures">
@@ -1017,20 +1017,14 @@
           </div>
           <div class="editorial-body">
             <div>
-              <span class="editorial-label">Featured Travel Experience</span>
-              <h3>აღმოსავლეთ აფრიკის დიდი თავგადასავალი</h3>
-              <div class="editorial-sub">GREAT EXPERIENCE EAST AFRICA · კენია • უგანდა • ტანზანია • ზანზიბარი</div>
-              <p>
-                ერთი მოგზაურობა — ოთხი განსხვავებული სამყაროს აღმოჩენა! აფრიკული მზის ამოსვლა სავანაში,
-                ლომები და სპილოები ველურ ბუნებაში, ჟირაფებთან შეხვედრა, საჰაერო ბურთით ფრენა და
-                ფლამინგოების ვარდისფერი სამყარო ნაკურუს ტბაზე.
-              </p>
+              <span class="editorial-label" data-i="ed_badge"></span>
+              <h3 id="edCardTitle"></h3>
+              <div class="editorial-sub" id="edCardSub"></div>
+              <p id="edCardLead"></p>
             </div>
             <div class="editorial-actions">
-              <button type="button" class="btn-gold" id="openEditorialModalBtn">აღმოაჩინეთ მოგზაურობა</button>
-              <button type="button" class="btn-ghost-light" id="toggleEditorialInlineBtn" aria-expanded="false" aria-controls="eastAfricaArticleDrawer">
-                სრული სტატია გვერდზე
-              </button>
+              <button type="button" class="btn-gold" id="openEditorialModalBtn" data-i="ed_cta"></button>
+              <button type="button" class="btn-ghost-light" id="toggleEditorialInlineBtn" aria-expanded="false" aria-controls="eastAfricaArticleDrawer" data-i="ed_inline_open"></button>
             </div>
           </div>
         </article>
@@ -1038,10 +1032,10 @@
         <div class="editorial-drawer" id="eastAfricaArticleDrawer" aria-hidden="true">
           <div class="editorial-drawer-head">
             <div>
-              <span>GREAT EXPERIENCE EAST AFRICA</span>
-              <h3>აღმოსავლეთ აფრიკის დიდი თავგადასავალი</h3>
+              <span id="edDrawerSub"></span>
+              <h3 id="edDrawerTitle"></h3>
             </div>
-            <button type="button" class="editorial-close-btn" id="closeEditorialInlineBtn">დახურვა</button>
+            <button type="button" class="editorial-close-btn" id="closeEditorialInlineBtn" data-i="m_close"></button>
           </div>
           <div class="editorial-article-content" id="eastAfricaArticleBody"></div>
         </div>
@@ -1181,67 +1175,218 @@ const OUT_DESTS = [
 const EDITORIAL_FEATURES = [
   {
     slug: "east-africa-grand-odyssey",
-    label: "Featured Travel Experience",
-    titleKa: "აღმოსავლეთ აფრიკის დიდი თავგადასავალი",
-    titleEn: "GREAT EXPERIENCE EAST AFRICA",
-    regionsLine: "კენია • უგანდა • ტანზანია • ზანზიბარი",
     img: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSYwzNvOtSGf4y-gs3yUzCtIjmnbPc5WInnb6RnHcLaw67fPXGRaN8GOMhDxw3mTFw7M4lmAJR_TkCN_bw",
     imgAlt: "მამრი ლომი მასაი მარას სავანაში მზის ამოსვლისას, კენია",
-    lead: "ერთი მოგზაურობა — ოთხი განსხვავებული სამყაროს აღმოჩენა! აფრიკული მზის ამოსვლა სავანაში, ლომები და სპილოები ველურ ბუნებაში, ჟირაფებთან შეხვედრა, საჰაერო ბურთით ფრენა და ფლამინგოების ვარდისფერი სამყარო ნაკურუს ტბაზე.",
-    sections: [
-      {
-        heading: "კენია — ჩვენი დიდი თავგადასავლის დასაწყისი",
-        items: [
-          "ნაირობი და ჟირაფების ცენტრი;",
-          "მასაი მარა — დაუვიწყარი აფრიკული საფარი;",
-          "ნაკურუს ტბა — ფლამინგოები და საოცარი ბუნება;",
-          "ქალაქი მომბასა და დიანის სანაპირო — ინდოეთის ოკეანის ეგზოტიკური სამყარო."
+    translations: {
+      ka: {
+        badge: "Featured Travel Experience",
+        title: "აღმოსავლეთ აფრიკის დიდი თავგადასავალი",
+        subtitle: "GREAT EXPERIENCE EAST AFRICA · კენია • უგანდა • ტანზანია • ზანზიბარი",
+        lead: "ერთი მოგზაურობა — ოთხი განსხვავებული სამყაროს აღმოჩენა! აფრიკული მზის ამოსვლა სავანაში, ლომები და სპილოები ველურ ბუნებაში, ჟირაფებთან შეხვედრა, საჰაერო ბურთით ფრენა და ფლამინგოების ვარდისფერი სამყარო ნაკურუს ტბაზე.",
+        sections: [
+          {
+            heading: "კენია — ჩვენი დიდი თავგადასავლის დასაწყისი",
+            items: [
+              "ნაირობი და ჟირაფების ცენტრი;",
+              "მასაი მარა — დაუვიწყარი აფრიკული საფარი;",
+              "ნაკურუს ტბა — ფლამინგოები და საოცარი ბუნება;",
+              "ქალაქი მომბასა და დიანის სანაპირო — ინდოეთის ოკეანის ეგზოტიკური სამყარო."
+            ]
+          },
+          {
+            heading: "უგანდა — ვიქტორიას ტბა და მთის გორილები",
+            paragraphs: ["ვიქტორიას ტბა, ნავით გასეირნება, მთის გორილები და შიმპანზეები."]
+          },
+          {
+            heading: "ტანზანია — დარ-ეს-სალამი",
+            paragraphs: ["ტანზანიის უდიდესი ქალაქი, ინდოეთის ოკეანის სანაპირო და ადგილობრივი კულტურა. სურვილისამებრ შესაძლებელია ტანზანიის საფარის მიმართულებების დამატებაც."]
+          },
+          {
+            heading: "ტანზანია — ზანზიბარი",
+            paragraphs: ["ფირუზისფერი ოკეანე, თეთრი პლაჟები, იახტით გასეირნება, მზის ჩასვლის კრუიზი და ტროპიკული დასვენება."]
+          },
+          {
+            heading: "როგორ მუშაობს მოგზაურობა?",
+            paragraphs: [
+              "ძირითადი ჯგუფური მოგზაურობა იწყება კენიაში.",
+              "კენიის პროგრამის დასრულების შემდეგ მონაწილეებს შეუძლიათ:"
+            ],
+            items: [
+              "დაბრუნდნენ საქართველოში;",
+              "გააგრძელონ მოგზაურობა უგანდაში;",
+              "აირჩიონ ტანზანია — დარ-ეს-სალამი და საფარის მიმართულებები;",
+              "დაამატონ ზანზიბარი."
+            ],
+            postItems: [
+              "უგანდა, ტანზანია და ზანზიბარი არის არჩევითი დამატებითი მიმართულებები და ცალკე ფასდება.",
+              "თქვენ იწყებთ კენიაში და თავად ირჩევთ, სად გაგრძელდება თქვენი აფრიკული ისტორია!"
+            ]
+          },
+          {
+            heading: "დაინტერესებისთვის",
+            paragraphs: ["მოგვწერეთ პირად შეტყობინებაში ან გამოიყენეთ ვებგვერდის არსებული საკონტაქტო ფორმა."],
+            disclaimer: "წინასწარი დაინტერესება არ წარმოადგენს საბოლოო ჯავშანს ან გადახდის ვალდებულებას. საბოლოო თარიღები, ფასები, მარშრუტები და მომსახურებები დადასტურდება საოპერაციო პირობების შეთანხმების შემდეგ.",
+            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
+          }
         ]
       },
-      {
-        heading: "უგანდა — ვიქტორიას ტბა და მთის გორილები",
-        paragraphs: [
-          "ვიქტორიას ტბა, ნავით გასეირნება, მთის გორილები და შიმპანზეები."
+      en: {
+        badge: "Featured Travel Experience",
+        title: "GREAT EXPERIENCE EAST AFRICA",
+        subtitle: "Kenya • Uganda • Tanzania • Zanzibar",
+        lead: "One journey — four distinct worlds to discover! African sunrise over the savanna, lions and elephants in the wild, giraffe encounters, hot-air balloon flights, and pink flamingos on Lake Nakuru.",
+        sections: [
+          {
+            heading: "Kenya — Where Our Great Adventure Begins",
+            items: [
+              "Nairobi and the Giraffe Centre;",
+              "Maasai Mara — unforgettable African safari;",
+              "Lake Nakuru — flamingos and dramatic nature;",
+              "Mombasa and Diani Beach — Indian Ocean escape."
+            ]
+          },
+          {
+            heading: "Uganda — Lake Victoria & Mountain Gorillas",
+            paragraphs: ["Lake Victoria, boat excursions, mountain gorillas, and chimpanzees."]
+          },
+          {
+            heading: "Tanzania — Dar es Salaam",
+            paragraphs: ["Tanzania's largest city, Indian Ocean coast, and local culture, with optional safari extensions."]
+          },
+          {
+            heading: "Tanzania — Zanzibar",
+            paragraphs: ["Turquoise waters, white beaches, yacht outings, sunset cruises, and tropical rest."]
+          },
+          {
+            heading: "How the Journey Works",
+            paragraphs: [
+              "The core group journey begins in Kenya.",
+              "After the Kenya program, guests can:"
+            ],
+            items: [
+              "Return home;",
+              "Continue to Uganda;",
+              "Select Tanzania — Dar es Salaam and safari routes;",
+              "Add Zanzibar."
+            ],
+            postItems: [
+              "Uganda, Tanzania, and Zanzibar are optional extensions priced separately.",
+              "Start in Kenya and choose where your African story continues!"
+            ]
+          },
+          {
+            heading: "To Inquire",
+            paragraphs: ["Message us directly or use the website's inquiry form."],
+            disclaimer: "Initial interest is not a final booking or payment obligation. Final dates, pricing, routes, and services are confirmed after operational terms are agreed.",
+            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
+          }
         ]
       },
-      {
-        heading: "ტანზანია — დარ-ეს-სალამი",
-        paragraphs: [
-          "ტანზანიის უდიდესი ქალაქი, ინდოეთის ოკეანის სანაპირო და ადგილობრივი კულტურა. სურვილისამებრ შესაძლებელია ტანზანიის საფარის მიმართულებების დამატებაც."
+      ru: {
+        badge: "Featured Travel Experience",
+        title: "GREAT EXPERIENCE EAST AFRICA",
+        subtitle: "Кения • Уганда • Танзания • Занзибар",
+        lead: "Одно путешествие — четыре разных мира! Рассвет над саванной, львы и слоны в дикой природе, встреча с жирафами, полёт на воздушном шаре и розовые фламинго на озере Накуру.",
+        sections: [
+          {
+            heading: "Кения — начало большого путешествия",
+            items: [
+              "Найроби и центр жирафов;",
+              "Масаи-Мара — незабываемое африканское сафари;",
+              "Озеро Накуру — фламинго и природа;",
+              "Момбаса и побережье Диани — Индийский океан."
+            ]
+          },
+          {
+            heading: "Уганда — озеро Виктория и горные гориллы",
+            paragraphs: ["Озеро Виктория, прогулки на лодке, горные гориллы и шимпанзе."]
+          },
+          {
+            heading: "Танзания — Дар-эс-Салам",
+            paragraphs: ["Крупнейший город Танзании, побережье Индийского океана и местная культура; по желанию добавляются сафари-направления."]
+          },
+          {
+            heading: "Танзания — Занзибар",
+            paragraphs: ["Бирюзовый океан, белые пляжи, прогулки на яхте, круизы на закате и тропический отдых."]
+          },
+          {
+            heading: "Как устроено путешествие",
+            paragraphs: [
+              "Основной групповой маршрут начинается в Кении.",
+              "После программы в Кении участники могут:"
+            ],
+            items: [
+              "Вернуться домой;",
+              "Продолжить маршрут в Уганде;",
+              "Выбрать Танзанию — Дар-эс-Салам и сафари;",
+              "Добавить Занзибар."
+            ],
+            postItems: [
+              "Уганда, Танзания и Занзибар — опциональные модули, рассчитываются отдельно.",
+              "Начните в Кении и выберите продолжение своего африканского маршрута!"
+            ]
+          },
+          {
+            heading: "Для заявок",
+            paragraphs: ["Напишите нам напрямую или воспользуйтесь формой обратной связи на сайте."],
+            disclaimer: "Предварительный интерес не является бронированием или платёжным обязательством. Итоговые даты, цены и маршруты подтверждаются после согласования условий.",
+            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
+          }
         ]
       },
-      {
-        heading: "ტანზანია — ზანზიბარი",
-        paragraphs: [
-          "ფირუზისფერი ოკეანე, თეთრი პლაჟები, იახტით გასეირნება, მზის ჩასვლის კრუიზი და ტროპიკული დასვენება."
+      ar: {
+        badge: "Featured Travel Experience",
+        title: "GREAT EXPERIENCE EAST AFRICA",
+        subtitle: "كينيا • أوغندا • تنزانيا • زنجبار",
+        lead: "رحلة واحدة — أربعة عوالم مختلفة! شروق الشمس فوق السافانا، أسود وأفيال في البرية، لقاء الزرافات، منطاد الهواء، وفلامنغو بحيرة ناكورو.",
+        sections: [
+          {
+            heading: "كينيا — بداية المغامرة الكبرى",
+            items: [
+              "نيروبي ومركز الزرافات;",
+              "ماساي مارا — رحلة سفاري أفريقية;",
+              "بحيرة ناكورو — الفلامنغو والطبيعة;",
+              "مومباسا وساحل دياني — المحيط الهندي."
+            ]
+          },
+          {
+            heading: "أوغندا — بحيرة فيكتوريا وغوريلا الجبال",
+            paragraphs: ["بحيرة فيكتوريا، جولات القوارب، غوريلا الجبال، والشمبانزي."]
+          },
+          {
+            heading: "تنزانيا — دار السلام",
+            paragraphs: ["أكبر مدن تنزانيا وساحل المحيط الهندي والثقافة المحلية مع إمكانية إضافة مسارات سفاري."]
+          },
+          {
+            heading: "تنزانيا — زنجبار",
+            paragraphs: ["مياه فيروزية، شواطئ بيضاء، رحلات يخوت، وغروب استوائي هادئ."]
+          },
+          {
+            heading: "كيف تعمل الرحلة؟",
+            paragraphs: [
+              "تبدأ الرحلة الجماعية الأساسية في كينيا.",
+              "بعد برنامج كينيا يمكن للمشاركين:"
+            ],
+            items: [
+              "العودة إلى الوطن;",
+              "المتابعة إلى أوغندا;",
+              "اختيار تنزانيا — دار السلام ومسارات السفاري;",
+              "إضافة زنجبار."
+            ],
+            postItems: [
+              "أوغندا وتنزانيا وزنجبار إضافات اختيارية تُسعّر بشكل مستقل.",
+              "ابدأ في كينيا واختر أين تستمر قصتك الأفريقية!"
+            ]
+          },
+          {
+            heading: "للاستفسار",
+            paragraphs: ["راسلنا مباشرة أو استخدم نموذج التواصل في الموقع."],
+            disclaimer: "الاستفسار المبدئي لا يُعد حجزاً نهائياً أو التزاماً بالدفع. تُؤكد المواعيد والأسعار والمسارات بعد الاتفاق على الشروط التشغيلية.",
+            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
+          }
         ]
-      },
-      {
-        heading: "როგორ მუშაობს მოგზაურობა?",
-        paragraphs: [
-          "ძირითადი ჯგუფური მოგზაურობა იწყება კენიაში.",
-          "კენიის პროგრამის დასრულების შემდეგ მონაწილეებს შეუძლიათ:"
-        ],
-        items: [
-          "დაბრუნდნენ საქართველოში;",
-          "გააგრძელონ მოგზაურობა უგანდაში;",
-          "აირჩიონ ტანზანია — დარ-ეს-სალამი და საფარის მიმართულებები;",
-          "დაამატონ ზანზიბარი."
-        ],
-        postItems: [
-          "უგანდა, ტანზანია და ზანზიბარი არის არჩევითი დამატებითი მიმართულებები და ცალკე ფასდება.",
-          "თქვენ იწყებთ კენიაში და თავად ირჩევთ, სად გაგრძელდება თქვენი აფრიკული ისტორია!"
-        ]
-      },
-      {
-        heading: "დაინტერესებისთვის",
-        paragraphs: [
-          "მოგვწერეთ პირად შეტყობინებაში ან გამოიყენეთ ვებგვერდის არსებული საკონტაქტო ფორმა."
-        ],
-        disclaimer: "წინასწარი დაინტერესება არ წარმოადგენს საბოლოო ჯავშანს ან გადახდის ვალდებულებას. საბოლოო თარიღები, ფასები, მარშრუტები და მომსახურებები დადასტურდება საოპერაციო პირობების შეთანხმების შემდეგ.",
-        signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
       }
-    ]
+    }
   }
 ];
 
@@ -1304,6 +1449,13 @@ const T = {
     out_more: "ინფორმაციის ნახვა →",
     out_n: "შეგიძლიათ იმოგზაუროთ ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
     partner_lbl: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
+
+    ed_tag: "Editor's Travel Selection",
+    ed_h: "ავტორისეული პოსტები",
+    ed_p: "„შერჩეული მოგზაურობები, განსაკუთრებული მიმართულებები და ავტორისეული ტურისტული ისტორიები.“",
+    ed_badge: "Featured Travel Experience",
+    ed_cta: "აღმოაჩინეთ მოგზაურობა",
+    ed_inline_open: "სრული სტატია გვერდზე",
 
     bk_tag: "დაჯავშნა და კონტაქტი",
     bk_h: "მოგვწერეთ",
@@ -1383,6 +1535,13 @@ const T = {
     out_n: "Travel with local support or accompanied by an experienced travel representative.",
     partner_lbl: "East Africa Partner: Great Times Tours & Travel →",
 
+    ed_tag: "Editor's Travel Selection",
+    ed_h: "Editor's Travel Selection",
+    ed_p: "“Curated journeys, signature destinations, and editorial travel stories.”",
+    ed_badge: "Featured Travel Experience",
+    ed_cta: "Discover the Journey",
+    ed_inline_open: "Read Full Article on Page",
+
     bk_tag: "Booking & Contact",
     bk_h: "Get in Touch",
     bk_p: "Complete the short form and send via WhatsApp or email.",
@@ -1460,6 +1619,13 @@ const T = {
     out_more: "Подробнее →",
     out_n: "Путешествуйте при местной поддержке или в сопровождении опытного представителя.",
     partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
+
+    ed_tag: "Editor's Travel Selection",
+    ed_h: "Авторские посты",
+    ed_p: "«Отобранные путешествия, особые направления и авторские туристические истории.»",
+    ed_badge: "Featured Travel Experience",
+    ed_cta: "Открыть путешествие",
+    ed_inline_open: "Полная статья на странице",
 
     bk_tag: "Заявка и контакты",
     bk_h: "Свяжитесь с нами",
@@ -1539,6 +1705,13 @@ const T = {
     out_n: "يمكن السفر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
     partner_lbl: "شريكنا في شرق أفريقيا: Great Times Tours & Travel ←",
 
+    ed_tag: "Editor's Travel Selection",
+    ed_h: "مختارات المحرر",
+    ed_p: "«رحلات مختارة ووجهات مميزة وقصص سفر تحريرية.»",
+    ed_badge: "Featured Travel Experience",
+    ed_cta: "اكتشف الرحلة",
+    ed_inline_open: "المقال الكامل في الصفحة",
+
     bk_tag: "الحجز والتواصل",
     bk_h: "تواصل معنا",
     bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
@@ -1561,6 +1734,10 @@ const T = {
 
 let currentLang = "ka";
 let selectedTripLabel = "";
+
+function getEditorialContent(feature, lang = currentLang) {
+  return (feature && feature.translations && (feature.translations[lang] || feature.translations.ka)) || {};
+}
 
 function applyLang(lang) {
   currentLang = lang;
@@ -1585,6 +1762,7 @@ function applyLang(lang) {
   renderGeorgiaCards(dict);
   renderDestCards(dict);
   populateTripSelect(dict);
+  renderEditorialSection(lang);
 }
 
 function renderGeorgiaCards(dict) {
@@ -1642,14 +1820,14 @@ function populateTripSelect(dict) {
 }
 
 /* Editorial Travel Features renderer */
-function buildEditorialArticleNodes(feature) {
+function buildEditorialArticleNodes(content) {
   const frag = document.createDocumentFragment();
 
   const leadP = document.createElement("p");
-  leadP.textContent = feature.lead;
+  leadP.textContent = content.lead || "";
   frag.appendChild(leadP);
 
-  feature.sections.forEach(sec => {
+  (content.sections || []).forEach(sec => {
     const h4 = document.createElement("h4");
     h4.textContent = sec.heading;
     frag.appendChild(h4);
@@ -1698,12 +1876,22 @@ function buildEditorialArticleNodes(feature) {
   return frag;
 }
 
-function renderEditorialDrawer() {
+function renderEditorialSection(lang = currentLang) {
   const feature = EDITORIAL_FEATURES[0];
+  const content = getEditorialContent(feature, lang);
+
+  document.getElementById("edCardTitle").textContent = content.title || "";
+  document.getElementById("edCardSub").textContent = content.subtitle || "";
+  document.getElementById("edCardLead").textContent = content.lead || "";
+
+  document.getElementById("edDrawerSub").textContent = content.subtitle || "";
+  document.getElementById("edDrawerTitle").textContent = content.title || "";
+
   const bodyEl = document.getElementById("eastAfricaArticleBody");
-  if (!feature || !bodyEl) return;
-  bodyEl.innerHTML = "";
-  bodyEl.appendChild(buildEditorialArticleNodes(feature));
+  if (bodyEl) {
+    bodyEl.innerHTML = "";
+    bodyEl.appendChild(buildEditorialArticleNodes(content));
+  }
 }
 
 /* Modal logic */
@@ -1720,15 +1908,16 @@ function openDetailModal(type, key) {
 
   if (type === "editorial") {
     const feature = EDITORIAL_FEATURES.find(f => f.slug === key) || EDITORIAL_FEATURES[0];
+    const content = getEditorialContent(feature, currentLang);
     mImg.src = feature.img;
     mImg.alt = feature.imgAlt;
     mImg.classList.add("show");
-    mMeta.textContent = `${feature.label} · ${feature.regionsLine}`;
-    mTitle.textContent = `${feature.titleKa} — ${feature.titleEn}`;
+    mMeta.textContent = `${content.badge || dict.ed_badge} · ${content.subtitle || ""}`;
+    mTitle.textContent = content.title || "";
     mDesc.textContent = "";
     mDesc.style.display = "none";
-    mRich.appendChild(buildEditorialArticleNodes(feature));
-    selectedTripLabel = `${dict.trip_out}: ${feature.titleKa} (${feature.titleEn})`;
+    mRich.appendChild(buildEditorialArticleNodes(content));
+    selectedTripLabel = `${dict.trip_out}: ${content.title || ""}`;
   } else if (type === "georgia") {
     const item = GEORGIA_ROUTES.find(r => r.key === key);
     mImg.src = item ? item.img : "";
@@ -1854,7 +2043,6 @@ document.querySelectorAll(".langs button").forEach(btn => {
   btn.addEventListener("click", () => applyLang(btn.dataset.lang));
 });
 
-renderEditorialDrawer();
 applyLang("ka");
 </script>
 </body>
