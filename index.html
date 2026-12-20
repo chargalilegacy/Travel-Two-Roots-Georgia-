@@ -470,213 +470,206 @@
     }
     .partner-link:hover { color: #fff; text-decoration: underline; }
 
-    /* 6-Hour News Window (Matched to 1000036445.jpg & site palette) */
-    .news-wrap {
-      max-width: 920px;
+    /* Editorial Travel Features (#news) */
+    .editorial-wrap {
+      display: grid;
+      gap: 24px;
+    }
+    .editorial-card {
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
       background: var(--bg);
       color: var(--light);
-      padding: 32px;
       border-radius: var(--r);
+      overflow: hidden;
       border: 1px solid var(--line);
-      box-shadow: 0 18px 40px rgba(16, 31, 30, 0.14);
+      box-shadow: 0 20px 44px rgba(16, 31, 30, 0.14);
     }
-    .news-hub-topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      flex-wrap: wrap;
-      gap: 14px;
-      padding-bottom: 18px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--line);
+    .editorial-media {
+      position: relative;
+      min-height: 320px;
+      overflow: hidden;
+      background: var(--surface);
     }
-    .news-standby-badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 8px 16px;
-      border-radius: 100px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(197, 164, 103, 0.45);
-      color: var(--gold-lt);
-      font-size: 13px;
-      font-weight: 600;
+    .editorial-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
     }
-    .news-sync-block {
+    .editorial-card:hover .editorial-media img {
+      transform: scale(1.04);
+    }
+    .editorial-body {
+      padding: 32px 34px;
       display: flex;
       flex-direction: column;
-      align-items: flex-start;
-      gap: 10px;
+      justify-content: space-between;
+      gap: 18px;
     }
-    [dir=rtl] .news-sync-block {
-      align-items: flex-end;
-    }
-    .news-sync-time {
-      font-size: 14px;
-      color: var(--light-mute);
-      line-height: 1.5;
-    }
-    .news-sync-btn {
-      display: inline-flex;
-      align-items: center;
-      padding: 8px 18px;
+    .editorial-label {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 5px 13px;
       border-radius: 100px;
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(197, 164, 103, 0.16);
       border: 1px solid rgba(197, 164, 103, 0.45);
       color: var(--gold-lt);
-      font-size: 13.5px;
+      font-size: 11.5px;
       font-weight: 600;
-      cursor: pointer;
-      transition: var(--tr);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
     }
-    .news-sync-btn:hover {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: var(--bg);
-    }
-    .news-standby-panel {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(197, 164, 103, 0.35);
-      border-radius: var(--r);
-      padding: 24px 22px;
-      margin-bottom: 22px;
-    }
-    .news-standby-panel h3 {
+    .editorial-body h3 {
       font-family: var(--serif);
-      font-size: clamp(22px, 3vw, 30px);
-      line-height: 1.25;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.22;
       color: #fff;
-      margin-bottom: 14px;
+      margin-bottom: 6px;
     }
-    .news-standby-panel p {
-      font-size: 15px;
-      line-height: 1.7;
+    .editorial-sub {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      margin-bottom: 12px;
+    }
+    .editorial-body p {
       color: var(--light-mute);
-      margin-bottom: 14px;
+      font-size: 15.5px;
+      line-height: 1.72;
     }
-    .news-standby-panel p:last-child {
-      margin-bottom: 0;
-    }
-    .news-cat-pills {
+    .editorial-actions {
       display: flex;
       flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      padding-top: 4px;
+    }
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       gap: 8px;
-      margin-bottom: 20px;
-    }
-    .news-cat-btn {
-      padding: 7px 14px;
-      border-radius: 100px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--light-mute);
-      font-size: 13px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: var(--tr);
-    }
-    .news-cat-btn.active {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: var(--bg);
-      font-weight: 600;
-    }
-    .news-form {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-bottom: 24px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-    }
-    .news-form input,
-    .news-form select,
-    .news-form textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: var(--r-sm);
-      border: 1px solid rgba(197, 164, 103, 0.28);
-      background: rgba(255, 255, 255, 0.06);
-      color: #fff;
-      font-size: 14.5px;
-    }
-    .news-form select option {
-      background: var(--bg);
-      color: #fff;
-    }
-    .news-form input::placeholder,
-    .news-form textarea::placeholder {
-      color: rgba(246, 248, 247, 0.55);
-    }
-    .news-form input:focus,
-    .news-form select:focus,
-    .news-form textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: rgba(255, 255, 255, 0.1);
-    }
-    .news-form .full-span {
-      grid-column: 1 / -1;
-    }
-    .news-form textarea {
-      min-height: 88px;
-      resize: vertical;
-    }
-    .news-submit {
-      justify-self: start;
-      padding: 12px 24px;
+      padding: 13px 24px;
       border-radius: 100px;
       border: 0;
       background: var(--gold);
       color: var(--bg);
       font-weight: 600;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: var(--tr);
+    }
+    .btn-gold:hover {
+      background: var(--gold-lt);
+      transform: translateY(-2px);
+    }
+    .btn-ghost-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 100px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--light);
+      font-weight: 500;
       font-size: 14px;
       cursor: pointer;
       transition: var(--tr);
     }
-    .news-submit:hover {
-      background: var(--gold-lt);
+    .btn-ghost-light:hover {
+      border-color: var(--gold);
+      color: var(--gold-lt);
     }
-    .news-list {
-      display: grid;
-      gap: 12px;
+    .editorial-drawer {
+      display: none;
+      background: var(--card);
+      color: var(--ink);
+      border-radius: var(--r);
+      border: 1px solid rgba(21, 35, 34, 0.12);
+      padding: 32px 34px;
+      box-shadow: 0 18px 40px rgba(16, 31, 30, 0.08);
     }
-    .news-item {
-      padding: 16px 18px;
-      border-radius: var(--r-sm);
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--line);
-      border-inline-start: 3px solid var(--gold);
+    .editorial-drawer.open {
+      display: block;
     }
-    .news-meta {
+    .editorial-drawer-head {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      font-size: 12px;
-      color: var(--gold-lt);
-      margin-bottom: 6px;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid rgba(21, 35, 34, 0.12);
     }
-    .news-item h3 {
+    .editorial-drawer-head h3 {
       font-family: var(--serif);
-      font-size: 18px;
-      color: #fff;
-      margin-bottom: 6px;
+      font-size: clamp(22px, 2.8vw, 30px);
+      color: var(--ink);
+      margin-bottom: 4px;
     }
-    .news-item p {
-      font-size: 14.5px;
-      color: var(--light-mute);
+    .editorial-drawer-head span {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
     }
-    .news-del {
-      background: transparent;
-      border: 1px solid rgba(197, 164, 103, 0.35);
-      color: var(--gold-lt);
-      font-size: 12px;
-      padding: 3px 10px;
+    .editorial-close-btn {
+      padding: 7px 14px;
       border-radius: 100px;
+      border: 1px solid rgba(21, 35, 34, 0.22);
+      background: transparent;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
       cursor: pointer;
+      flex-shrink: 0;
     }
-    .news-del:hover {
-      background: var(--gold);
-      color: var(--bg);
+    .editorial-close-btn:hover {
+      background: var(--surface);
+      color: #fff;
+      border-color: var(--surface);
+    }
+    .editorial-article-content {
+      display: grid;
+      gap: 14px;
+      max-width: 860px;
+      font-size: 15.5px;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+    .editorial-article-content h4 {
+      font-family: var(--serif);
+      font-size: 20px;
+      color: var(--surface);
+      margin-top: 10px;
+    }
+    .editorial-article-content ul {
+      padding-inline-start: 22px;
+      display: grid;
+      gap: 6px;
+      color: var(--mute);
+    }
+    .editorial-disclaimer {
+      margin-top: 10px;
+      padding: 16px 20px;
+      border-radius: var(--r-sm);
+      background: #f4f6f4;
+      border-inline-start: 3px solid var(--gold);
+      color: var(--mute);
+      font-size: 14px;
+    }
+    .editorial-signoff {
+      margin-top: 8px;
+      font-family: var(--serif);
+      font-weight: 700;
+      color: var(--surface);
     }
 
     /* Contact & Simple Form */
@@ -788,7 +781,7 @@
     }
     .modal-backdrop.open { display: flex; }
     .modal-card {
-      width: min(640px, 100%);
+      width: min(740px, 100%);
       max-height: 88svh;
       overflow-y: auto;
       background: var(--card);
@@ -799,7 +792,7 @@
     }
     .modal-hero {
       width: 100%;
-      height: 220px;
+      height: 240px;
       object-fit: cover;
       background: var(--surface);
       display: none;
@@ -814,8 +807,28 @@
       letter-spacing: 0.08em;
       margin-bottom: 6px;
     }
-    .modal-card h3 { font-family: var(--serif); font-size: 25px; margin-bottom: 12px; color: var(--ink); }
-    .modal-card p { font-size: 15.5px; color: var(--mute); line-height: 1.75; margin-bottom: 24px; }
+    .modal-card h3 { font-family: var(--serif); font-size: 26px; margin-bottom: 12px; color: var(--ink); }
+    .modal-card p { font-size: 15.5px; color: var(--mute); line-height: 1.75; margin-bottom: 16px; }
+    .modal-rich {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 22px;
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--ink);
+    }
+    .modal-rich h4 {
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--surface);
+      margin-top: 6px;
+    }
+    .modal-rich ul {
+      padding-inline-start: 20px;
+      display: grid;
+      gap: 5px;
+      color: var(--mute);
+    }
     .modal-close {
       position: absolute;
       top: 14px;
@@ -866,12 +879,13 @@
       .emblem-circle { width: 120px; padding: 5px; }
       .cards-grid, .dest-grid { grid-template-columns: 1fr 1fr; }
       .pillars { grid-template-columns: 1fr 1fr; }
-      .contact-grid { grid-template-columns: 1fr; }
+      .contact-grid, .editorial-card { grid-template-columns: 1fr; }
+      .editorial-media { min-height: 240px; }
     }
     @media (max-width: 600px) {
       .logo small { display: none; }
-      .cards-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors, .news-form { grid-template-columns: 1fr; }
-      .contact-box, .form-box, .modal-body, .news-wrap { padding: 22px; }
+      .cards-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors { grid-template-columns: 1fr; }
+      .contact-box, .form-box, .modal-body, .editorial-body, .editorial-drawer { padding: 22px; }
     }
   </style>
 </head>
@@ -983,49 +997,54 @@
     </div>
   </section>
 
-  <!-- 6-HOUR NEWS WINDOW -->
-  <section id="news">
+  <!-- EDITORIAL TRAVEL FEATURES -->
+  <section id="news" aria-labelledby="editorialHeading">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-tag" data-i="nw_tag"></span>
-        <h2 data-i="nw_h"></h2>
-        <p data-i="nw_p"></p>
+        <span class="sec-tag">Editor's Travel Selection</span>
+        <h2 id="editorialHeading">ავტორისეული პოსტები</h2>
+        <p>„შერჩეული მოგზაურობები, განსაკუთრებული მიმართულებები და ავტორისეული ტურისტული ისტორიები.“</p>
       </div>
 
-      <div class="news-wrap">
-        <div class="news-hub-topbar">
-          <span class="news-standby-badge" data-i="nw_badge">Unified Feed Stand-By · 6h Cycle</span>
-          <div class="news-sync-block">
-            <span class="news-sync-time" id="newsSyncStatus"></span>
-            <button type="button" class="news-sync-btn" id="newsSyncBtn" data-i="nw_sync_btn"></button>
+      <div class="editorial-wrap" id="editorialFeatures">
+        <article class="editorial-card" data-editorial-slug="east-africa-grand-odyssey">
+          <div class="editorial-media">
+            <img
+              src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSYwzNvOtSGf4y-gs3yUzCtIjmnbPc5WInnb6RnHcLaw67fPXGRaN8GOMhDxw3mTFw7M4lmAJR_TkCN_bw"
+              alt="მამრი ლომი მასაი მარას სავანაში მზის ამოსვლისას, კენია"
+              loading="lazy"
+            >
           </div>
+          <div class="editorial-body">
+            <div>
+              <span class="editorial-label">Featured Travel Experience</span>
+              <h3>აღმოსავლეთ აფრიკის დიდი თავგადასავალი</h3>
+              <div class="editorial-sub">GREAT EXPERIENCE EAST AFRICA · კენია • უგანდა • ტანზანია • ზანზიბარი</div>
+              <p>
+                ერთი მოგზაურობა — ოთხი განსხვავებული სამყაროს აღმოჩენა! აფრიკული მზის ამოსვლა სავანაში,
+                ლომები და სპილოები ველურ ბუნებაში, ჟირაფებთან შეხვედრა, საჰაერო ბურთით ფრენა და
+                ფლამინგოების ვარდისფერი სამყარო ნაკურუს ტბაზე.
+              </p>
+            </div>
+            <div class="editorial-actions">
+              <button type="button" class="btn-gold" id="openEditorialModalBtn">აღმოაჩინეთ მოგზაურობა</button>
+              <button type="button" class="btn-ghost-light" id="toggleEditorialInlineBtn" aria-expanded="false" aria-controls="eastAfricaArticleDrawer">
+                სრული სტატია გვერდზე
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <div class="editorial-drawer" id="eastAfricaArticleDrawer" aria-hidden="true">
+          <div class="editorial-drawer-head">
+            <div>
+              <span>GREAT EXPERIENCE EAST AFRICA</span>
+              <h3>აღმოსავლეთ აფრიკის დიდი თავგადასავალი</h3>
+            </div>
+            <button type="button" class="editorial-close-btn" id="closeEditorialInlineBtn">დახურვა</button>
+          </div>
+          <div class="editorial-article-content" id="eastAfricaArticleBody"></div>
         </div>
-
-        <div class="news-standby-panel">
-          <h3 data-i="nw_sb_title"></h3>
-          <p data-i="nw_sb_body"></p>
-          <p data-i="nw_sb_cats"></p>
-        </div>
-
-        <div class="news-cat-pills" role="tablist" aria-label="News categories">
-          <button type="button" class="news-cat-btn active" data-cat="all" data-i="cat_all"></button>
-          <button type="button" class="news-cat-btn" data-cat="georgia" data-i="cat_geo"></button>
-          <button type="button" class="news-cat-btn" data-cat="mea" data-i="cat_mea"></button>
-          <button type="button" class="news-cat-btn" data-cat="aviation" data-i="cat_avi"></button>
-        </div>
-
-        <form class="news-form" id="newsForm" onsubmit="return false">
-          <select id="newsCatSelect" aria-label="Category">
-            <option value="georgia" data-i="cat_geo"></option>
-            <option value="mea" data-i="cat_mea"></option>
-            <option value="aviation" data-i="cat_avi"></option>
-          </select>
-          <input type="text" id="newsTitle" data-ph="nw_ph_t" required>
-          <textarea class="full-span" id="newsBody" data-ph="nw_ph_b" required></textarea>
-          <button type="submit" class="news-submit full-span" data-i="nw_btn"></button>
-        </form>
-
-        <div class="news-list" id="newsList"></div>
       </div>
     </div>
   </section>
@@ -1117,6 +1136,7 @@
       <div class="modal-meta" id="mMeta"></div>
       <h3 id="mTitle"></h3>
       <p id="mDesc"></p>
+      <div class="modal-rich" id="mRich"></div>
       <div class="modal-actions">
         <button type="button" class="btn btn-main" id="mBookBtn" data-i="m_book"></button>
         <button type="button" class="btn btn-sec" id="mCloseBtn" data-i="m_close"></button>
@@ -1139,11 +1159,6 @@
 <script>
 const WA = "995599426782";
 const MAIL = "tworoots.travel.georgia@gmail.com";
-const SIX_HOURS_MS = 6 * 60 * 60 * 1000;
-
-const FEED_INTEGRATION = {
-  newsFeedEndpoint: ""
-};
 
 const GEORGIA_ROUTES = [
   { key: "psh", img: "Screenshot_20261201_192622_Gallery.jpg" },
@@ -1163,10 +1178,77 @@ const OUT_DESTS = [
   { key: "jor", img: "file_00000000a33c8211894fcb81bf6c32e8.png" }
 ];
 
+const EDITORIAL_FEATURES = [
+  {
+    slug: "east-africa-grand-odyssey",
+    label: "Featured Travel Experience",
+    titleKa: "აღმოსავლეთ აფრიკის დიდი თავგადასავალი",
+    titleEn: "GREAT EXPERIENCE EAST AFRICA",
+    regionsLine: "კენია • უგანდა • ტანზანია • ზანზიბარი",
+    img: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSYwzNvOtSGf4y-gs3yUzCtIjmnbPc5WInnb6RnHcLaw67fPXGRaN8GOMhDxw3mTFw7M4lmAJR_TkCN_bw",
+    imgAlt: "მამრი ლომი მასაი მარას სავანაში მზის ამოსვლისას, კენია",
+    lead: "ერთი მოგზაურობა — ოთხი განსხვავებული სამყაროს აღმოჩენა! აფრიკული მზის ამოსვლა სავანაში, ლომები და სპილოები ველურ ბუნებაში, ჟირაფებთან შეხვედრა, საჰაერო ბურთით ფრენა და ფლამინგოების ვარდისფერი სამყარო ნაკურუს ტბაზე.",
+    sections: [
+      {
+        heading: "კენია — ჩვენი დიდი თავგადასავლის დასაწყისი",
+        items: [
+          "ნაირობი და ჟირაფების ცენტრი;",
+          "მასაი მარა — დაუვიწყარი აფრიკული საფარი;",
+          "ნაკურუს ტბა — ფლამინგოები და საოცარი ბუნება;",
+          "ქალაქი მომბასა და დიანის სანაპირო — ინდოეთის ოკეანის ეგზოტიკური სამყარო."
+        ]
+      },
+      {
+        heading: "უგანდა — ვიქტორიას ტბა და მთის გორილები",
+        paragraphs: [
+          "ვიქტორიას ტბა, ნავით გასეირნება, მთის გორილები და შიმპანზეები."
+        ]
+      },
+      {
+        heading: "ტანზანია — დარ-ეს-სალამი",
+        paragraphs: [
+          "ტანზანიის უდიდესი ქალაქი, ინდოეთის ოკეანის სანაპირო და ადგილობრივი კულტურა. სურვილისამებრ შესაძლებელია ტანზანიის საფარის მიმართულებების დამატებაც."
+        ]
+      },
+      {
+        heading: "ტანზანია — ზანზიბარი",
+        paragraphs: [
+          "ფირუზისფერი ოკეანე, თეთრი პლაჟები, იახტით გასეირნება, მზის ჩასვლის კრუიზი და ტროპიკული დასვენება."
+        ]
+      },
+      {
+        heading: "როგორ მუშაობს მოგზაურობა?",
+        paragraphs: [
+          "ძირითადი ჯგუფური მოგზაურობა იწყება კენიაში.",
+          "კენიის პროგრამის დასრულების შემდეგ მონაწილეებს შეუძლიათ:"
+        ],
+        items: [
+          "დაბრუნდნენ საქართველოში;",
+          "გააგრძელონ მოგზაურობა უგანდაში;",
+          "აირჩიონ ტანზანია — დარ-ეს-სალამი და საფარის მიმართულებები;",
+          "დაამატონ ზანზიბარი."
+        ],
+        postItems: [
+          "უგანდა, ტანზანია და ზანზიბარი არის არჩევითი დამატებითი მიმართულებები და ცალკე ფასდება.",
+          "თქვენ იწყებთ კენიაში და თავად ირჩევთ, სად გაგრძელდება თქვენი აფრიკული ისტორია!"
+        ]
+      },
+      {
+        heading: "დაინტერესებისთვის",
+        paragraphs: [
+          "მოგვწერეთ პირად შეტყობინებაში ან გამოიყენეთ ვებგვერდის არსებული საკონტაქტო ფორმა."
+        ],
+        disclaimer: "წინასწარი დაინტერესება არ წარმოადგენს საბოლოო ჯავშანს ან გადახდის ვალდებულებას. საბოლოო თარიღები, ფასები, მარშრუტები და მომსახურებები დადასტურდება საოპერაციო პირობების შეთანხმების შემდეგ.",
+        signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
+      }
+    ]
+  }
+];
+
 const T = {
   ka: {
     kicker: "კერძო მოგზაურობები და პირადი მარშრუტები",
-    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_news: "სიახლეები", nav_book: "კონტაქტი",
+    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_news: "ავტორისეული პოსტები", nav_book: "კონტაქტი",
     h1: "ორი ფესვი. ერთი გზა.",
     lead: "კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.",
     d1_t: "მოგზაურობა საქართველოში", d1_d: "მთა, ხეობები, ჩარგალი და ადგილობრივი გამოცდილება",
@@ -1223,22 +1305,6 @@ const T = {
     out_n: "შეგიძლიათ იმოგზაუროთ ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
     partner_lbl: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
 
-    nw_tag: "6-საათიანი სინქრონიზაცია",
-    nw_h: "სიახლეების ფანჯარა",
-    nw_p: "6-საათიანი არხის სტატუსი, კატეგორიების ფილტრები და ჩანაწერები.",
-    nw_badge: "Unified Feed Stand-By · 6h Cycle",
-    nw_sync_btn: "განახლება (6h Sync)",
-    nw_last_sync: "ბოლო სინქრონიზაცია: ",
-    nw_next_cycle: "შემდეგი 6h ციკლი: ",
-    nw_sb_title: "ამჟამად დამტკიცებული ჩანაწერები არ არის დატვირთული.",
-    nw_sb_body: "სერვერული წყაროების (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები) 6-საათიანი არხის მიერთების შემდეგ დადასტურებული პუბლიკაციები აქ გამოჩნდება.",
-    nw_sb_cats: "Categories: A. Global Economy & Business · B. Tourism & Travel · C. East Africa & Georgia",
-    cat_all: "ყველა", cat_geo: "საქართველო", cat_mea: "ახლო აღმოსავლეთი და აფრიკა", cat_avi: "კერძო ავიაცია",
-    nw_ph_t: "სათაური...",
-    nw_ph_b: "ტექსტი...",
-    nw_btn: "დამატება +",
-    nw_del: "წაშლა",
-
     bk_tag: "დაჯავშნა და კონტაქტი",
     bk_h: "მოგვწერეთ",
     bk_p: "შეავსეთ მოკლე ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
@@ -1260,7 +1326,7 @@ const T = {
 
   en: {
     kicker: "Private Journeys & Personal Itineraries",
-    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_news: "News", nav_book: "Contact",
+    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_news: "Editor's Selection", nav_book: "Contact",
     h1: "Two roots. One journey.",
     lead: "Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa.",
     d1_t: "Travel in Georgia", d1_d: "Mountains, valleys, Chargali & local experience",
@@ -1317,22 +1383,6 @@ const T = {
     out_n: "Travel with local support or accompanied by an experienced travel representative.",
     partner_lbl: "East Africa Partner: Great Times Tours & Travel →",
 
-    nw_tag: "6-Hour Sync",
-    nw_h: "News Window",
-    nw_p: "6-hour feed status, category filters, and entries.",
-    nw_badge: "Unified Feed Stand-By · 6h Cycle",
-    nw_sync_btn: "Refresh (6h Sync)",
-    nw_last_sync: "Last sync: ",
-    nw_next_cycle: "Next 6h cycle: ",
-    nw_sb_title: "No approved entries are currently loaded.",
-    nw_sb_body: "Once the 6-hour feed from server sources (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC, and official tourism bodies) is connected, verified items will appear here.",
-    nw_sb_cats: "Categories: A. Global Economy & Business · B. Tourism & Travel · C. East Africa & Georgia",
-    cat_all: "All", cat_geo: "Georgia", cat_mea: "Middle East & Africa", cat_avi: "Private Aviation",
-    nw_ph_t: "Title...",
-    nw_ph_b: "Details...",
-    nw_btn: "Add +",
-    nw_del: "Delete",
-
     bk_tag: "Booking & Contact",
     bk_h: "Get in Touch",
     bk_p: "Complete the short form and send via WhatsApp or email.",
@@ -1354,7 +1404,7 @@ const T = {
 
   ru: {
     kicker: "Частные путешествия и индивидуальные маршруты",
-    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_news: "Новости", nav_book: "Контакты",
+    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_news: "Авторские посты", nav_book: "Контакты",
     h1: "Два корня. Один путь.",
     lead: "Частные путешествия по Грузии и индивидуальные маршруты на Ближний Восток и в экзотическую Африку.",
     d1_t: "Путешествия по Грузии", d1_d: "Горы, ущелья, Чаргали и местный опыт",
@@ -1411,22 +1461,6 @@ const T = {
     out_n: "Путешествуйте при местной поддержке или в сопровождении опытного представителя.",
     partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
 
-    nw_tag: "6-часовой цикл",
-    nw_h: "Окно новостей",
-    nw_p: "Статус 6-часового канала, фильтры категорий и записи.",
-    nw_badge: "Unified Feed Stand-By · 6h Cycle",
-    nw_sync_btn: "Обновить (6h Sync)",
-    nw_last_sync: "Последняя синхронизация: ",
-    nw_next_cycle: "Следующий 6h цикл: ",
-    nw_sb_title: "В данный момент утверждённые записи не загружены.",
-    nw_sb_body: "После подключения 6-часового канала серверных источников (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC и официальные ведомства туризма) проверенные публикации появятся здесь.",
-    nw_sb_cats: "Categories: A. Global Economy & Business · B. Tourism & Travel · C. East Africa & Georgia",
-    cat_all: "Все", cat_geo: "Грузия", cat_mea: "Ближний Восток и Африка", cat_avi: "Частная авиация",
-    nw_ph_t: "Заголовок...",
-    nw_ph_b: "Текст...",
-    nw_btn: "Добавить +",
-    nw_del: "Удалить",
-
     bk_tag: "Заявка и контакты",
     bk_h: "Свяжитесь с нами",
     bk_p: "Заполните короткую форму и отправьте через WhatsApp или по электронной почте.",
@@ -1448,7 +1482,7 @@ const T = {
 
   ar: {
     kicker: "رحلات خاصة ومسارات مصممة شخصياً",
-    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_news: "الأخبار", nav_book: "تواصل معنا",
+    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_news: "مختارات المحرر", nav_book: "تواصل معنا",
     h1: "جذران. رحلة واحدة.",
     lead: "رحلات خاصة في جورجيا ومسارات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
     d1_t: "السفر في جورجيا", d1_d: "الجبال والوديان وتشارغالي والتجربة المحلية",
@@ -1505,22 +1539,6 @@ const T = {
     out_n: "يمكن السفر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
     partner_lbl: "شريكنا في شرق أفريقيا: Great Times Tours & Travel ←",
 
-    nw_tag: "مزامنة كل 6 ساعات",
-    nw_h: "نافذة الأخبار",
-    nw_p: "حالة القناة كل 6 ساعات وفلاتر الفئات والإدخالات.",
-    nw_badge: "Unified Feed Stand-By · 6h Cycle",
-    nw_sync_btn: "تحديث (6h Sync)",
-    nw_last_sync: "آخر مزامنة: ",
-    nw_next_cycle: "الدورة التالية (6h): ",
-    nw_sb_title: "لا توجد إدخالات معتمدة محمّلة حالياً.",
-    nw_sb_body: "بعد ربط قناة الست ساعات من المصادر الرسمية (UN Tourism وWorld Bank وAfDB وUNCTAD وUN وITC وهيئات السياحة الرسمية) ستظهر المنشورات المعتمدة هنا.",
-    nw_sb_cats: "Categories: A. Global Economy & Business · B. Tourism & Travel · C. East Africa & Georgia",
-    cat_all: "الكل", cat_geo: "جورجيا", cat_mea: "الشرق الأوسط وأفريقيا", cat_avi: "الطيران الخاص",
-    nw_ph_t: "العنوان...",
-    nw_ph_b: "التفاصيل...",
-    nw_btn: "إضافة +",
-    nw_del: "حذف",
-
     bk_tag: "الحجز والتواصل",
     bk_h: "تواصل معنا",
     bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
@@ -1543,8 +1561,6 @@ const T = {
 
 let currentLang = "ka";
 let selectedTripLabel = "";
-let activeNewsCat = "all";
-let remoteNewsItems = [];
 
 function applyLang(lang) {
   currentLang = lang;
@@ -1569,8 +1585,6 @@ function applyLang(lang) {
   renderGeorgiaCards(dict);
   renderDestCards(dict);
   populateTripSelect(dict);
-  updateSyncLabel(loadNewsCache().lastSync);
-  renderNews();
 }
 
 function renderGeorgiaCards(dict) {
@@ -1627,190 +1641,70 @@ function populateTripSelect(dict) {
   if (prevVal) select.value = prevVal;
 }
 
-/* 6-Hour News Window logic */
-const NEWS_STORAGE_KEY = "twoRootsTravelNews_v1";
-const NEWS_CACHE_KEY = "twoRootsTravelNewsCache_6h_v1";
+/* Editorial Travel Features renderer */
+function buildEditorialArticleNodes(feature) {
+  const frag = document.createDocumentFragment();
 
-function loadNews() {
-  try {
-    const raw = localStorage.getItem(NEWS_STORAGE_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed)) return parsed;
-    }
-  } catch (e) {}
-  return [];
-}
+  const leadP = document.createElement("p");
+  leadP.textContent = feature.lead;
+  frag.appendChild(leadP);
 
-function saveNews(items) {
-  try {
-    localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
-  } catch (e) {}
-}
+  feature.sections.forEach(sec => {
+    const h4 = document.createElement("h4");
+    h4.textContent = sec.heading;
+    frag.appendChild(h4);
 
-function loadNewsCache() {
-  try {
-    const raw = localStorage.getItem(NEWS_CACHE_KEY);
-    if (raw) return JSON.parse(raw);
-  } catch (e) {}
-  return { items: [], lastSync: 0 };
-}
-
-function saveNewsCache(items, lastSync) {
-  try {
-    localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify({ items, lastSync }));
-  } catch (e) {}
-}
-
-function formatClock12(dateObj) {
-  const h = dateObj.getHours();
-  const m = String(dateObj.getMinutes()).padStart(2, "0");
-  const period = h >= 12 ? "PM" : "AM";
-  const h12 = String(h % 12 || 12).padStart(2, "0");
-  return `${h12}:${m} ${period}`;
-}
-
-function updateSyncLabel(lastSync) {
-  const dict = T[currentLang] || T.ka;
-  const statusEl = document.getElementById("newsSyncStatus");
-  if (!statusEl) return;
-  const baseTime = lastSync || Date.now();
-  const lastStr = formatClock12(new Date(baseTime));
-  const nextStr = formatClock12(new Date(baseTime + SIX_HOURS_MS));
-  statusEl.innerHTML = `${dict.nw_last_sync}${lastStr} · ${dict.nw_next_cycle}<br>${nextStr}`;
-}
-
-function renderNews() {
-  const dict = T[currentLang] || T.ka;
-  const listEl = document.getElementById("newsList");
-  if (!listEl) return;
-
-  const localItems = loadNews().map(it => ({ ...it, category: it.category || "georgia" }));
-  const combined = [...remoteNewsItems, ...localItems].filter(item => {
-    if (!item || item.approved === false) return false;
-    if (activeNewsCat === "all") return true;
-    return (item.category || "georgia") === activeNewsCat;
-  });
-
-  listEl.innerHTML = "";
-  combined.forEach(item => {
-    const card = document.createElement("article");
-    card.className = "news-item";
-
-    const meta = document.createElement("div");
-    meta.className = "news-meta";
-
-    const catLabel = item.category === "mea" ? dict.cat_mea : item.category === "aviation" ? dict.cat_avi : dict.cat_geo;
-    const dateSpan = document.createElement("span");
-    dateSpan.textContent = `${catLabel}${item.date ? " · " + item.date : ""}`;
-
-    meta.appendChild(dateSpan);
-
-    if (!item._remote && item.id) {
-      const delBtn = document.createElement("button");
-      delBtn.type = "button";
-      delBtn.className = "news-del";
-      delBtn.textContent = dict.nw_del;
-      delBtn.addEventListener("click", () => {
-        const next = loadNews().filter(n => n.id !== item.id);
-        saveNews(next);
-        renderNews();
+    if (Array.isArray(sec.paragraphs)) {
+      sec.paragraphs.forEach(txt => {
+        const p = document.createElement("p");
+        p.textContent = txt;
+        frag.appendChild(p);
       });
-      meta.appendChild(delBtn);
     }
 
-    const h3 = document.createElement("h3");
-    h3.textContent = item["title_" + currentLang] || item.title || "";
-
-    const p = document.createElement("p");
-    p.textContent = item["body_" + currentLang] || item.body || "";
-
-    card.appendChild(meta);
-    card.appendChild(h3);
-    card.appendChild(p);
-    listEl.appendChild(card);
-  });
-}
-
-async function syncSixHourNews(force) {
-  const cache = loadNewsCache();
-  const now = Date.now();
-  const isStale = !cache.lastSync || (now - cache.lastSync >= SIX_HOURS_MS);
-
-  if (!FEED_INTEGRATION.newsFeedEndpoint) {
-    remoteNewsItems = [];
-    const stamp = cache.lastSync || now;
-    if (!cache.lastSync) saveNewsCache([], stamp);
-    updateSyncLabel(stamp);
-    renderNews();
-    return;
-  }
-
-  if (!force && !isStale && Array.isArray(cache.items)) {
-    remoteNewsItems = cache.items.map(it => ({ ...it, _remote: true }));
-    updateSyncLabel(cache.lastSync);
-    renderNews();
-    return;
-  }
-
-  try {
-    const res = await fetch(FEED_INTEGRATION.newsFeedEndpoint, { cache: "no-store" });
-    if (!res.ok) throw new Error("Feed error");
-    const data = await res.json();
-    const items = Array.isArray(data.items) ? data.items : [];
-    remoteNewsItems = items.map(it => ({ ...it, _remote: true }));
-    saveNewsCache(items, now);
-    updateSyncLabel(now);
-  } catch (e) {
-    if (Array.isArray(cache.items)) {
-      remoteNewsItems = cache.items.map(it => ({ ...it, _remote: true }));
+    if (Array.isArray(sec.items)) {
+      const ul = document.createElement("ul");
+      sec.items.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        ul.appendChild(li);
+      });
+      frag.appendChild(ul);
     }
-    updateSyncLabel(cache.lastSync || now);
-  }
-  renderNews();
+
+    if (Array.isArray(sec.postItems)) {
+      sec.postItems.forEach(txt => {
+        const p = document.createElement("p");
+        p.textContent = txt;
+        frag.appendChild(p);
+      });
+    }
+
+    if (sec.disclaimer) {
+      const disc = document.createElement("div");
+      disc.className = "editorial-disclaimer";
+      disc.textContent = sec.disclaimer;
+      frag.appendChild(disc);
+    }
+
+    if (sec.signoff) {
+      const sign = document.createElement("div");
+      sign.className = "editorial-signoff";
+      sign.textContent = sec.signoff;
+      frag.appendChild(sign);
+    }
+  });
+
+  return frag;
 }
 
-document.querySelectorAll(".news-cat-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-    activeNewsCat = btn.dataset.cat || "all";
-    document.querySelectorAll(".news-cat-btn").forEach(b => b.classList.toggle("active", b === btn));
-    renderNews();
-  });
-});
-
-document.getElementById("newsSyncBtn").addEventListener("click", () => {
-  if (!FEED_INTEGRATION.newsFeedEndpoint) {
-    const now = Date.now();
-    saveNewsCache(loadNewsCache().items || [], now);
-    updateSyncLabel(now);
-    renderNews();
-    return;
-  }
-  syncSixHourNews(true);
-});
-
-document.getElementById("newsForm").addEventListener("submit", () => {
-  const catSelect = document.getElementById("newsCatSelect");
-  const titleInput = document.getElementById("newsTitle");
-  const bodyInput = document.getElementById("newsBody");
-  const category = (catSelect.value || "georgia").trim();
-  const title = titleInput.value.trim();
-  const body = bodyInput.value.trim();
-  if (!title || !body) return;
-
-  const items = loadNews();
-  items.unshift({
-    id: "n-" + Date.now(),
-    category,
-    title,
-    body,
-    date: new Date().toISOString().slice(0, 10)
-  });
-  saveNews(items);
-  titleInput.value = "";
-  bodyInput.value = "";
-  renderNews();
-});
+function renderEditorialDrawer() {
+  const feature = EDITORIAL_FEATURES[0];
+  const bodyEl = document.getElementById("eastAfricaArticleBody");
+  if (!feature || !bodyEl) return;
+  bodyEl.innerHTML = "";
+  bodyEl.appendChild(buildEditorialArticleNodes(feature));
+}
 
 /* Modal logic */
 const modal = document.getElementById("detailModal");
@@ -1818,10 +1712,24 @@ const mImg = document.getElementById("mImg");
 const mMeta = document.getElementById("mMeta");
 const mTitle = document.getElementById("mTitle");
 const mDesc = document.getElementById("mDesc");
+const mRich = document.getElementById("mRich");
 
 function openDetailModal(type, key) {
   const dict = T[currentLang] || T.ka;
-  if (type === "georgia") {
+  mRich.innerHTML = "";
+
+  if (type === "editorial") {
+    const feature = EDITORIAL_FEATURES.find(f => f.slug === key) || EDITORIAL_FEATURES[0];
+    mImg.src = feature.img;
+    mImg.alt = feature.imgAlt;
+    mImg.classList.add("show");
+    mMeta.textContent = `${feature.label} · ${feature.regionsLine}`;
+    mTitle.textContent = `${feature.titleKa} — ${feature.titleEn}`;
+    mDesc.textContent = "";
+    mDesc.style.display = "none";
+    mRich.appendChild(buildEditorialArticleNodes(feature));
+    selectedTripLabel = `${dict.trip_out}: ${feature.titleKa} (${feature.titleEn})`;
+  } else if (type === "georgia") {
     const item = GEORGIA_ROUTES.find(r => r.key === key);
     mImg.src = item ? item.img : "";
     mImg.alt = dict[`${key}_t`] || "";
@@ -1829,6 +1737,7 @@ function openDetailModal(type, key) {
     mMeta.textContent = dict[`${key}_m`] || "";
     mTitle.textContent = dict[`${key}_t`] || "";
     mDesc.textContent = dict[`${key}_d`] || "";
+    mDesc.style.display = "";
     selectedTripLabel = `${dict.trip_in}: ${dict[`${key}_t`] || ""}`;
   } else {
     const item = OUT_DESTS.find(d => d.key === key);
@@ -1838,8 +1747,10 @@ function openDetailModal(type, key) {
     mMeta.textContent = dict[`${key}_r`] || "";
     mTitle.textContent = dict[key] || "";
     mDesc.textContent = dict[`${key}_d`] || "";
+    mDesc.style.display = "";
     selectedTripLabel = `${dict.trip_out}: ${dict[key] || ""}`;
   }
+
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
 }
@@ -1848,6 +1759,25 @@ function closeDetailModal() {
   modal.classList.remove("open");
   modal.setAttribute("aria-hidden", "true");
 }
+
+document.getElementById("openEditorialModalBtn").addEventListener("click", () => {
+  openDetailModal("editorial", "east-africa-grand-odyssey");
+});
+
+const drawerEl = document.getElementById("eastAfricaArticleDrawer");
+const toggleDrawerBtn = document.getElementById("toggleEditorialInlineBtn");
+const closeDrawerBtn = document.getElementById("closeEditorialInlineBtn");
+
+function setEditorialDrawerOpen(open) {
+  drawerEl.classList.toggle("open", open);
+  drawerEl.setAttribute("aria-hidden", open ? "false" : "true");
+  toggleDrawerBtn.setAttribute("aria-expanded", open ? "true" : "false");
+}
+
+toggleDrawerBtn.addEventListener("click", () => {
+  setEditorialDrawerOpen(!drawerEl.classList.contains("open"));
+});
+closeDrawerBtn.addEventListener("click", () => setEditorialDrawerOpen(false));
 
 document.addEventListener("click", e => {
   const card = e.target.closest("[data-modal-type]");
@@ -1924,9 +1854,8 @@ document.querySelectorAll(".langs button").forEach(btn => {
   btn.addEventListener("click", () => applyLang(btn.dataset.lang));
 });
 
+renderEditorialDrawer();
 applyLang("ka");
-syncSixHourNews(false);
-setInterval(() => syncSixHourNews(false), SIX_HOURS_MS);
 </script>
 </body>
 </html>
