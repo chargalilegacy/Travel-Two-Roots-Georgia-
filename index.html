@@ -94,8 +94,9 @@
       text-transform: uppercase;
     }
     nav { display: flex; gap: 22px; font-size: 14px; font-weight: 500; color: rgba(255, 255, 255, 0.88); white-space: nowrap; }
-    nav a:hover { color: var(--gold-lt); }
+    nav a:hover, nav a.active { color: var(--gold-lt); }
 
+    .header-right { display: flex; align-items: center; gap: 10px; }
     .langs {
       display: flex;
       gap: 2px;
@@ -110,6 +111,56 @@
       cursor: pointer; transition: var(--tr);
     }
     .langs button[aria-pressed=true] { background: var(--gold); color: var(--bg); }
+
+    .menu-btn {
+      display: none;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--line);
+      color: #fff;
+      border-radius: 100px;
+      padding: 6px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 78px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1240px, 92%);
+      z-index: 89;
+      background: rgba(16, 31, 30, 0.96);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 18px 20px;
+      flex-direction: column;
+      gap: 12px;
+      color: #fff;
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.35);
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      padding: 8px 10px;
+      border-radius: var(--r-sm);
+      font-size: 15px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .mobile-nav a:hover { color: var(--gold-lt); }
+    .mobile-langs { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px; }
+    .mobile-langs button {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid var(--line);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 100px;
+      cursor: pointer;
+    }
+    .mobile-langs button[aria-pressed=true] { background: var(--gold); color: var(--bg); border-color: var(--gold); }
 
     /* Hero */
     .hero {
@@ -334,12 +385,8 @@
       object-position: center 20%;
       transition: transform 0.45s ease;
     }
-    .private-aviation:hover .private-aviation-image img {
-      transform: scale(1.03);
-    }
-    .private-aviation-content {
-      flex: 1;
-    }
+    .private-aviation:hover .private-aviation-image img { transform: scale(1.03); }
+    .private-aviation-content { flex: 1; }
     .private-aviation-content span {
       display: inline-block;
       font-size: 11px;
@@ -369,16 +416,9 @@
         padding: 16px;
         margin-bottom: 28px;
       }
-      .private-aviation-image,
-      .private-aviation-content {
-        width: 100%;
-      }
-      .private-aviation-image img {
-        height: 210px;
-      }
-      .private-aviation-content h2 {
-        font-size: 21px;
-      }
+      .private-aviation-image, .private-aviation-content { width: 100%; }
+      .private-aviation-image img { height: 210px; }
+      .private-aviation-content h2 { font-size: 21px; }
     }
 
     .dest-grid {
@@ -471,10 +511,7 @@
     .partner-link:hover { color: #fff; text-decoration: underline; }
 
     /* Editorial Travel Features (#news) */
-    .editorial-wrap {
-      display: grid;
-      gap: 24px;
-    }
+    .editorial-wrap { display: grid; gap: 24px; }
     .editorial-card {
       display: grid;
       grid-template-columns: 1.05fr 1.15fr;
@@ -485,28 +522,10 @@
       border: 1px solid var(--line);
       box-shadow: 0 20px 44px rgba(16, 31, 30, 0.14);
     }
-    .editorial-media {
-      position: relative;
-      min-height: 320px;
-      overflow: hidden;
-      background: var(--surface);
-    }
-    .editorial-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s ease;
-    }
-    .editorial-card:hover .editorial-media img {
-      transform: scale(1.04);
-    }
-    .editorial-body {
-      padding: 32px 34px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-    }
+    .editorial-media { position: relative; min-height: 320px; overflow: hidden; background: var(--surface); }
+    .editorial-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+    .editorial-card:hover .editorial-media img { transform: scale(1.04); }
+    .editorial-body { padding: 32px 34px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
     .editorial-label {
       display: inline-block;
       align-self: flex-start;
@@ -521,71 +540,22 @@
       text-transform: uppercase;
       margin-bottom: 12px;
     }
-    .editorial-body h3 {
-      font-family: var(--serif);
-      font-size: clamp(24px, 3vw, 34px);
-      line-height: 1.22;
-      color: #fff;
-      margin-bottom: 6px;
-    }
-    .editorial-sub {
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--gold-lt);
-      margin-bottom: 12px;
-    }
-    .editorial-body p {
-      color: var(--light-mute);
-      font-size: 15.5px;
-      line-height: 1.72;
-    }
-    .editorial-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      padding-top: 4px;
-    }
+    .editorial-body h3 { font-family: var(--serif); font-size: clamp(24px, 3vw, 34px); line-height: 1.22; color: #fff; margin-bottom: 6px; }
+    .editorial-sub { font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-lt); margin-bottom: 12px; }
+    .editorial-body p { color: var(--light-mute); font-size: 15.5px; line-height: 1.72; }
+    .editorial-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding-top: 4px; }
     .btn-gold {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 24px;
-      border-radius: 100px;
-      border: 0;
-      background: var(--gold);
-      color: var(--bg);
-      font-weight: 600;
-      font-size: 14.5px;
-      cursor: pointer;
-      transition: var(--tr);
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 24px; border-radius: 100px; border: 0;
+      background: var(--gold); color: var(--bg); font-weight: 600; font-size: 14.5px; cursor: pointer; transition: var(--tr);
     }
-    .btn-gold:hover {
-      background: var(--gold-lt);
-      transform: translateY(-2px);
-    }
+    .btn-gold:hover { background: var(--gold-lt); transform: translateY(-2px); }
     .btn-ghost-light {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 20px;
-      border-radius: 100px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--light);
-      font-weight: 500;
-      font-size: 14px;
-      cursor: pointer;
-      transition: var(--tr);
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 100px; border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.05); color: var(--light); font-weight: 500; font-size: 14px; cursor: pointer; transition: var(--tr);
     }
-    .btn-ghost-light:hover {
-      border-color: var(--gold);
-      color: var(--gold-lt);
-    }
+    .btn-ghost-light:hover { border-color: var(--gold); color: var(--gold-lt); }
     .editorial-drawer {
       display: none;
       background: var(--card);
@@ -595,172 +565,70 @@
       padding: 32px 34px;
       box-shadow: 0 18px 40px rgba(16, 31, 30, 0.08);
     }
-    .editorial-drawer.open {
-      display: block;
-    }
+    .editorial-drawer.open { display: block; }
     .editorial-drawer-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      padding-bottom: 18px;
-      margin-bottom: 22px;
-      border-bottom: 1px solid rgba(21, 35, 34, 0.12);
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+      padding-bottom: 18px; margin-bottom: 22px; border-bottom: 1px solid rgba(21, 35, 34, 0.12);
     }
-    .editorial-drawer-head h3 {
-      font-family: var(--serif);
-      font-size: clamp(22px, 2.8vw, 30px);
-      color: var(--ink);
-      margin-bottom: 4px;
-    }
-    .editorial-drawer-head span {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--gold);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
+    .editorial-drawer-head h3 { font-family: var(--serif); font-size: clamp(22px, 2.8vw, 30px); color: var(--ink); margin-bottom: 4px; }
+    .editorial-drawer-head span { font-size: 13px; font-weight: 600; color: var(--gold); letter-spacing: 0.06em; text-transform: uppercase; }
     .editorial-close-btn {
-      padding: 7px 14px;
-      border-radius: 100px;
-      border: 1px solid rgba(21, 35, 34, 0.22);
-      background: transparent;
-      color: var(--ink);
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      flex-shrink: 0;
+      padding: 7px 14px; border-radius: 100px; border: 1px solid rgba(21, 35, 34, 0.22);
+      background: transparent; color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer; flex-shrink: 0;
     }
-    .editorial-close-btn:hover {
-      background: var(--surface);
-      color: #fff;
-      border-color: var(--surface);
-    }
-    .editorial-article-content {
-      display: grid;
-      gap: 14px;
-      max-width: 860px;
-      font-size: 15.5px;
-      line-height: 1.78;
-      color: var(--ink);
-    }
-    .editorial-article-content h4 {
-      font-family: var(--serif);
-      font-size: 20px;
-      color: var(--surface);
-      margin-top: 10px;
-    }
-    .editorial-article-content ul {
-      padding-inline-start: 22px;
-      display: grid;
-      gap: 6px;
-      color: var(--mute);
-    }
+    .editorial-close-btn:hover { background: var(--surface); color: #fff; border-color: var(--surface); }
+    .editorial-article-content { display: grid; gap: 14px; max-width: 860px; font-size: 15.5px; line-height: 1.78; color: var(--ink); }
+    .editorial-article-content h4 { font-family: var(--serif); font-size: 20px; color: var(--surface); margin-top: 10px; }
+    .editorial-article-content ul { padding-inline-start: 22px; display: grid; gap: 6px; color: var(--mute); }
     .editorial-disclaimer {
-      margin-top: 10px;
-      padding: 16px 20px;
-      border-radius: var(--r-sm);
-      background: #f4f6f4;
-      border-inline-start: 3px solid var(--gold);
-      color: var(--mute);
-      font-size: 14px;
+      margin-top: 10px; padding: 16px 20px; border-radius: var(--r-sm);
+      background: #f4f6f4; border-inline-start: 3px solid var(--gold); color: var(--mute); font-size: 14px;
     }
-    .editorial-signoff {
-      margin-top: 8px;
-      font-family: var(--serif);
-      font-weight: 700;
-      color: var(--surface);
-    }
+    .editorial-signoff { margin-top: 8px; font-family: var(--serif); font-weight: 700; color: var(--surface); }
 
     /* Contact & Simple Form */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 36px;
-      align-items: start;
-    }
-    .contact-box {
-      background: var(--bg);
-      color: var(--light);
-      padding: 32px;
-      border-radius: var(--r);
-      border: 1px solid var(--line);
-    }
+    .contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 36px; align-items: start; }
+    .contact-box { background: var(--bg); color: var(--light); padding: 32px; border-radius: var(--r); border: 1px solid var(--line); }
     .contact-box h3 { font-family: var(--serif); font-size: 24px; color: var(--gold-lt); margin-bottom: 10px; }
     .contact-box p { color: var(--light-mute); font-size: 14.5px; margin-bottom: 24px; }
     .c-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 16px;
-      border-radius: var(--r-sm);
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--line);
-      margin-bottom: 12px;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 16px; border-radius: var(--r-sm);
+      background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line); margin-bottom: 12px;
     }
     .c-row small { display: block; font-size: 11px; color: var(--gold-lt); text-transform: uppercase; letter-spacing: 0.06em; }
     .c-row strong { font-size: 14.5px; color: #fff; font-weight: 500; word-break: break-all; }
     .copy-btn {
-      background: rgba(255, 255, 255, 0.12);
-      border: 0;
-      color: #fff;
-      font-size: 12px;
-      padding: 5px 11px;
-      border-radius: 100px;
-      cursor: pointer;
-      margin-inline-start: 8px;
-      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.12); border: 0; color: #fff; font-size: 12px;
+      padding: 5px 11px; border-radius: 100px; cursor: pointer; margin-inline-start: 8px; flex-shrink: 0;
     }
     .copy-btn:hover { background: var(--gold); color: var(--bg); }
 
     .form-box {
-      background: var(--card);
-      padding: 32px;
-      border-radius: var(--r);
-      border: 1px solid rgba(21, 35, 34, 0.08);
-      box-shadow: 0 16px 36px rgba(16, 31, 30, 0.05);
+      background: var(--card); padding: 32px; border-radius: var(--r);
+      border: 1px solid rgba(21, 35, 34, 0.08); box-shadow: 0 16px 36px rgba(16, 31, 30, 0.05);
     }
     .f-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .f-field { display: flex; flex-direction: column; gap: 5px; }
     .f-field.full { grid-column: 1 / -1; }
     .f-field label { font-size: 12.5px; font-weight: 600; color: var(--ink); }
     .f-field input, .f-field select, .f-field textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: var(--r-sm);
-      border: 1px solid rgba(21, 35, 34, 0.18);
-      background: #fafbfa;
-      color: var(--ink);
-      font-size: 14.5px;
+      width: 100%; padding: 12px 14px; border-radius: var(--r-sm);
+      border: 1px solid rgba(21, 35, 34, 0.18); background: #fafbfa; color: var(--ink); font-size: 14.5px;
     }
-    .f-field input:focus, .f-field select:focus, .f-field textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: #fff;
-    }
+    .f-field input:focus, .f-field select:focus, .f-field textarea:focus { outline: none; border-color: var(--gold); background: #fff; }
     .f-field textarea { min-height: 84px; resize: vertical; }
 
     .check-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 14px;
-      border-radius: var(--r-sm);
-      background: #f4f6f4;
-      font-size: 14px;
-      cursor: pointer;
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 14px; border-radius: var(--r-sm); background: #f4f6f4; font-size: 14px; cursor: pointer;
     }
     .check-row input { width: 17px; height: 17px; accent-color: var(--bg); }
 
     .f-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
     .btn {
-      padding: 14px 20px;
-      border-radius: 100px;
-      font-weight: 600;
-      font-size: 14.5px;
-      cursor: pointer;
-      border: 1.5px solid transparent;
-      transition: var(--tr);
+      padding: 14px 20px; border-radius: 100px; font-weight: 600; font-size: 14.5px;
+      cursor: pointer; border: 1.5px solid transparent; transition: var(--tr);
     }
     .btn-main { background: var(--surface); color: #fff; }
     .btn-main:hover { background: var(--gold); color: var(--bg); }
@@ -769,111 +637,46 @@
 
     /* Detail Modal */
     .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 200;
-      background: rgba(10, 20, 19, 0.76);
-      backdrop-filter: blur(8px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(10, 20, 19, 0.76); backdrop-filter: blur(8px);
+      display: none; align-items: center; justify-content: center; padding: 20px;
     }
     .modal-backdrop.open { display: flex; }
     .modal-card {
-      width: min(740px, 100%);
-      max-height: 88svh;
-      overflow-y: auto;
-      background: var(--card);
-      color: var(--ink);
-      border-radius: var(--r);
-      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
-      position: relative;
+      width: min(740px, 100%); max-height: 88svh; overflow-y: auto;
+      background: var(--card); color: var(--ink); border-radius: var(--r);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45); position: relative;
     }
-    .modal-hero {
-      width: 100%;
-      height: 240px;
-      object-fit: cover;
-      background: var(--surface);
-      display: none;
-    }
+    .modal-hero { width: 100%; height: 240px; object-fit: cover; background: var(--surface); display: none; }
     .modal-hero.show { display: block; }
     .modal-body { padding: 26px 28px 30px; }
-    .modal-meta {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--gold);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 6px;
-    }
+    .modal-meta { font-size: 12px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
     .modal-card h3 { font-family: var(--serif); font-size: 26px; margin-bottom: 12px; color: var(--ink); }
     .modal-card p { font-size: 15.5px; color: var(--mute); line-height: 1.75; margin-bottom: 16px; }
-    .modal-rich {
-      display: grid;
-      gap: 12px;
-      margin-bottom: 22px;
-      font-size: 15px;
-      line-height: 1.75;
-      color: var(--ink);
-    }
-    .modal-rich h4 {
-      font-family: var(--serif);
-      font-size: 18px;
-      color: var(--surface);
-      margin-top: 6px;
-    }
-    .modal-rich ul {
-      padding-inline-start: 20px;
-      display: grid;
-      gap: 5px;
-      color: var(--mute);
-    }
+    .modal-rich { display: grid; gap: 12px; margin-bottom: 22px; font-size: 15px; line-height: 1.75; color: var(--ink); }
+    .modal-rich h4 { font-family: var(--serif); font-size: 18px; color: var(--surface); margin-top: 6px; }
+    .modal-rich ul { padding-inline-start: 20px; display: grid; gap: 5px; color: var(--mute); }
     .modal-close {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      border: 0;
-      background: rgba(16, 31, 30, 0.78);
-      color: #fff;
-      font-size: 18px;
-      cursor: pointer;
+      position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%; border: 0;
+      background: rgba(16, 31, 30, 0.78); color: #fff; font-size: 18px; cursor: pointer;
     }
     [dir=rtl] .modal-close { right: auto; left: 14px; }
     .modal-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
     /* Footer */
-    footer {
-      background: #0a1413;
-      color: rgba(255, 255, 255, 0.65);
-      padding: 38px 4%;
-      font-size: 14px;
-    }
+    footer { background: #0a1413; color: rgba(255, 255, 255, 0.65); padding: 38px 4%; font-size: 14px; }
     footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
     .foot-btns { display: flex; flex-wrap: wrap; gap: 10px; }
     .foot-btn {
-      display: inline-flex;
-      align-items: center;
-      padding: 8px 16px;
-      border-radius: 100px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--line);
-      color: var(--gold-lt);
-      font-size: 13px;
-      font-weight: 600;
-      transition: var(--tr);
+      display: inline-flex; align-items: center; padding: 8px 16px; border-radius: 100px;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line);
+      color: var(--gold-lt); font-size: 13px; font-weight: 600; transition: var(--tr);
     }
-    .foot-btn:hover {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: var(--bg);
-    }
+    .foot-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--bg); }
 
     @media (max-width: 960px) {
-      nav { display: none; }
+      nav, .langs { display: none; }
+      .menu-btn { display: inline-flex; }
       .hero-inner { grid-template-columns: 1fr; }
       .hero-emblem { order: -1; justify-content: flex-start; }
       .emblem-circle { width: 120px; padding: 5px; }
@@ -896,20 +699,37 @@
     <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Logo">
     <span>Two Roots<small>Travel Georgia</small></span>
   </a>
-  <nav>
+  <nav aria-label="Primary">
     <a href="#georgia" data-i="nav_in"></a>
     <a href="#beyond" data-i="nav_out"></a>
     <a href="great-experience-east-africa.html" data-i="nav_ea"></a>
     <a href="#news" data-i="nav_news"></a>
     <a href="#book" data-i="nav_book"></a>
   </nav>
-  <div class="langs" role="group" aria-label="Language">
+  <div class="header-right">
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ka">ქარ</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ru">РУС</button>
+      <button type="button" data-lang="ar">عربي</button>
+    </div>
+    <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileNav">☰</button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="#georgia" data-i="nav_in"></a>
+  <a href="#beyond" data-i="nav_out"></a>
+  <a href="great-experience-east-africa.html" data-i="nav_ea"></a>
+  <a href="#news" data-i="nav_news"></a>
+  <a href="#book" data-i="nav_book"></a>
+  <div class="mobile-langs" role="group" aria-label="Mobile Language">
     <button type="button" data-lang="ka">ქარ</button>
     <button type="button" data-lang="en">EN</button>
     <button type="button" data-lang="ru">РУС</button>
     <button type="button" data-lang="ar">عربي</button>
   </div>
-</header>
+</div>
 
 <main id="top">
   <!-- HERO -->
@@ -1154,6 +974,9 @@
 <script>
 const WA = "995599426782";
 const MAIL = "tworoots.travel.georgia@gmail.com";
+const STORAGE_LANG = "tworoots_lang";
+const STORAGE_DRAWER = "tworoots_ea_drawer";
+const STORAGE_TRIP = "tworoots_selected_trip";
 
 const GEORGIA_ROUTES = [
   { key: "psh", img: "Screenshot_20261201_192622_Gallery.jpg" },
@@ -1399,84 +1222,45 @@ const T = {
     lead: "კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.",
     d1_t: "მოგზაურობა საქართველოში", d1_d: "მთა, ხეობები, ჩარგალი და ადგილობრივი გამოცდილება",
     d2_t: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", d2_d: "კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი და იორდანია",
-    in_tag: "საქართველო",
-    in_h: "მარშრუტები საქართველოში",
+    in_tag: "საქართველო", in_h: "მარშრუტები საქართველოში",
     in_p: "დააჭირეთ ბარათს დეტალური აღწერის სანახავად. დაჯავშნაზე მხოლოდ მას შემდეგ გადახვალთ, რაც ინფორმაციას გაეცნობით.",
-
-    psh_m: "ჩარგალი · ფშავ-ხევსურეთი",
-    psh_t: "ჩარგალი და ვაჟა-ფშაველას ბუნება და შემოქმედება",
+    psh_m: "ჩარგალი · ფშავ-ხევსურეთი", psh_t: "ჩარგალი და ვაჟა-ფშაველას ბუნება და შემოქმედება",
     psh_d: "მოგზაურობა ჩარგალში, ვაჟა-ფშაველას სახლ-მუზეუმის მონახულება, პოეტის სამყაროსა და მთის ბუნების გაცნობა, ფშავ-ხევსურეთის ხეობებისა და კულტურული გარემოს აღმოჩენა.",
-
-    kaz_m: "მაღალმთიანეთი",
-    kaz_t: "ყაზბეგის ხედები და მთის მარშრუტები",
-    kaz_d: "პანორამული ხედები მთიდან, სუფთა ჰაერი და მშვიდი გადაადგილება მაღალმთიან მარშრუტებზე.",
-
-    hrs_m: "მთის ბილიკები",
-    hrs_t: "ცხენებით გასეირნება მთაში",
-    hrs_d: "კერძო საცხენოსნო გასეირნება მთის ბილიკებსა და მდელოებზე, სტუმრის გამოცდილებასა და სასურველ ტემპზე მორგებული.",
-
-    raf_m: "მდინარე და ხეობა",
-    raf_t: "ჯომარდობა",
-    raf_d: "აქტიური დაშვება მდინარეზე გამოცდილი ინსტრუქტორებისა და უსაფრთხოების წესების სრული დაცვით.",
-
-    hos_m: "დახვედრა და სუფრა",
-    hos_t: "სტუმრის დახვედრა და ტრადიციული სუფრა",
-    hos_d: "გულთბილი დახვედრა, ადგილობრივი კერძები, ტრადიციული სუფრა და მშვიდი მასპინძლობა.",
-
-    shat_m: "გზები და გადაფრენები",
-    shat_t: "მთის ხედები და მიმოსვლის მარშრუტები",
-    shat_d: "გააზრებული ლოგისტიკა და მარშრუტების დაგეგმვა მაღალმთიანი და რეგიონული მიმართულებების გათვალისწინებით.",
-
+    kaz_m: "მაღალმთიანეთი", kaz_t: "ყაზბეგის ხედები და მთის მარშრუტები", kaz_d: "პანორამული ხედები მთიდან, სუფთა ჰაერი და მშვიდი გადაადგილება მაღალმთიან მარშრუტებზე.",
+    hrs_m: "მთის ბილიკები", hrs_t: "ცხენებით გასეირნება მთაში", hrs_d: "კერძო საცხენოსნო გასეირნება მთის ბილიკებსა და მდელოებზე, სტუმრის გამოცდილებასა და სასურველ ტემპზე მორგებული.",
+    raf_m: "მდინარე და ხეობა", raf_t: "ჯომარდობა", raf_d: "აქტიური დაშვება მდინარეზე გამოცდილი ინსტრუქტორებისა და უსაფრთხოების წესების სრული დაცვით.",
+    hos_m: "დახვედრა და სუფრა", hos_t: "სტუმრის დახვედრა და ტრადიციული სუფრა", hos_d: "გულთბილი დახვედრა, ადგილობრივი კერძები, ტრადიციული სუფრა და მშვიდი მასპინძლობა.",
+    shat_m: "გზები და გადაფრენები", shat_t: "მთის ხედები და მიმოსვლის მარშრუტები", shat_d: "გააზრებული ლოგისტიკა და მარშრუტების დაგეგმვა მაღალმთიანი და რეგიონული მიმართულებების გათვალისწინებით.",
     m1_t: "ადგილობრივი მეგზური", m1_d: "მარშრუტის ისტორიული და კულტურული კონტექსტი.",
     m2_t: "გამოცდილი მძღოლი", m2_d: "უსაფრთხო და მშვიდი მგზავრობა მთის გზებზე.",
     m3_t: "დახვედრა და მასპინძლობა", m3_d: "ყურადღებიანი დახვედრა ჩამოსვლის პირველივე წუთიდან.",
     m4_t: "პირადი დაგეგმვა", m4_d: "მარშრუტი ერგება თქვენს ტემპსა და ინტერესებს.",
-
-    out_tag: "საერთაშორისო მიმართულებები",
-    out_h: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა",
+    out_tag: "საერთაშორისო მიმართულებები", out_h: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა",
     out_p: "პირადად დაგეგმილი მარშრუტები — დამოუკიდებლად ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
-
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
-    av_h: "Private Aviation & Exclusive Travel",
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
     av_p: "პირადი ავიაციის ესთეტიკა, კონფიდენციალური ლოგისტიკა და ინდივიდუალური მოგზაურობის გამოცდილება საერთაშორისო მიმართულებებზე.",
-
     ken: "კენია", ken_d: "საფარი, ველური ბუნება და ეგზოტიკური აფრიკული მარშრუტები.", ken_r: "ეგზოტიკური აფრიკა",
     uga: "უგანდა", uga_d: "ბუნებრივი პეიზაჟები, ტბები და თავგადასავლების მარშრუტები.", uga_r: "ეგზოტიკური აფრიკა",
     tan: "ტანზანია", tan_d: "სავანა, ველური ბუნება და სანაპირო დასვენება.", tan_r: "ეგზოტიკური აფრიკა",
     egy: "ეგვიპტე", egy_d: "ძველი ისტორიული ძეგლები, ნილოსი და წითელი ზღვა.", egy_r: "ეგზოტიკური აფრიკა",
     dub: "დუბაი", dub_d: "თანამედროვე ქალაქი, უდაბნო და კომფორტული დასვენება.", dub_r: "ახლო აღმოსავლეთი",
     jor: "იორდანია", jor_d: "უდაბნო, ისტორიული ძეგლები და მშვიდი აღმოსავლური გარემო.", jor_r: "ახლო აღმოსავლეთი",
-
     out_more: "ინფორმაციის ნახვა →",
     out_n: "შეგიძლიათ იმოგზაუროთ ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
     partner_lbl: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
-
-    ed_tag: "Editor's Travel Selection",
-    ed_h: "ავტორისეული პოსტები",
+    ed_tag: "Editor's Travel Selection", ed_h: "ავტორისეული პოსტები",
     ed_p: "„შერჩეული მოგზაურობები, განსაკუთრებული მიმართულებები და ავტორისეული ტურისტული ისტორიები.“",
-    ed_badge: "Featured Travel Experience",
-    ed_cta: "აღმოაჩინეთ მოგზაურობა",
-    ed_inline_open: "სრული სტატია გვერდზე",
-
-    bk_tag: "დაჯავშნა და კონტაქტი",
-    bk_h: "მოგვწერეთ",
-    bk_p: "შეავსეთ მოკლე ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
-    dir_h: "პირდაპირი კონტაქტი",
-    dir_p: "დაგვიკავშირდით პირდაპირ WhatsApp-ზე, ტელეფონით ან ელფოსტით.",
+    ed_badge: "Featured Travel Experience", ed_cta: "აღმოაჩინეთ მოგზაურობა", ed_inline_open: "სრული სტატია გვერდზე",
+    bk_tag: "დაჯავშნა და კონტაქტი", bk_h: "მოგვწერეთ", bk_p: "შეავსეთ მოკლე ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
+    dir_h: "პირდაპირი კონტაქტი", dir_p: "დაგვიკავშირდით პირდაპირ WhatsApp-ზე, ტელეფონით ან ელფოსტით.",
     copy: "კოპირება", copied: "დაკოპირდა",
-    lbl_name: "სახელი", ph_name: "თქვენი სახელი",
-    lbl_trip: "მარშრუტი / მიმართულება",
-    lbl_date: "თარიღები", ph_date: "მაგ: 2026 ან მოქნილი",
-    lbl_guests: "სტუმრები", ph_guests: "მაგ: 2 სტუმარი",
-    lbl_comp: "მსურს თანმხლები წარმომადგენელი",
-    lbl_note: "დამატებითი ინფორმაცია", ph_note: "თქვენი სურვილები ან კითხვები...",
-    trip0: "აირჩიეთ მარშრუტი",
-    trip_in: "საქართველო", trip_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", trip_c: "ინდივიდუალური მარშრუტი",
+    lbl_name: "სახელი", ph_name: "თქვენი სახელი", lbl_trip: "მარშრუტი / მიმართულება",
+    lbl_date: "თარიღები", ph_date: "მაგ: 2026 ან მოქნილი", lbl_guests: "სტუმრები", ph_guests: "მაგ: 2 სტუმარი",
+    lbl_comp: "მსურს თანმხლები წარმომადგენელი", lbl_note: "დამატებითი ინფორმაცია", ph_note: "თქვენი სურვილები ან კითხვები...",
+    trip0: "აირჩიეთ მარშრუტი", trip_in: "საქართველო", trip_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", trip_c: "ინდივიდუალური მარშრუტი",
     btn_wa: "გაგზავნა WhatsApp-ით", btn_mail: "გაგზავნა ელფოსტით",
-    m_book: "დაჯავშნაზე გადასვლა", m_close: "დახურვა",
-    foot: "© 2026 Two Roots Travel Georgia"
+    m_book: "დაჯავშნაზე გადასვლა", m_close: "დახურვა", foot: "© 2026 Two Roots Travel Georgia"
   },
-
   en: {
     kicker: "Private Journeys & Personal Itineraries",
     nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_ea: "East Africa", nav_news: "Editor's Selection", nav_book: "Contact",
@@ -1484,84 +1268,45 @@ const T = {
     lead: "Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa.",
     d1_t: "Travel in Georgia", d1_d: "Mountains, valleys, Chargali & local experience",
     d2_t: "Middle East & Exotic Africa", d2_d: "Kenya, Uganda, Tanzania, Egypt, Dubai & Jordan",
-    in_tag: "Georgia",
-    in_h: "Routes Across Georgia",
+    in_tag: "Georgia", in_h: "Routes Across Georgia",
     in_p: "Click any card to read full details first. You only move to the booking form when you choose to proceed.",
-
-    psh_m: "Chargali · Pshav-Khevsureti",
-    psh_t: "Chargali: Vazha-Pshavela's Nature & Works",
+    psh_m: "Chargali · Pshav-Khevsureti", psh_t: "Chargali: Vazha-Pshavela's Nature & Works",
     psh_d: "Visit Chargali and Vazha-Pshavela's house museum, explore the poet's world and mountain nature, and experience Pshav-Khevsureti landscapes.",
-
-    kaz_m: "High Mountains",
-    kaz_t: "Kazbegi Views & Mountain Routes",
-    kaz_d: "Highland vistas, crisp mountain air and unhurried travel through mountain routes.",
-
-    hrs_m: "Mountain Trails",
-    hrs_t: "Horseback Riding in the Mountains",
-    hrs_d: "Private rides along mountain trails and meadows, paced to your riding experience.",
-
-    raf_m: "River & Gorge",
-    raf_t: "River Rafting",
-    raf_d: "Guided river rafting with experienced local instructors and safety equipment.",
-
-    hos_m: "Welcome & Supra",
-    hos_t: "Guest Welcome & Traditional Supra",
-    hos_d: "Warm arrival, local dishes, traditional supra and genuine hospitality.",
-
-    shat_m: "Routes & Connections",
-    shat_t: "Highland Views & Travel Connections",
-    shat_d: "Thoughtful route planning and local connections across mountain and regional travel points.",
-
+    kaz_m: "High Mountains", kaz_t: "Kazbegi Views & Mountain Routes", kaz_d: "Highland vistas, crisp mountain air and unhurried travel through mountain routes.",
+    hrs_m: "Mountain Trails", hrs_t: "Horseback Riding in the Mountains", hrs_d: "Private rides along mountain trails and meadows, paced to your riding experience.",
+    raf_m: "River & Gorge", raf_t: "River Rafting", raf_d: "Guided river rafting with experienced local instructors and safety equipment.",
+    hos_m: "Welcome & Supra", hos_t: "Guest Welcome & Traditional Supra", hos_d: "Warm arrival, local dishes, traditional supra and genuine hospitality.",
+    shat_m: "Routes & Connections", shat_t: "Highland Views & Travel Connections", shat_d: "Thoughtful route planning and local connections across mountain and regional travel points.",
     m1_t: "Local guide", m1_d: "Cultural and historical context on the route.",
     m2_t: "Experienced driver", m2_d: "Safe, steady mountain and road driving.",
     m3_t: "Warm welcome", m3_d: "Attentive hospitality from arrival.",
     m4_t: "Personal planning", m4_d: "Tailored to your pace and interests.",
-
-    out_tag: "International Routes",
-    out_h: "Middle East & Exotic Africa",
+    out_tag: "International Routes", out_h: "Middle East & Exotic Africa",
     out_p: "Personally planned journeys — independent with local support or accompanied by a travel representative.",
-
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
-    av_h: "Private Aviation & Exclusive Travel",
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
     av_p: "Bespoke private aviation aesthetics, discreet coordination, and tailored journeys across international routes.",
-
     ken: "Kenya", ken_d: "Safari, wildlife and exotic African journeys.", ken_r: "Exotic Africa",
     uga: "Uganda", uga_d: "Natural scenery, lakes and adventure routes.", uga_r: "Exotic Africa",
     tan: "Tanzania", tan_d: "Savanna, wildlife and coastal relaxation.", tan_r: "Exotic Africa",
     egy: "Egypt", egy_d: "Ancient monuments, the Nile and the Red Sea.", egy_r: "Exotic Africa",
     dub: "Dubai", dub_d: "Modern city life, desert and comfort.", dub_r: "Middle East",
     jor: "Jordan", jor_d: "Desert landscapes, heritage sites and calm hospitality.", jor_r: "Middle East",
-
     out_more: "Read details →",
     out_n: "Travel with local support or accompanied by an experienced travel representative.",
     partner_lbl: "East Africa Partner: Great Times Tours & Travel →",
-
-    ed_tag: "Editor's Travel Selection",
-    ed_h: "Editor's Travel Selection",
+    ed_tag: "Editor's Travel Selection", ed_h: "Editor's Travel Selection",
     ed_p: "“Curated journeys, signature destinations, and editorial travel stories.”",
-    ed_badge: "Featured Travel Experience",
-    ed_cta: "Discover the Journey",
-    ed_inline_open: "Read Full Article on Page",
-
-    bk_tag: "Booking & Contact",
-    bk_h: "Get in Touch",
-    bk_p: "Complete the short form and send via WhatsApp or email.",
-    dir_h: "Direct Contact",
-    dir_p: "Reach us directly via WhatsApp, phone or email.",
+    ed_badge: "Featured Travel Experience", ed_cta: "Discover the Journey", ed_inline_open: "Read Full Article on Page",
+    bk_tag: "Booking & Contact", bk_h: "Get in Touch", bk_p: "Complete the short form and send via WhatsApp or email.",
+    dir_h: "Direct Contact", dir_p: "Reach us directly via WhatsApp, phone or email.",
     copy: "Copy", copied: "Copied",
-    lbl_name: "Name", ph_name: "Your name",
-    lbl_trip: "Route / Destination",
-    lbl_date: "Dates", ph_date: "e.g. Flexible dates",
-    lbl_guests: "Guests", ph_guests: "e.g. 2 guests",
-    lbl_comp: "Include an accompanying travel representative",
-    lbl_note: "Notes", ph_note: "Your preferences or questions...",
-    trip0: "Select a route",
-    trip_in: "Georgia", trip_out: "Middle East & Exotic Africa", trip_c: "Custom itinerary",
+    lbl_name: "Name", ph_name: "Your name", lbl_trip: "Route / Destination",
+    lbl_date: "Dates", ph_date: "e.g. Flexible dates", lbl_guests: "Guests", ph_guests: "e.g. 2 guests",
+    lbl_comp: "Include an accompanying travel representative", lbl_note: "Notes", ph_note: "Your preferences or questions...",
+    trip0: "Select a route", trip_in: "Georgia", trip_out: "Middle East & Exotic Africa", trip_c: "Custom itinerary",
     btn_wa: "Send via WhatsApp", btn_mail: "Send via Email",
-    m_book: "Proceed to Booking", m_close: "Close",
-    foot: "© 2026 Two Roots Travel Georgia"
+    m_book: "Proceed to Booking", m_close: "Close", foot: "© 2026 Two Roots Travel Georgia"
   },
-
   ru: {
     kicker: "Частные путешествия и индивидуальные маршруты",
     nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_ea: "Восточная Африка", nav_news: "Авторские посты", nav_book: "Контакты",
@@ -1569,84 +1314,45 @@ const T = {
     lead: "Частные путешествия по Грузии и индивидуальные маршруты на Ближний Восток и в экзотическую Африку.",
     d1_t: "Путешествия по Грузии", d1_d: "Горы, ущелья, Чаргали и местный опыт",
     d2_t: "Ближний Восток и экзотическая Африка", d2_d: "Кения, Уганда, Танзания, Египет, Дубай и Иордания",
-    in_tag: "Грузия",
-    in_h: "Маршруты по Грузии",
+    in_tag: "Грузия", in_h: "Маршруты по Грузии",
     in_p: "Нажмите на карточку, чтобы прочитать подробности. К форме заявки вы перейдёте после ознакомления.",
-
-    psh_m: "Чаргали · Пшав-Хевсурети",
-    psh_t: "Чаргали: природа и творчество Важа Пшавела",
+    psh_m: "Чаргали · Пшав-Хевсурети", psh_t: "Чаргали: природа и творчество Важа Пшавела",
     psh_d: "Поездка в Чаргали, посещение дома-музея Важа Пшавела, знакомство с миром поэта, горной природой и долинами Пшав-Хевсурети.",
-
-    kaz_m: "Высокогорье",
-    kaz_t: "Виды Казбеги и горные маршруты",
-    kaz_d: "Панорамные горные виды, чистый воздух и спокойное путешествие по высокогорным маршрутам.",
-
-    hrs_m: "Горные тропы",
-    hrs_t: "Конные прогулки в горах",
-    hrs_d: "Индивидуальные прогулки верхом по горным тропам и лугам с учётом вашего опыта и темпа.",
-
-    raf_m: "Река и ущелье",
-    raf_t: "Рафтинг",
-    raf_d: "Сплав по реке в сопровождении опытных инструкторов и с соблюдением правил безопасности.",
-
-    hos_m: "Встреча и супра",
-    hos_t: "Встреча гостей и традиционная супра",
-    hos_d: "Тёплый приём, местные блюда, традиционная супра и искреннее гостеприимство.",
-
-    shat_m: "Дороги и перелёты",
-    shat_t: "Горные виды и транспортные маршруты",
-    shat_d: "Продуманная логистика и планирование поездок между высокогорными и региональными точками.",
-
+    kaz_m: "Высокогорье", kaz_t: "Виды Казбеги и горные маршруты", kaz_d: "Панорамные горные виды, чистый воздух и спокойное путешествие по высокогорным маршрутам.",
+    hrs_m: "Горные тропы", hrs_t: "Конные прогулки в горах", hrs_d: "Индивидуальные прогулки верхом по горным тропам и лугам с учётом вашего опыта и темпа.",
+    raf_m: "Река и ущелье", raf_t: "Рафтинг", raf_d: "Сплав по реке в сопровождении опытных инструкторов и с соблюдением правил безопасности.",
+    hos_m: "Встреча и супра", hos_t: "Встреча гостей и традиционная супра", hos_d: "Тёплый приём, местные блюда, традиционная супра и искреннее гостеприимство.",
+    shat_m: "Дороги и перелёты", shat_t: "Горные виды и транспортные маршруты", shat_d: "Продуманная логистика и планирование поездок между высокогорными и региональными точками.",
     m1_t: "Местный гид", m1_d: "Исторический и культурный контекст маршрута.",
     m2_t: "Опытный водитель", m2_d: "Безопасное и спокойное вождение в горах.",
     m3_t: "Тёплый приём", m3_d: "Внимательная встреча с первых минут.",
     m4_t: "Личный план", m4_d: "Маршрут под ваш темп и интересы.",
-
-    out_tag: "Международные направления",
-    out_h: "Ближний Восток и экзотическая Африка",
+    out_tag: "Международные направления", out_h: "Ближний Восток и экзотическая Африка",
     out_p: "Индивидуальные маршруты — самостоятельно при местной поддержке или в сопровождении представителя.",
-
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
-    av_h: "Private Aviation & Exclusive Travel",
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
     av_p: "Эстетика частной авиации, продуманная логистика и индивидуальный формат путешествий по международным направлениям.",
-
     ken: "Кения", ken_d: "Сафари, дикая природа и экзотические африканские маршруты.", ken_r: "Экзотическая Африка",
     uga: "Уганда", uga_d: "Природные пейзажи, озёра и приключенческие маршруты.", uga_r: "Экзотическая Африка",
     tan: "Танзания", tan_d: "Саванна, дикая природа и отдых на побережье.", tan_r: "Экзотическая Африка",
     egy: "Египет", egy_d: "Древние памятники, Нил и Красное море.", egy_r: "Экзотическая Африка",
     dub: "Дубай", dub_d: "Современный мегаполис, пустыня и комфорт.", dub_r: "Ближний Восток",
     jor: "Иордания", jor_d: "Пустынные пейзажи, исторические места и спокойный приём.", jor_r: "Ближний Восток",
-
     out_more: "Подробнее →",
     out_n: "Путешествуйте при местной поддержке или в сопровождении опытного представителя.",
     partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
-
-    ed_tag: "Editor's Travel Selection",
-    ed_h: "Авторские посты",
+    ed_tag: "Editor's Travel Selection", ed_h: "Авторские посты",
     ed_p: "«Отобранные путешествия, особые направления и авторские туристические истории.»",
-    ed_badge: "Featured Travel Experience",
-    ed_cta: "Открыть путешествие",
-    ed_inline_open: "Полная статья на странице",
-
-    bk_tag: "Заявка и контакты",
-    bk_h: "Свяжитесь с нами",
-    bk_p: "Заполните короткую форму и отправьте через WhatsApp или по электронной почте.",
-    dir_h: "Прямые контакты",
-    dir_p: "Свяжитесь с нами напрямую в WhatsApp, по телефону или по почте.",
+    ed_badge: "Featured Travel Experience", ed_cta: "Открыть путешествие", ed_inline_open: "Полная статья на странице",
+    bk_tag: "Заявка и контакты", bk_h: "Свяжитесь с нами", bk_p: "Заполните короткую форму и отправьте через WhatsApp или по электронной почте.",
+    dir_h: "Прямые контакты", dir_p: "Свяжитесь с нами напрямую в WhatsApp, по телефону или по почте.",
     copy: "Копировать", copied: "Скопировано",
-    lbl_name: "Имя", ph_name: "Ваше имя",
-    lbl_trip: "Маршрут / направление",
-    lbl_date: "Даты", ph_date: "Напр.: гибкие даты",
-    lbl_guests: "Гости", ph_guests: "Напр.: 2 гостя",
-    lbl_comp: "Нужен сопровождающий представитель",
-    lbl_note: "Дополнительно", ph_note: "Ваши пожелания или вопросы...",
-    trip0: "Выберите маршрут",
-    trip_in: "Грузия", trip_out: "Ближний Восток и экзотическая Африка", trip_c: "Индивидуальный маршрут",
+    lbl_name: "Имя", ph_name: "Ваше имя", lbl_trip: "Маршрут / направление",
+    lbl_date: "Даты", ph_date: "Напр.: гибкие даты", lbl_guests: "Гости", ph_guests: "Напр.: 2 гостя",
+    lbl_comp: "Нужен сопровождающий представитель", lbl_note: "Дополнительно", ph_note: "Ваши пожелания или вопросы...",
+    trip0: "Выберите маршрут", trip_in: "Грузия", trip_out: "Ближний Восток и экзотическая Африка", trip_c: "Индивидуальный маршрут",
     btn_wa: "Отправить в WhatsApp", btn_mail: "Отправить по Email",
-    m_book: "Перейти к заявке", m_close: "Закрыть",
-    foot: "© 2026 Two Roots Travel Georgia"
+    m_book: "Перейти к заявке", m_close: "Закрыть", foot: "© 2026 Two Roots Travel Georgia"
   },
-
   ar: {
     kicker: "رحلات خاصة ومسارات مصممة شخصياً",
     nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_ea: "شرق أفريقيا", nav_news: "مختارات المحرر", nav_book: "تواصل معنا",
@@ -1654,100 +1360,70 @@ const T = {
     lead: "رحلات خاصة في جورجيا ومسارات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
     d1_t: "السفر في جورجيا", d1_d: "الجبال والوديان وتشارغالي والتجربة المحلية",
     d2_t: "الشرق الأوسط وأفريقيا الاستوائية", d2_d: "كينيا وأوغندا وتنزانيا ومصر ودبي والأردن",
-    in_tag: "جورجيا",
-    in_h: "مسارات في جورجيا",
+    in_tag: "جورجيا", in_h: "مسارات في جورجيا",
     in_p: "اضغط على أي بطاقة لقراءة التفاصيل أولاً. تنتقل إلى نموذج الحجز فقط عندما تختار المتابعة.",
-
-    psh_m: "تشارغالي · بشاف-خيفسوريتي",
-    psh_t: "تشارغالي: طبيعة وأعمال فاجا بشافيلا",
+    psh_m: "تشارغالي · بشاف-خيفسوريتي", psh_t: "تشارغالي: طبيعة وأعمال فاجا بشافيلا",
     psh_d: "زيارة تشارغالي ومتحف فاجا بشافيلا والتعرف على عالم الشاعر وطبيعة الجبال ووديان بشاف-خيفسوريتي.",
-
-    kaz_m: "المرتفعات",
-    kaz_t: "إطلالات كازبيغي ومسارات الجبال",
-    kaz_d: "إطلالات جبلية وهواء نقي وتنقل هادئ عبر المسارات الجبلية.",
-
-    hrs_m: "دروب الجبال",
-    hrs_t: "ركوب الخيل في الجبال",
-    hrs_d: "جولات خاصة على الخيل بين الدروب والمروج الجبلية بما يناسب خبرتك ووتيرتك.",
-
-    raf_m: "النهر والوادي",
-    raf_t: "التجديف في النهر",
-    raf_d: "تجربة تجديف بإشراف مرشدين محليين ومع الالتزام الكامل بقواعد السلامة.",
-
-    hos_m: "الاستقبال والضيافة",
-    hos_t: "استقبال الضيوف والمائدة التقليدية",
-    hos_d: "استقبال دافئ وأطباق محلية ومائدة تقليدية وضيافة أصيلة.",
-
-    shat_m: "الطرق والرحلات",
-    shat_t: "إطلالات الجبال ومسارات التنقل",
-    shat_d: "تنظيم مدروس للمسارات والتنقل بين المرتفعات والوجهات الإقليمية.",
-
+    kaz_m: "المرتفعات", kaz_t: "إطلالات كازبيغي ومسارات الجبال", kaz_d: "إطلالات جبلية وهواء نقي وتنقل هادئ عبر المسارات الجبلية.",
+    hrs_m: "دروب الجبال", hrs_t: "ركوب الخيل في الجبال", hrs_d: "جولات خاصة على الخيل بين الدروب والمروج الجبلية بما يناسب خبرتك ووتيرتك.",
+    raf_m: "النهر والوادي", raf_t: "التجديف في النهر", raf_d: "تجربة تجديف بإشراف مرشدين محليين ومع الالتزام الكامل بقواعد السلامة.",
+    hos_m: "الاستقبال والضيافة", hos_t: "استقبال الضيوف والمائدة التقليدية", hos_d: "استقبال دافئ وأطباق محلية ومائدة تقليدية وضيافة أصيلة.",
+    shat_m: "الطرق والرحلات", shat_t: "إطلالات الجبال ومسارات التنقل", shat_d: "تنظيم مدروس للمسارات والتنقل بين المرتفعات والوجهات الإقليمية.",
     m1_t: "مرشد محلي", m1_d: "سياق تاريخي وثقافي للمسار.",
     m2_t: "سائق خبير", m2_d: "قيادة آمنة ومستقرة في الطرق الجبلية.",
     m3_t: "استقبال حافل", m3_d: "اهتمام وضيافة منذ لحظة الوصول.",
     m4_t: "تخطيط شخصي", m4_d: "مسار مصمم حسب وتيرتك واهتماماتك.",
-
-    out_tag: "الوجهات الدولية",
-    out_h: "الشرق الأوسط وأفريقيا الاستوائية",
+    out_tag: "الوجهات الدولية", out_h: "الشرق الأوسط وأفريقيا الاستوائية",
     out_p: "مسارات مخططة شخصياً — بشكل مستقل مع دعم محلي أو برفقة ممثل سفر.",
-
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE",
-    av_h: "Private Aviation & Exclusive Travel",
+    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
     av_p: "طابع الطيران الخاص وتنسيق دقيق وتجربة سفر مصممة بعناية عبر الوجهات الدولية.",
-
     ken: "كينيا", ken_d: "رحلات السفاري والحياة البرية ومسارات أفريقية مميزة.", ken_r: "أفريقيا الاستوائية",
     uga: "أوغندا", uga_d: "مناظر طبيعية وبحيرات ومسارات مغامرة.", uga_r: "أفريقيا الاستوائية",
     tan: "تنزانيا", tan_d: "السافانا والحياة البرية والاستجمام الساحلي.", tan_r: "أفريقيا الاستوائية",
     egy: "مصر", egy_d: "آثار تاريخية عريقة والنيل والبحر الأحمر.", egy_r: "أفريقيا الاستوائية",
     dub: "دبي", dub_d: "مدينة عصرية وصحراء وإقامة مريحة.", dub_r: "الشرق الأوسط",
     jor: "الأردن", jor_d: "مناظر صحراوية ومواقع تراثية وضيافة هادئة.", jor_r: "الشرق الأوسط",
-
     out_more: "عرض التفاصيل ←",
     out_n: "يمكن السفر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
     partner_lbl: "شريكنا في شرق أفريقيا: Great Times Tours & Travel ←",
-
-    ed_tag: "Editor's Travel Selection",
-    ed_h: "مختارات المحرر",
+    ed_tag: "Editor's Travel Selection", ed_h: "مختارات المحرر",
     ed_p: "«رحلات مختارة ووجهات مميزة وقصص سفر تحريرية.»",
-    ed_badge: "Featured Travel Experience",
-    ed_cta: "اكتشف الرحلة",
-    ed_inline_open: "المقال الكامل في الصفحة",
-
-    bk_tag: "الحجز والتواصل",
-    bk_h: "تواصل معنا",
-    bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
-    dir_h: "تواصل مباشر",
-    dir_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
+    ed_badge: "Featured Travel Experience", ed_cta: "اكتشف الرحلة", ed_inline_open: "المقال الكامل في الصفحة",
+    bk_tag: "الحجز والتواصل", bk_h: "تواصل معنا", bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
+    dir_h: "تواصل مباشر", dir_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
     copy: "نسخ", copied: "تم النسخ",
-    lbl_name: "الاسم", ph_name: "اسمك",
-    lbl_trip: "المسار / الوجهة",
-    lbl_date: "التواريخ", ph_date: "مثال: مواعيد مرنة",
-    lbl_guests: "عدد الضيوف", ph_guests: "مثال: ضيفان",
-    lbl_comp: "أرغب في مرافقة ممثل سفر",
-    lbl_note: "معلومات إضافية", ph_note: "تفضيلاتك أو أسئلتك...",
-    trip0: "اختر المسار",
-    trip_in: "جورجيا", trip_out: "الشرق الأوسط وأفريقيا الاستوائية", trip_c: "مسار مخصص",
+    lbl_name: "الاسم", ph_name: "اسمك", lbl_trip: "المسار / الوجهة",
+    lbl_date: "التواريخ", ph_date: "مثال: مواعيد مرنة", lbl_guests: "عدد الضيوف", ph_guests: "مثال: ضيفان",
+    lbl_comp: "أرغب في مرافقة ممثل سفر", lbl_note: "معلومات إضافية", ph_note: "تفضيلاتك أو أسئلتك...",
+    trip0: "اختر المسار", trip_in: "جورجيا", trip_out: "الشرق الأوسط وأفريقيا الاستوائية", trip_c: "مسار مخصص",
     btn_wa: "إرسال عبر واتساب", btn_mail: "إرسال عبر البريد",
-    m_book: "الانتقال إلى الحجز", m_close: "إغلاق",
-    foot: "© 2026 Two Roots Travel Georgia"
+    m_book: "الانتقال إلى الحجز", m_close: "إغلاق", foot: "© 2026 Two Roots Travel Georgia"
   }
 };
 
-let currentLang = "ka";
-let selectedTripLabel = "";
+function safeGet(key) {
+  try { return localStorage.getItem(key); } catch (_) { return null; }
+}
+function safeSet(key, val) {
+  try { localStorage.setItem(key, val); } catch (_) {}
+}
+
+let currentLang = T[safeGet(STORAGE_LANG)] ? safeGet(STORAGE_LANG) : "ka";
+let selectedTripLabel = safeGet(STORAGE_TRIP) || "";
 
 function getEditorialContent(feature, lang = currentLang) {
   return (feature && feature.translations && (feature.translations[lang] || feature.translations.ka)) || {};
 }
 
 function applyLang(lang) {
-  currentLang = lang;
-  const dict = T[lang] || T.ka;
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  currentLang = T[lang] ? lang : "ka";
+  safeSet(STORAGE_LANG, currentLang);
+  const dict = T[currentLang];
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
 
-  document.querySelectorAll(".langs button").forEach(btn => {
-    btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+  document.querySelectorAll("[data-lang]").forEach(btn => {
+    btn.setAttribute("aria-pressed", btn.dataset.lang === currentLang ? "true" : "false");
   });
 
   document.querySelectorAll("[data-i]").forEach(el => {
@@ -1763,7 +1439,7 @@ function applyLang(lang) {
   renderGeorgiaCards(dict);
   renderDestCards(dict);
   populateTripSelect(dict);
-  renderEditorialSection(lang);
+  renderEditorialSection(currentLang);
 }
 
 function renderGeorgiaCards(dict) {
@@ -1820,10 +1496,8 @@ function populateTripSelect(dict) {
   if (prevVal) select.value = prevVal;
 }
 
-/* Editorial Travel Features renderer */
 function buildEditorialArticleNodes(content) {
   const frag = document.createDocumentFragment();
-
   const leadP = document.createElement("p");
   leadP.textContent = content.lead || "";
   frag.appendChild(leadP);
@@ -1840,7 +1514,6 @@ function buildEditorialArticleNodes(content) {
         frag.appendChild(p);
       });
     }
-
     if (Array.isArray(sec.items)) {
       const ul = document.createElement("ul");
       sec.items.forEach(item => {
@@ -1850,7 +1523,6 @@ function buildEditorialArticleNodes(content) {
       });
       frag.appendChild(ul);
     }
-
     if (Array.isArray(sec.postItems)) {
       sec.postItems.forEach(txt => {
         const p = document.createElement("p");
@@ -1858,14 +1530,12 @@ function buildEditorialArticleNodes(content) {
         frag.appendChild(p);
       });
     }
-
     if (sec.disclaimer) {
       const disc = document.createElement("div");
       disc.className = "editorial-disclaimer";
       disc.textContent = sec.disclaimer;
       frag.appendChild(disc);
     }
-
     if (sec.signoff) {
       const sign = document.createElement("div");
       sign.className = "editorial-signoff";
@@ -1873,27 +1543,34 @@ function buildEditorialArticleNodes(content) {
       frag.appendChild(sign);
     }
   });
-
   return frag;
 }
 
 function renderEditorialSection(lang = currentLang) {
   const feature = EDITORIAL_FEATURES[0];
   const content = getEditorialContent(feature, lang);
-
   document.getElementById("edCardTitle").textContent = content.title || "";
   document.getElementById("edCardSub").textContent = content.subtitle || "";
   document.getElementById("edCardLead").textContent = content.lead || "";
-
   document.getElementById("edDrawerSub").textContent = content.subtitle || "";
   document.getElementById("edDrawerTitle").textContent = content.title || "";
-
   const bodyEl = document.getElementById("eastAfricaArticleBody");
   if (bodyEl) {
     bodyEl.innerHTML = "";
     bodyEl.appendChild(buildEditorialArticleNodes(content));
   }
 }
+
+/* Mobile Menu */
+const menuToggle = document.getElementById("menuToggle");
+const mobileNav = document.getElementById("mobileNav");
+function setMobileMenu(open) {
+  mobileNav.classList.toggle("open", open);
+  mobileNav.setAttribute("aria-hidden", open ? "false" : "true");
+  menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+}
+menuToggle.addEventListener("click", () => setMobileMenu(!mobileNav.classList.contains("open")));
+mobileNav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMobileMenu(false)));
 
 /* Modal logic */
 const modal = document.getElementById("detailModal");
@@ -1940,7 +1617,7 @@ function openDetailModal(type, key) {
     mDesc.style.display = "";
     selectedTripLabel = `${dict.trip_out}: ${dict[key] || ""}`;
   }
-
+  safeSet(STORAGE_TRIP, selectedTripLabel);
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
 }
@@ -1962,11 +1639,10 @@ function setEditorialDrawerOpen(open) {
   drawerEl.classList.toggle("open", open);
   drawerEl.setAttribute("aria-hidden", open ? "false" : "true");
   toggleDrawerBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  safeSet(STORAGE_DRAWER, open ? "1" : "0");
 }
 
-toggleDrawerBtn.addEventListener("click", () => {
-  setEditorialDrawerOpen(!drawerEl.classList.contains("open"));
-});
+toggleDrawerBtn.addEventListener("click", () => setEditorialDrawerOpen(!drawerEl.classList.contains("open")));
 closeDrawerBtn.addEventListener("click", () => setEditorialDrawerOpen(false));
 
 document.addEventListener("click", e => {
@@ -1975,7 +1651,6 @@ document.addEventListener("click", e => {
     openDetailModal(card.dataset.modalType, card.dataset.key);
     return;
   }
-
   const copyBtn = e.target.closest(".copy-btn");
   if (copyBtn) {
     const text = copyBtn.dataset.copy;
@@ -2008,7 +1683,6 @@ document.getElementById("mBookBtn").addEventListener("click", () => {
   document.getElementById("book").scrollIntoView({ behavior: "smooth" });
 });
 
-/* Form actions */
 function buildMessage() {
   const dict = T[currentLang] || T.ka;
   const name = document.getElementById("fName").value.trim();
@@ -2040,11 +1714,17 @@ document.getElementById("sendMail").addEventListener("click", () => {
   window.location.href = `mailto:${MAIL}?subject=${subject}&body=${body}`;
 });
 
-document.querySelectorAll(".langs button").forEach(btn => {
-  btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+document.querySelectorAll("[data-lang]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    applyLang(btn.dataset.lang);
+    setMobileMenu(false);
+  });
 });
 
-applyLang("ka");
+applyLang(currentLang);
+if (safeGet(STORAGE_DRAWER) === "1") {
+  setEditorialDrawerOpen(true);
+}
 </script>
 </body>
 </html>
