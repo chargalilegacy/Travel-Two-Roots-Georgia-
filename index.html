@@ -547,6 +547,23 @@
     }
     .btn-ghost-light:hover { border-color: var(--gold); color: var(--gold-lt); }
 
+    /* Video above Contact */
+    .video-above-book {
+      margin-bottom: 32px;
+      border-radius: var(--r);
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 40px rgba(16, 31, 30, 0.14);
+    }
+    .video-above-book video {
+      width: 100%;
+      max-height: 540px;
+      display: block;
+      object-fit: cover;
+      background: #0a1413;
+    }
+
     /* Contact & Simple Form */
     .contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 36px; align-items: start; }
     .contact-box { background: var(--bg); color: var(--light); padding: 32px; border-radius: var(--r); border: 1px solid var(--line); }
@@ -813,6 +830,12 @@
   <!-- CONTACT & FORM -->
   <section id="book">
     <div class="wrap">
+      <div class="video-above-book" aria-label="Travel video">
+        <video controls playsinline preload="metadata">
+          <source src="Some%20sights%20leave%20you%20speechless%20and%20this%20is%20definitely%20one%20of%20them!-117407565201232.mp4" type="video/mp4">
+        </video>
+      </div>
+
       <div class="sec-head">
         <span class="sec-tag" data-i="bk_tag"></span>
         <h2 data-i="bk_h"></h2>
