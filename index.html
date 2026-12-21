@@ -93,7 +93,7 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
-    nav { display: flex; gap: 26px; font-size: 14.5px; font-weight: 500; color: rgba(255, 255, 255, 0.88); }
+    nav { display: flex; gap: 22px; font-size: 14px; font-weight: 500; color: rgba(255, 255, 255, 0.88); white-space: nowrap; }
     nav a:hover { color: var(--gold-lt); }
 
     .langs {
@@ -899,6 +899,7 @@
   <nav>
     <a href="#georgia" data-i="nav_in"></a>
     <a href="#beyond" data-i="nav_out"></a>
+    <a href="great-experience-east-africa.html" data-i="nav_ea"></a>
     <a href="#news" data-i="nav_news"></a>
     <a href="#book" data-i="nav_book"></a>
   </nav>
@@ -1393,7 +1394,7 @@ const EDITORIAL_FEATURES = [
 const T = {
   ka: {
     kicker: "კერძო მოგზაურობები და პირადი მარშრუტები",
-    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_news: "ავტორისეული პოსტები", nav_book: "კონტაქტი",
+    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_ea: "აღმოსავლეთ აფრიკა", nav_news: "ავტორისეული პოსტები", nav_book: "კონტაქტი",
     h1: "ორი ფესვი. ერთი გზა.",
     lead: "კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.",
     d1_t: "მოგზაურობა საქართველოში", d1_d: "მთა, ხეობები, ჩარგალი და ადგილობრივი გამოცდილება",
@@ -1478,7 +1479,7 @@ const T = {
 
   en: {
     kicker: "Private Journeys & Personal Itineraries",
-    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_news: "Editor's Selection", nav_book: "Contact",
+    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_ea: "East Africa", nav_news: "Editor's Selection", nav_book: "Contact",
     h1: "Two roots. One journey.",
     lead: "Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa.",
     d1_t: "Travel in Georgia", d1_d: "Mountains, valleys, Chargali & local experience",
@@ -1563,7 +1564,7 @@ const T = {
 
   ru: {
     kicker: "Частные путешествия и индивидуальные маршруты",
-    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_news: "Авторские посты", nav_book: "Контакты",
+    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_ea: "Восточная Африка", nav_news: "Авторские посты", nav_book: "Контакты",
     h1: "Два корня. Один путь.",
     lead: "Частные путешествия по Грузии и индивидуальные маршруты на Ближний Восток и в экзотическую Африку.",
     d1_t: "Путешествия по Грузии", d1_d: "Горы, ущелья, Чаргали и местный опыт",
@@ -1648,7 +1649,7 @@ const T = {
 
   ar: {
     kicker: "رحلات خاصة ومسارات مصممة شخصياً",
-    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_news: "مختارات المحرر", nav_book: "تواصل معنا",
+    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_ea: "شرق أفريقيا", nav_news: "مختارات المحرر", nav_book: "تواصل معنا",
     h1: "جذران. رحلة واحدة.",
     lead: "رحلات خاصة في جورجيا ومسارات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
     d1_t: "السفر في جورجيا", d1_d: "الجبال والوديان وتشارغالي والتجربة المحلية",
