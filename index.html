@@ -174,10 +174,13 @@
       align-items: center;
     }
     .kicker {
-      display: inline-block;
-      padding: 5px 14px;
-      border-radius: 100px;
-      background: rgba(197, 164, 103, 0.14);
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      padding: 12px 20px;
+      border-radius: 18px;
+      background: linear-gradient(90deg, rgba(10, 20, 19, 0.86) 0%, rgba(16, 31, 30, 0.72) 55%, rgba(16, 31, 30, 0.45) 100%),
+                  url("file_000000002f788211a48829f1e0f4a71f.png") center/cover no-repeat;
       border: 1px solid var(--line);
       color: var(--gold-lt);
       font-size: 12px;
@@ -185,6 +188,8 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       margin-bottom: 20px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
     }
     .hero h1 {
       font-family: var(--serif);
