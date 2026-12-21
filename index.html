@@ -546,35 +546,6 @@
       background: rgba(255, 255, 255, 0.05); color: var(--light); font-weight: 500; font-size: 14px; cursor: pointer; transition: var(--tr);
     }
     .btn-ghost-light:hover { border-color: var(--gold); color: var(--gold-lt); }
-    .editorial-drawer {
-      display: none;
-      background: var(--card);
-      color: var(--ink);
-      border-radius: var(--r);
-      border: 1px solid rgba(21, 35, 34, 0.12);
-      padding: 32px 34px;
-      box-shadow: 0 18px 40px rgba(16, 31, 30, 0.08);
-    }
-    .editorial-drawer.open { display: block; }
-    .editorial-drawer-head {
-      display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
-      padding-bottom: 18px; margin-bottom: 22px; border-bottom: 1px solid rgba(21, 35, 34, 0.12);
-    }
-    .editorial-drawer-head h3 { font-family: var(--serif); font-size: clamp(22px, 2.8vw, 30px); color: var(--ink); margin-bottom: 4px; }
-    .editorial-drawer-head span { font-size: 13px; font-weight: 600; color: var(--gold); letter-spacing: 0.06em; text-transform: uppercase; }
-    .editorial-close-btn {
-      padding: 7px 14px; border-radius: 100px; border: 1px solid rgba(21, 35, 34, 0.22);
-      background: transparent; color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer; flex-shrink: 0;
-    }
-    .editorial-close-btn:hover { background: var(--surface); color: #fff; border-color: var(--surface); }
-    .editorial-article-content { display: grid; gap: 14px; max-width: 860px; font-size: 15.5px; line-height: 1.78; color: var(--ink); }
-    .editorial-article-content h4 { font-family: var(--serif); font-size: 20px; color: var(--surface); margin-top: 10px; }
-    .editorial-article-content ul { padding-inline-start: 22px; display: grid; gap: 6px; color: var(--mute); }
-    .editorial-disclaimer {
-      margin-top: 10px; padding: 16px 20px; border-radius: var(--r-sm);
-      background: #f4f6f4; border-inline-start: 3px solid var(--gold); color: var(--mute); font-size: 14px;
-    }
-    .editorial-signoff { margin-top: 8px; font-family: var(--serif); font-weight: 700; color: var(--surface); }
 
     /* Contact & Simple Form */
     .contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 36px; align-items: start; }
@@ -643,9 +614,6 @@
     .modal-meta { font-size: 12px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
     .modal-card h3 { font-family: var(--serif); font-size: 26px; margin-bottom: 12px; color: var(--ink); }
     .modal-card p { font-size: 15.5px; color: var(--mute); line-height: 1.75; margin-bottom: 16px; }
-    .modal-rich { display: grid; gap: 12px; margin-bottom: 22px; font-size: 15px; line-height: 1.75; color: var(--ink); }
-    .modal-rich h4 { font-family: var(--serif); font-size: 18px; color: var(--surface); margin-top: 6px; }
-    .modal-rich ul { padding-inline-start: 20px; display: grid; gap: 5px; color: var(--mute); }
     .modal-close {
       position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%; border: 0;
       background: rgba(16, 31, 30, 0.78); color: #fff; font-size: 18px; cursor: pointer;
@@ -683,7 +651,7 @@
       .logo small { display: none; }
       .langs button { padding: 4px 6.5px; font-size: 10.5px; }
       .cards-grid, .dest-grid, .pillars, .f-grid, .f-btns, .doors { grid-template-columns: 1fr; }
-      .contact-box, .form-box, .modal-body, .editorial-body, .editorial-drawer { padding: 22px; }
+      .contact-box, .form-box, .modal-body, .editorial-body { padding: 22px; }
     }
   </style>
 </head>
@@ -833,22 +801,11 @@
               <p id="edCardLead"></p>
             </div>
             <div class="editorial-actions">
-              <button type="button" class="btn-gold" id="openEditorialModalBtn" data-i="ed_cta"></button>
-              <button type="button" class="btn-ghost-light" id="toggleEditorialInlineBtn" aria-expanded="false" aria-controls="eastAfricaArticleDrawer" data-i="ed_inline_open"></button>
+              <a class="btn-gold" href="great-experience-east-africa.html" data-i="ed_cta"></a>
+              <a class="btn-ghost-light" href="great-experience-east-africa.html" data-i="ed_inline_open"></a>
             </div>
           </div>
         </article>
-
-        <div class="editorial-drawer" id="eastAfricaArticleDrawer" aria-hidden="true">
-          <div class="editorial-drawer-head">
-            <div>
-              <span id="edDrawerSub"></span>
-              <h3 id="edDrawerTitle"></h3>
-            </div>
-            <button type="button" class="editorial-close-btn" id="closeEditorialInlineBtn" data-i="m_close"></button>
-          </div>
-          <div class="editorial-article-content" id="eastAfricaArticleBody"></div>
-        </div>
       </div>
     </div>
   </section>
@@ -940,7 +897,6 @@
       <div class="modal-meta" id="mMeta"></div>
       <h3 id="mTitle"></h3>
       <p id="mDesc"></p>
-      <div class="modal-rich" id="mRich"></div>
       <div class="modal-actions">
         <button type="button" class="btn btn-main" id="mBookBtn" data-i="m_book"></button>
         <button type="button" class="btn btn-sec" id="mCloseBtn" data-i="m_close"></button>
@@ -964,7 +920,6 @@
 const WA = "995599426782";
 const MAIL = "tworoots.travel.georgia@gmail.com";
 const STORAGE_LANG = "tworoots_lang";
-const STORAGE_DRAWER = "tworoots_ea_drawer";
 const STORAGE_TRIP = "tworoots_selected_trip";
 
 const GEORGIA_ROUTES = [
@@ -988,216 +943,26 @@ const OUT_DESTS = [
 const EDITORIAL_FEATURES = [
   {
     slug: "east-africa-grand-odyssey",
-    img: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSYwzNvOtSGf4y-gs3yUzCtIjmnbPc5WInnb6RnHcLaw67fPXGRaN8GOMhDxw3mTFw7M4lmAJR_TkCN_bw",
-    imgAlt: "მამრი ლომი მასაი მარას სავანაში მზის ამოსვლისას, კენია",
     translations: {
       ka: {
-        badge: "Featured Travel Experience",
         title: "აღმოსავლეთ აფრიკის დიდი თავგადასავალი",
-        subtitle: "GREAT EXPERIENCE EAST AFRICA · კენია • უგანდა • ტანზანია • ზანზიბარი",
-        lead: "ერთი მოგზაურობა — ოთხი განსხვავებული სამყაროს აღმოჩენა! აფრიკული მზის ამოსვლა სავანაში, ლომები და სპილოები ველურ ბუნებაში, ჟირაფებთან შეხვედრა, საჰაერო ბურთით ფრენა და ფლამინგოების ვარდისფერი სამყარო ნაკურუს ტბაზე.",
-        sections: [
-          {
-            heading: "კენია — ჩვენი დიდი თავგადასავლის დასაწყისი",
-            items: [
-              "ნაირობი და ჟირაფების ცენტრი;",
-              "მასაი მარა — დაუვიწყარი აფრიკული საფარი;",
-              "ნაკურუს ტბა — ფლამინგოები და საოცარი ბუნება;",
-              "ქალაქი მომბასა და დიანის სანაპირო — ინდოეთის ოკეანის ეგზოტიკური სამყარო."
-            ]
-          },
-          {
-            heading: "უგანდა — ვიქტორიას ტბა და მთის გორილები",
-            paragraphs: ["ვიქტორიას ტბა, ნავით გასეირნება, მთის გორილები და შიმპანზეები."]
-          },
-          {
-            heading: "ტანზანია — დარ-ეს-სალამი",
-            paragraphs: ["ტანზანიის უდიდესი ქალაქი, ინდოეთის ოკეანის სანაპირო და ადგილობრივი კულტურა. სურვილისამებრ შესაძლებელია ტანზანიის საფარის მიმართულებების დამატებაც."]
-          },
-          {
-            heading: "ტანზანია — ზანზიბარი",
-            paragraphs: ["ფირუზისფერი ოკეანე, თეთრი პლაჟები, იახტით გასეირნება, მზის ჩასვლის კრუიზი და ტროპიკული დასვენება."]
-          },
-          {
-            heading: "როგორ მუშაობს მოგზაურობა?",
-            paragraphs: [
-              "ძირითადი ჯგუფური მოგზაურობა იწყება კენიაში.",
-              "კენიის პროგრამის დასრულების შემდეგ მონაწილეებს შეუძლიათ:"
-            ],
-            items: [
-              "დაბრუნდნენ საქართველოში;",
-              "გააგრძელონ მოგზაურობა უგანდაში;",
-              "აირჩიონ ტანზანია — დარ-ეს-სალამი და საფარის მიმართულებები;",
-              "დაამატონ ზანზიბარი."
-            ],
-            postItems: [
-              "უგანდა, ტანზანია და ზანზიბარი არის არჩევითი დამატებითი მიმართულებები და ცალკე ფასდება.",
-              "თქვენ იწყებთ კენიაში და თავად ირჩევთ, სად გაგრძელდება თქვენი აფრიკული ისტორია!"
-            ]
-          },
-          {
-            heading: "დაინტერესებისთვის",
-            paragraphs: ["მოგვწერეთ პირად შეტყობინებაში ან გამოიყენეთ ვებგვერდის არსებული საკონტაქტო ფორმა."],
-            disclaimer: "წინასწარი დაინტერესება არ წარმოადგენს საბოლოო ჯავშანს ან გადახდის ვალდებულებას. საბოლოო თარიღები, ფასები, მარშრუტები და მომსახურებები დადასტურდება საოპერაციო პირობების შეთანხმების შემდეგ.",
-            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
-          }
-        ]
+        subtitle: "GREAT EXPERIENCE EAST AFRICA · კენია, უგანდა, ტანზანია და ზანზიბარი",
+        lead: "ერთი მოგზაურობა — სამი ქვეყანა და ოთხი განსხვავებული სამყარო. სრული ტურისტული პროგრამა, მარშრუტები, ადგილობრივი პარტნიორი და ინდივიდუალური მოთხოვნის ფორმა."
       },
       en: {
-        badge: "Featured Travel Experience",
         title: "GREAT EXPERIENCE EAST AFRICA",
-        subtitle: "Kenya • Uganda • Tanzania • Zanzibar",
-        lead: "One journey — four distinct worlds to discover! African sunrise over the savanna, lions and elephants in the wild, giraffe encounters, hot-air balloon flights, and pink flamingos on Lake Nakuru.",
-        sections: [
-          {
-            heading: "Kenya — Where Our Great Adventure Begins",
-            items: [
-              "Nairobi and the Giraffe Centre;",
-              "Maasai Mara — unforgettable African safari;",
-              "Lake Nakuru — flamingos and dramatic nature;",
-              "Mombasa and Diani Beach — Indian Ocean escape."
-            ]
-          },
-          {
-            heading: "Uganda — Lake Victoria & Mountain Gorillas",
-            paragraphs: ["Lake Victoria, boat excursions, mountain gorillas, and chimpanzees."]
-          },
-          {
-            heading: "Tanzania — Dar es Salaam",
-            paragraphs: ["Tanzania's largest city, Indian Ocean coast, and local culture, with optional safari extensions."]
-          },
-          {
-            heading: "Tanzania — Zanzibar",
-            paragraphs: ["Turquoise waters, white beaches, yacht outings, sunset cruises, and tropical rest."]
-          },
-          {
-            heading: "How the Journey Works",
-            paragraphs: [
-              "The core group journey begins in Kenya.",
-              "After the Kenya program, guests can:"
-            ],
-            items: [
-              "Return home;",
-              "Continue to Uganda;",
-              "Select Tanzania — Dar es Salaam and safari routes;",
-              "Add Zanzibar."
-            ],
-            postItems: [
-              "Uganda, Tanzania, and Zanzibar are optional extensions priced separately.",
-              "Start in Kenya and choose where your African story continues!"
-            ]
-          },
-          {
-            heading: "To Inquire",
-            paragraphs: ["Message us directly or use the website's inquiry form."],
-            disclaimer: "Initial interest is not a final booking or payment obligation. Final dates, pricing, routes, and services are confirmed after operational terms are agreed.",
-            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
-          }
-        ]
+        subtitle: "Kenya, Uganda, Tanzania & Zanzibar",
+        lead: "One journey — three countries and four distinct worlds. Complete tour program, itineraries, local partner details, and inquiry builder."
       },
       ru: {
-        badge: "Featured Travel Experience",
         title: "GREAT EXPERIENCE EAST AFRICA",
-        subtitle: "Кения • Уганда • Танзания • Занзибар",
-        lead: "Одно путешествие — четыре разных мира! Рассвет над саванной, львы и слоны в дикой природе, встреча с жирафами, полёт на воздушном шаре и розовые фламинго на озере Накуру.",
-        sections: [
-          {
-            heading: "Кения — начало большого путешествия",
-            items: [
-              "Найроби и центр жирафов;",
-              "Масаи-Мара — незабываемое африканское сафари;",
-              "Озеро Накуру — фламинго и природа;",
-              "Момбаса и побережье Диани — Индийский океан."
-            ]
-          },
-          {
-            heading: "Уганда — озеро Виктория и горные гориллы",
-            paragraphs: ["Озеро Виктория, прогулки на лодке, горные гориллы и шимпанзе."]
-          },
-          {
-            heading: "Танзания — Дар-эс-Салам",
-            paragraphs: ["Крупнейший город Танзании, побережье Индийского океана и местная культура; по желанию добавляются сафари-направления."]
-          },
-          {
-            heading: "Танзания — Занзибар",
-            paragraphs: ["Бирюзовый океан, белые пляжи, прогулки на яхте, круизы на закате и тропический отдых."]
-          },
-          {
-            heading: "Как устроено путешествие",
-            paragraphs: [
-              "Основной групповой маршрут начинается в Кении.",
-              "После программы в Кении участники могут:"
-            ],
-            items: [
-              "Вернуться домой;",
-              "Продолжить маршрут в Уганде;",
-              "Выбрать Танзанию — Дар-эс-Салам и сафари;",
-              "Добавить Занзибар."
-            ],
-            postItems: [
-              "Уганда, Танзания и Занзибар — опциональные модули, рассчитываются отдельно.",
-              "Начните в Кении и выберите продолжение своего африканского маршрута!"
-            ]
-          },
-          {
-            heading: "Для заявок",
-            paragraphs: ["Напишите нам напрямую или воспользуйтесь формой обратной связи на сайте."],
-            disclaimer: "Предварительный интерес не является бронированием или платёжным обязательством. Итоговые даты, цены и маршруты подтверждаются после согласования условий.",
-            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
-          }
-        ]
+        subtitle: "Кения, Уганда, Танзания и Занзибар",
+        lead: "Одно путешествие — три страны и четыре разных мира. Полная программа, маршруты, местный партнёр и форма заявки."
       },
       ar: {
-        badge: "Featured Travel Experience",
         title: "GREAT EXPERIENCE EAST AFRICA",
-        subtitle: "كينيا • أوغندا • تنزانيا • زنجبار",
-        lead: "رحلة واحدة — أربعة عوالم مختلفة! شروق الشمس فوق السافانا، أسود وأفيال في البرية، لقاء الزرافات، منطاد الهواء، وفلامنغو بحيرة ناكورو.",
-        sections: [
-          {
-            heading: "كينيا — بداية المغامرة الكبرى",
-            items: [
-              "نيروبي ومركز الزرافات;",
-              "ماساي مارا — رحلة سفاري أفريقية;",
-              "بحيرة ناكورو — الفلامنغو والطبيعة;",
-              "مومباسا وساحل دياني — المحيط الهندي."
-            ]
-          },
-          {
-            heading: "أوغندا — بحيرة فيكتوريا وغوريلا الجبال",
-            paragraphs: ["بحيرة فيكتوريا، جولات القوارب، غوريلا الجبال، والشمبانزي."]
-          },
-          {
-            heading: "تنزانيا — دار السلام",
-            paragraphs: ["أكبر مدن تنزانيا وساحل المحيط الهندي والثقافة المحلية مع إمكانية إضافة مسارات سفاري."]
-          },
-          {
-            heading: "تنزانيا — زنجبار",
-            paragraphs: ["مياه فيروزية، شواطئ بيضاء، رحلات يخوت، وغروب استوائي هادئ."]
-          },
-          {
-            heading: "كيف تعمل الرحلة؟",
-            paragraphs: [
-              "تبدأ الرحلة الجماعية الأساسية في كينيا.",
-              "بعد برنامج كينيا يمكن للمشاركين:"
-            ],
-            items: [
-              "العودة إلى الوطن;",
-              "المتابعة إلى أوغندا;",
-              "اختيار تنزانيا — دار السلام ومسارات السفاري;",
-              "إضافة زنجبار."
-            ],
-            postItems: [
-              "أوغندا وتنزانيا وزنجبار إضافات اختيارية تُسعّر بشكل مستقل.",
-              "ابدأ في كينيا واختر أين تستمر قصتك الأفريقية!"
-            ]
-          },
-          {
-            heading: "للاستفسار",
-            paragraphs: ["راسلنا مباشرة أو استخدم نموذج التواصل في الموقع."],
-            disclaimer: "الاستفسار المبدئي لا يُعد حجزاً نهائياً أو التزاماً بالدفع. تُؤكد المواعيد والأسعار والمسارات بعد الاتفاق على الشروط التشغيلية.",
-            signoff: "Two Roots Travel Georgia — Discover East Africa. Experience More."
-          }
-        ]
+        subtitle: "كينيا وأوغندا وتنزانيا وزنجبار",
+        lead: "رحلة واحدة — ثلاث دول وأربعة عوالم مختلفة. البرنامج الكامل والمسارات والشريك المحلي ونموذج الاستفسار."
       }
     }
   }
@@ -1239,7 +1004,7 @@ const T = {
     partner_lbl: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
     ed_tag: "Editor's Travel Selection", ed_h: "ავტორისეული პოსტები",
     ed_p: "„შერჩეული მოგზაურობები, განსაკუთრებული მიმართულებები და ავტორისეული ტურისტული ისტორიები.“",
-    ed_badge: "Featured Travel Experience", ed_cta: "აღმოაჩინეთ მოგზაურობა", ed_inline_open: "სრული სტატია გვერდზე",
+    ed_badge: "Featured Travel Experience", ed_cta: "აღმოაჩინეთ მოგზაურობა", ed_inline_open: "სრული ტურის ნახვა",
     bk_tag: "დაჯავშნა და კონტაქტი", bk_h: "მოგვწერეთ", bk_p: "შეავსეთ მოკლე ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
     dir_h: "პირდაპირი კონტაქტი", dir_p: "დაგვიკავშირდით პირდაპირ WhatsApp-ზე, ტელეფონით ან ელფოსტით.",
     copy: "კოპირება", copied: "დაკოპირდა",
@@ -1285,7 +1050,7 @@ const T = {
     partner_lbl: "East Africa Partner: Great Times Tours & Travel →",
     ed_tag: "Editor's Travel Selection", ed_h: "Editor's Travel Selection",
     ed_p: "“Curated journeys, signature destinations, and editorial travel stories.”",
-    ed_badge: "Featured Travel Experience", ed_cta: "Discover the Journey", ed_inline_open: "Read Full Article on Page",
+    ed_badge: "Featured Travel Experience", ed_cta: "Discover the Journey", ed_inline_open: "View Full Tour",
     bk_tag: "Booking & Contact", bk_h: "Get in Touch", bk_p: "Complete the short form and send via WhatsApp or email.",
     dir_h: "Direct Contact", dir_p: "Reach us directly via WhatsApp, phone or email.",
     copy: "Copy", copied: "Copied",
@@ -1331,7 +1096,7 @@ const T = {
     partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
     ed_tag: "Editor's Travel Selection", ed_h: "Авторские посты",
     ed_p: "«Отобранные путешествия, особые направления и авторские туристические истории.»",
-    ed_badge: "Featured Travel Experience", ed_cta: "Открыть путешествие", ed_inline_open: "Полная статья на странице",
+    ed_badge: "Featured Travel Experience", ed_cta: "Открыть путешествие", ed_inline_open: "Смотреть полный тур",
     bk_tag: "Заявка и контакты", bk_h: "Свяжитесь с нами", bk_p: "Заполните короткую форму и отправьте через WhatsApp или по электронной почте.",
     dir_h: "Прямые контакты", dir_p: "Свяжитесь с нами напрямую в WhatsApp, по телефону или по почте.",
     copy: "Копировать", copied: "Скопировано",
@@ -1377,7 +1142,7 @@ const T = {
     partner_lbl: "شريكنا في شرق أفريقيا: Great Times Tours & Travel ←",
     ed_tag: "Editor's Travel Selection", ed_h: "مختارات المحرر",
     ed_p: "«رحلات مختارة ووجهات مميزة وقصص سفر تحريرية.»",
-    ed_badge: "Featured Travel Experience", ed_cta: "اكتشف الرحلة", ed_inline_open: "المقال الكامل في الصفحة",
+    ed_badge: "Featured Travel Experience", ed_cta: "اكتشف الرحلة", ed_inline_open: "عرض الجولة الكاملة",
     bk_tag: "الحجز والتواصل", bk_h: "تواصل معنا", bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
     dir_h: "تواصل مباشر", dir_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
     copy: "نسخ", copied: "تم النسخ",
@@ -1485,69 +1250,12 @@ function populateTripSelect(dict) {
   if (prevVal) select.value = prevVal;
 }
 
-function buildEditorialArticleNodes(content) {
-  const frag = document.createDocumentFragment();
-  const leadP = document.createElement("p");
-  leadP.textContent = content.lead || "";
-  frag.appendChild(leadP);
-
-  (content.sections || []).forEach(sec => {
-    const h4 = document.createElement("h4");
-    h4.textContent = sec.heading;
-    frag.appendChild(h4);
-
-    if (Array.isArray(sec.paragraphs)) {
-      sec.paragraphs.forEach(txt => {
-        const p = document.createElement("p");
-        p.textContent = txt;
-        frag.appendChild(p);
-      });
-    }
-    if (Array.isArray(sec.items)) {
-      const ul = document.createElement("ul");
-      sec.items.forEach(item => {
-        const li = document.createElement("li");
-        li.textContent = item;
-        ul.appendChild(li);
-      });
-      frag.appendChild(ul);
-    }
-    if (Array.isArray(sec.postItems)) {
-      sec.postItems.forEach(txt => {
-        const p = document.createElement("p");
-        p.textContent = txt;
-        frag.appendChild(p);
-      });
-    }
-    if (sec.disclaimer) {
-      const disc = document.createElement("div");
-      disc.className = "editorial-disclaimer";
-      disc.textContent = sec.disclaimer;
-      frag.appendChild(disc);
-    }
-    if (sec.signoff) {
-      const sign = document.createElement("div");
-      sign.className = "editorial-signoff";
-      sign.textContent = sec.signoff;
-      frag.appendChild(sign);
-    }
-  });
-  return frag;
-}
-
 function renderEditorialSection(lang = currentLang) {
   const feature = EDITORIAL_FEATURES[0];
   const content = getEditorialContent(feature, lang);
   document.getElementById("edCardTitle").textContent = content.title || "";
   document.getElementById("edCardSub").textContent = content.subtitle || "";
   document.getElementById("edCardLead").textContent = content.lead || "";
-  document.getElementById("edDrawerSub").textContent = content.subtitle || "";
-  document.getElementById("edDrawerTitle").textContent = content.title || "";
-  const bodyEl = document.getElementById("eastAfricaArticleBody");
-  if (bodyEl) {
-    bodyEl.innerHTML = "";
-    bodyEl.appendChild(buildEditorialArticleNodes(content));
-  }
 }
 
 /* Mobile Menu */
@@ -1567,25 +1275,10 @@ const mImg = document.getElementById("mImg");
 const mMeta = document.getElementById("mMeta");
 const mTitle = document.getElementById("mTitle");
 const mDesc = document.getElementById("mDesc");
-const mRich = document.getElementById("mRich");
 
 function openDetailModal(type, key) {
   const dict = T[currentLang] || T.ka;
-  mRich.innerHTML = "";
-
-  if (type === "editorial") {
-    const feature = EDITORIAL_FEATURES.find(f => f.slug === key) || EDITORIAL_FEATURES[0];
-    const content = getEditorialContent(feature, currentLang);
-    mImg.src = feature.img;
-    mImg.alt = feature.imgAlt;
-    mImg.classList.add("show");
-    mMeta.textContent = `${content.badge || dict.ed_badge} · ${content.subtitle || ""}`;
-    mTitle.textContent = content.title || "";
-    mDesc.textContent = "";
-    mDesc.style.display = "none";
-    mRich.appendChild(buildEditorialArticleNodes(content));
-    selectedTripLabel = `${dict.trip_out}: ${content.title || ""}`;
-  } else if (type === "georgia") {
+  if (type === "georgia") {
     const item = GEORGIA_ROUTES.find(r => r.key === key);
     mImg.src = item ? item.img : "";
     mImg.alt = dict[`${key}_t`] || "";
@@ -1593,7 +1286,6 @@ function openDetailModal(type, key) {
     mMeta.textContent = dict[`${key}_m`] || "";
     mTitle.textContent = dict[`${key}_t`] || "";
     mDesc.textContent = dict[`${key}_d`] || "";
-    mDesc.style.display = "";
     selectedTripLabel = `${dict.trip_in}: ${dict[`${key}_t`] || ""}`;
   } else {
     const item = OUT_DESTS.find(d => d.key === key);
@@ -1603,7 +1295,6 @@ function openDetailModal(type, key) {
     mMeta.textContent = dict[`${key}_r`] || "";
     mTitle.textContent = dict[key] || "";
     mDesc.textContent = dict[`${key}_d`] || "";
-    mDesc.style.display = "";
     selectedTripLabel = `${dict.trip_out}: ${dict[key] || ""}`;
   }
   safeSet(STORAGE_TRIP, selectedTripLabel);
@@ -1615,24 +1306,6 @@ function closeDetailModal() {
   modal.classList.remove("open");
   modal.setAttribute("aria-hidden", "true");
 }
-
-document.getElementById("openEditorialModalBtn").addEventListener("click", () => {
-  openDetailModal("editorial", "east-africa-grand-odyssey");
-});
-
-const drawerEl = document.getElementById("eastAfricaArticleDrawer");
-const toggleDrawerBtn = document.getElementById("toggleEditorialInlineBtn");
-const closeDrawerBtn = document.getElementById("closeEditorialInlineBtn");
-
-function setEditorialDrawerOpen(open) {
-  drawerEl.classList.toggle("open", open);
-  drawerEl.setAttribute("aria-hidden", open ? "false" : "true");
-  toggleDrawerBtn.setAttribute("aria-expanded", open ? "true" : "false");
-  safeSet(STORAGE_DRAWER, open ? "1" : "0");
-}
-
-toggleDrawerBtn.addEventListener("click", () => setEditorialDrawerOpen(!drawerEl.classList.contains("open")));
-closeDrawerBtn.addEventListener("click", () => setEditorialDrawerOpen(false));
 
 document.addEventListener("click", e => {
   const card = e.target.closest("[data-modal-type]");
@@ -1711,9 +1384,6 @@ document.querySelectorAll("[data-lang]").forEach(btn => {
 });
 
 applyLang(currentLang);
-if (safeGet(STORAGE_DRAWER) === "1") {
-  setEditorialDrawerOpen(true);
-}
 </script>
 </body>
 </html>
