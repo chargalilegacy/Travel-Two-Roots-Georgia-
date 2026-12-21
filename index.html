@@ -658,16 +658,16 @@
 <body>
 
 <header>
-  <a class="logo" href="#top">
+  <a class="logo" href="#top" data-nav-section="#top">
     <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Logo">
     <span>Two Roots<small>Travel Georgia</small></span>
   </a>
   <nav aria-label="Primary">
-    <a href="#georgia" data-i="nav_in"></a>
-    <a href="#beyond" data-i="nav_out"></a>
+    <a href="#georgia" data-i="nav_in" data-nav-section="#georgia"></a>
+    <a href="#beyond" data-i="nav_out" data-nav-section="#beyond"></a>
     <a href="great-experience-east-africa.html" data-i="nav_ea"></a>
-    <a href="#news" data-i="nav_news"></a>
-    <a href="#book" data-i="nav_book"></a>
+    <a href="#news" data-i="nav_news" data-nav-section="#news"></a>
+    <a href="#book" data-i="nav_book" data-nav-section="#book"></a>
   </nav>
   <div class="header-right">
     <div class="langs" role="group" aria-label="Language">
@@ -681,11 +681,11 @@
 </header>
 
 <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-  <a href="#georgia" data-i="nav_in"></a>
-  <a href="#beyond" data-i="nav_out"></a>
+  <a href="#georgia" data-i="nav_in" data-nav-section="#georgia"></a>
+  <a href="#beyond" data-i="nav_out" data-nav-section="#beyond"></a>
   <a href="great-experience-east-africa.html" data-i="nav_ea"></a>
-  <a href="#news" data-i="nav_news"></a>
-  <a href="#book" data-i="nav_book"></a>
+  <a href="#news" data-i="nav_news" data-nav-section="#news"></a>
+  <a href="#book" data-i="nav_book" data-nav-section="#book"></a>
 </div>
 
 <main id="top">
@@ -697,11 +697,11 @@
         <h1 data-i="h1"></h1>
         <p class="lead" data-i="lead"></p>
         <div class="doors">
-          <a class="door" href="#georgia">
+          <a class="door" href="#georgia" data-nav-section="#georgia">
             <h3 data-i="d1_t"></h3>
             <span data-i="d1_d"></span>
           </a>
-          <a class="door" href="#beyond">
+          <a class="door" href="#beyond" data-nav-section="#beyond">
             <h3 data-i="d2_t"></h3>
             <span data-i="d2_d"></span>
           </a>
@@ -1258,7 +1258,7 @@ function renderEditorialSection(lang = currentLang) {
   document.getElementById("edCardLead").textContent = content.lead || "";
 }
 
-/* Mobile Menu */
+/* Mobile Menu + Section Anchor Navigation */
 const menuToggle = document.getElementById("menuToggle");
 const mobileNav = document.getElementById("mobileNav");
 function setMobileMenu(open) {
@@ -1267,7 +1267,19 @@ function setMobileMenu(open) {
   menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
 }
 menuToggle.addEventListener("click", () => setMobileMenu(!mobileNav.classList.contains("open")));
-mobileNav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMobileMenu(false)));
+
+document.querySelectorAll("[data-nav-section]").forEach(link => {
+  link.addEventListener("click", e => {
+    const selector = link.dataset.navSection;
+    const target = selector ? document.querySelector(selector) : null;
+    setMobileMenu(false);
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      try { history.replaceState(null, "", selector); } catch (_) {}
+    }
+  });
+});
 
 /* Modal logic */
 const modal = document.getElementById("detailModal");
