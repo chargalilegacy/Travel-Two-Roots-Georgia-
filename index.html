@@ -355,6 +355,23 @@
     .out .sec-head h2 { color: #fff; }
     .out .sec-head p { color: var(--light-mute); }
 
+    /* Video above International section heading */
+    .video-above-beyond {
+      margin-bottom: 32px;
+      border-radius: var(--r);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    }
+    .video-above-beyond video {
+      width: 100%;
+      max-height: 540px;
+      display: block;
+      object-fit: cover;
+      background: #0a1413;
+    }
+
     /* Private Aviation Section */
     .private-aviation {
       display: flex;
@@ -760,6 +777,12 @@
   <!-- MIDDLE EAST & EXOTIC AFRICA -->
   <section class="out" id="beyond">
     <div class="wrap">
+      <div class="video-above-beyond" aria-label="Great Times Travel video">
+        <video controls playsinline preload="metadata" poster="Screenshot_20261209_000414_ChatGPT.jpg">
+          <source src="Greattimes-Travel_20261222_3.mp4" type="video/mp4">
+        </video>
+      </div>
+
       <div class="sec-head">
         <span class="sec-tag" data-i="out_tag"></span>
         <h2 data-i="out_h"></h2>
