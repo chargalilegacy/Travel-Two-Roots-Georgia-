@@ -1,44 +1,59 @@
-# Two Roots Travel Georgia
+# Two Roots — International Advisory & Coordination
 
-**Website:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/  
-**Regional East Africa Page:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/great-experience-east-africa.html  
-**Dedicated Kenya 10-Day Page:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/kenya-10-days.html
+**Georgia · Middle East · East Africa**  
+*Connecting Places, People & Opportunities*
+
+GitHub Pages: `https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/`
 
 ---
 
 ## Overview
 
-Single-file static landing page (`index.html`) for **Two Roots Travel Georgia**, presenting private journeys across Georgia and personally planned itineraries to the Middle East and exotic Africa, integrated with the East Africa hub and dedicated Kenya 10-day experience.
+**Two Roots — International Advisory & Coordination** is an independent consultancy, research, and coordination platform connecting **Georgia**, the **Middle East**, and **East Africa**.
+
+This repository contains the revised `index.html` for `Travel-Two-Roots-Georgia`, updated from a direct tourism-sales / tour-operator positioning to an independent advisory and coordination model.
 
 ---
 
-## Key Features & Sections
+## Core Business & Payment Model
 
-- **Header & Localization:** Fixed navigation bar, responsive mobile drawer, and 4-language client-side switcher (`ka`, `en`, `ru`, `ar` with RTL support for Arabic) persisted in `localStorage` (`tworoots_lang`).
-- **Hero:** Dual entry points to Georgia routes (`#georgia`) and international destinations (`#beyond`), plus brand emblem.
-- **Georgia Routes (`#georgia`):** Interactive cards with detail modal (`psh`, `kaz`, `hrs`, `raf`, `hos`, `shat`) and four service pillars (local guide, experienced driver, warm welcome, personal planning).
-- **Middle East & Exotic Africa (`#beyond`):**
-  - Embedded partner video (`Greattimes-Travel_20261222_3.mp4`).
-  - **Private Aviation & Exclusive Travel** showcase block.
-  - Destination cards (`ken`, `uga`, `tan`, `egy`, `dub`, `jor`) with detail modal and booking handoff (`tworoots_selected_trip`).
-  - Local East Africa partner attribution: **Great Times Tours & Travel** (`https://greattimestravel.co.ke/`).
-- **Editorial Travel Selection (`#news`):** Featured card linking to `great-experience-east-africa.html`.
-- **Contact & Inquiry (`#book`):** Travel video, direct WhatsApp/Email copy buttons, and inquiry builder opening WhatsApp (`+995 599 42 67 82`) or `mailto:tworoots.travel.georgia@gmail.com`.
-- **Footer Links:** Chargali Legacy, Two Roots Natakhtari, and Chargali Select.
+- **Independent Consultancy Scope:** Two Roots provides destination research, individual itinerary advisory, business travel consultancy, cultural/regional insights, private aviation enquiry consultancy, and communication/coordination assistance.
+- **Independent Providers:** Third-party local providers remain responsible for delivering their own services (transport, guides, hospitality, equestrian/rafting activities, aviation operators).
+- **Direct Contracting & Payment:** Clients contract with and pay independent providers directly. Two Roots does not sell combined tourism packages or collect payment on behalf of local providers.
+- **No Operational or Regulatory Claims:** Two Roots does not operate tours, own/operate aircraft, supervise activities, or claim legal exemptions, licences, or government approvals.
 
 ---
 
-## Repository Pages
+## Key Updates in `index.html`
 
-| File | Purpose |
-|---|---|
-| `index.html` | Main multilingual landing page (Georgia routes, international destinations, editorial feature, contact form) |
-| `great-experience-east-africa.html` | Regional East Africa hub (Kenya, Uganda, Tanzania, Zanzibar, partner, FAQ, 4-step wizard) |
-| `kenya-10-days.html` | Dedicated 10-day / 9-night Kenya Safari & Ocean Experience page |
+- **SEO & Metadata:** Updated `<title>` to *Two Roots | International Advisory & Coordination*, meta description, and Open Graph tags (`og:title`, `og:description`, `og:type`, `og:url`) while keeping the GitHub Pages URL unchanged.
+- **Header & Hero:** Updated brand subtitle to *International Advisory & Coordination*, headline *ორი ფესვი. ერთი გზა.*, and positioning *Connecting Places, People & Opportunities*.
+- **Georgia Section (`#georgia`):** Rewrote all 6 destination cards (*Chargali & Vazha-Pshavela*, *Kazbegi*, *Horse Riding*, *Rafting*, *Traditional Hospitality*, *Mountain Routes & Regional Mobility*) as informational and independent-provider references, and replaced promotional staff claims with **Independent Local Resources** (5 pillars + business/payment model disclosure).
+- **Middle East & East Africa (`#beyond`):**
+  - Updated **Private Aviation & Exclusive Travel Advisory** wording.
+  - Reframed the 6 destination cards (*Kenya*, *Uganda*, *Tanzania*, *Egypt*, *Dubai*, *Jordan*) as regional insights and independent-provider references.
+  - Labeled **Great Times Tours & Travel** (`https://greattimestravel.co.ke/`) explicitly as *Independent Regional Partner — East Africa* with non-ownership disclosure.
+- **Editorial Feature (`#news`):** Reframed *East Africa — Regional Destination Insights* as an editorial destination-research overview linking to `great-experience-east-africa.html` without package-sales claims.
+- **Advisory Consultation Request (`#book`):** Replaced booking/guest/companion fields with:
+  - Full Name (`#fName`)
+  - Email / WhatsApp (`#fContact`)
+  - Area of Interest (`#fInterest` — 7 advisory options)
+  - Country or Region (`#fRegion`)
+  - Your Enquiry (`#fNote`)
+  - Buttons: *Request Consultation via WhatsApp* (`#sendWa`) and *Send Enquiry by Email* (`#sendMail`).
+- **Multilingual Consistency:** Applied the advisory positioning across **Georgian (`ka`)**, **English (`en`)**, **Russian (`ru`)**, and **Arabic (`ar` / RTL)** with `localStorage` persistence.
 
 ---
 
-## Verification Notes
+## Preserved Integrations & Assets
 
-- Confirm all referenced local images and MP4 files (`Screenshot_20261130_091925_ChatGPT.jpg`, `Greattimes-Travel_20261222_3.mp4`, `Screenshot_20261201_191014_Chrome.jpg`, etc.) exist in the repository root.
-- Test `ka`, `en`, `ru`, and `ar` (RTL) switching, modal-to-form prefill, and WhatsApp/Email inquiry links after publishing to GitHub Pages.
+- **Contact & Integrations:** WhatsApp (`wa.me/995599426782`), Email (`mailto:tworoots.travel.georgia@gmail.com`), clipboard copy buttons, modal detail viewer, and mobile navigation.
+- **Media & Links:** Preserved existing image/video assets, `great-experience-east-africa.html`, and footer links (*Chargali Legacy*, *Two Roots Natakhtari*, *Chargali Select*).
+
+---
+
+## Deployment
+
+1. Replace `index.html` in the `Travel-Two-Roots-Georgia-` repository root.
+2. Ensure all referenced images, videos, and `great-experience-east-africa.html` remain present in the repository root.
+3. Verify `ka`, `en`, `ru`, and `ar` switching, modal-to-form prefill, and WhatsApp/`mailto:` message formatting after deployment.
