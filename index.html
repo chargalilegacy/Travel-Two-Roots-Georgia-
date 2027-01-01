@@ -467,7 +467,7 @@
 
     .dest-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 18px;
     }
     .dest-card {
@@ -723,6 +723,7 @@
 
     @media (max-width: 1120px) {
       .pillars { grid-template-columns: repeat(3, 1fr); }
+      .dest-grid { grid-template-columns: repeat(3, 1fr); }
     }
     @media (max-width: 1040px) {
       nav { display: none; }
@@ -837,7 +838,7 @@
     </div>
   </section>
 
-  <!-- MIDDLE EAST & EAST AFRICA -->
+  <!-- MIDDLE EAST & AFRICA -->
   <section class="out" id="beyond">
     <div class="wrap">
       <div class="video-above-beyond" aria-label="Great Times Travel video">
@@ -1047,6 +1048,8 @@ const OUT_DESTS = [
   { key: "uga", img: "file_00000000311482119bb9a60fa70fd6ab.png" },
   { key: "tan", img: "file_000000009090821195a8fd0b1d17a9ba.png" },
   { key: "egy", img: "file_00000000488882119be3ce6b40bf8e3e.png" },
+  { key: "tun", img: "file_00000000488882119be3ce6b40bf8e3e.png" },
+  { key: "mar", img: "file_00000000a33c8211894fcb81bf6c32e8.png" },
   { key: "dub", img: "file_000000009eec82119b1fa3bf0834d77d.png" },
   { key: "jor", img: "file_00000000a33c8211894fcb81bf6c32e8.png" }
 ];
@@ -1082,21 +1085,21 @@ const EDITORIAL_FEATURES = [
 const T = {
   ka: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და აღმოსავლეთ აფრიკა", nav_ea: "აღმოსავლეთ აფრიკა", nav_news: "მიმოხილვები", nav_book: "კონსულტაცია",
+    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და აფრიკა", nav_ea: "აღმოსავლეთ აფრიკა", nav_news: "მიმოხილვები", nav_book: "კონსულტაცია",
     h1: "ორი ფესვი. ერთი გზა.",
-    lead: "საერთაშორისო საკონსულტაციო და კოორდინაციის მომსახურება საქართველოს, ახლო აღმოსავლეთისა და აღმოსავლეთ აფრიკის მიმართულებებით.",
+    lead: "საერთაშორისო საკონსულტაციო და კოორდინაციის მომსახურება საქართველოს, ახლო აღმოსავლეთისა და აფრიკის მიმართულებებით.",
     hero_model: "დამოუკიდებელი კვლევა, ინდივიდუალური მარშრუტების კონსულტაცია, საქმიანი მოგზაურობის რჩევები და კოორდინაციის მხარდაჭერა — ტურისტული პაკეტების პირდაპირი გაყიდვის გარეშე.",
     d1_t: "საქართველოს კვლევა", d1_d: "ჩარგალი, ყაზბეგი, კულტურული კონტექსტი და მომწოდებლების ცნობარი",
-    d2_t: "ახლო აღმოსავლეთი და აფრიკა", d2_d: "კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი და იორდანია",
+    d2_t: "ახლო აღმოსავლეთი და აფრიკა", d2_d: "კენია, უგანდა, ტანზანია, ეგვიპტე, ტუნისი, მაროკო, დუბაი და იორდანია",
     in_tag: "საქართველო", in_h: "მიმართულებების კვლევა საქართველოში",
-    in_p: "დააჭირეთ ბარათს რეგიონული ინფორმაციისა და დამოუკიდებელი მომწოდებლების კონტექსტის სანახავად.",
+    in_p: "გახსენით ბარათი რეგიონული ინფორმაციისა და დამოუკიდებელი მომწოდებლების კონტექსტის სანახავად.",
     psh_m: "ჩარგალი · ფშავ-ხევსურეთი", psh_t: "ჩარგალი და ვაჟა-ფშაველა",
     psh_d: "მიმართულების ინფორმაცია, კულტურული კონტექსტი, რეგიონული კვლევა და ფშავ-ხევსურეთის ბუნებრივი გარემოს მიმოხილვა.",
     kaz_m: "მაღალმთიანეთი", kaz_t: "ყაზბეგი",
     kaz_d: "ინფორმაცია მაღალმთიანი მიმართულებების, რეგიონული მარშრუტების, ლანდშაფტებისა და ადგილობრივი გადაადგილების პირობების შესახებ.",
     hrs_m: "მთის ბილიკები", hrs_t: "ცხენებით სეირნობა",
     hrs_d: "ინფორმაცია დამოუკიდებელი ადგილობრივი საცხენოსნო მომწოდებლებისა და ხელმისაწვდომი გამოცდილებების შესახებ. ნებისმიერ აქტივობას უზრუნველყოფს და მართავს შესაბამისი დამოუკიდებელი მომწოდებელი.",
-    raf_m: "მდინარე და ხეობა", hrs_raf_t: "ჯომარდობა", raf_t: "ჯომარდობა",
+    raf_m: "მდინარე და ხეობა", raf_t: "ჯომარდობა",
     raf_d: "ინფორმაცია დამოუკიდებელი ჯომარდობის მომწოდებლებისა და სამდინარო მიმართულებების შესახებ. Two Roots არ ახორციელებს ჯომარდობის ოპერირებას ან საოპერაციო ზედამხედველობას.",
     hos_m: "კულტურა და სუფრა", hos_t: "ტრადიციული მასპინძლობა",
     hos_d: "ინფორმაცია ქართული სამზარეულოს, ადგილობრივი ტრადიციებისა და დამოუკიდებელი სარესტორნო/სასტუმრო ობიექტების შესახებ.",
@@ -1110,14 +1113,16 @@ const T = {
     m4_t: "ინდივიდუალური მარშრუტის კვლევა", m4_d: "კონსულტაცია და რეგიონული სტრუქტურის დაგეგმვა.",
     m5_t: "კოორდინაციის მხარდაჭერა", m5_d: "საკომუნიკაციო და წინასწარი კოორდინაციის დახმარება.",
     model_disc: "Two Roots უზრუნველყოფს საკუთარ დამოუკიდებელ საკონსულტაციო, კვლევით და კოორდინაციის მომსახურებას. დამოუკიდებელი ადგილობრივი მომწოდებლები პასუხისმგებელნი არიან საკუთარი სერვისების მიწოდებაზე; კლიენტები მათთან პირდაპირ აფორმებენ ხელშეკრულებას და პირდაპირ უხდიან საფასურს. Two Roots არ ყიდის კომბინირებულ ტურისტულ პაკეტებს და არ აგროვებს გადახდებს ადგილობრივი მომწოდებლების სახელით.",
-    out_tag: "საერთაშორისო მიმართულებები", out_h: "ახლო აღმოსავლეთი და აღმოსავლეთ აფრიკა — მიმართულებების მიმოხილვა",
-    out_p: "გაეცანით მიმართულებების ინფორმაციას, რეგიონულ კონტექსტსა და დამოუკიდებელ ადგილობრივ რესურსებს ახლო აღმოსავლეთსა და აღმოსავლეთ აფრიკაში. Two Roots უზრუნველყოფს ინდივიდუალურ კვლევასა და საკონსულტაციო დახმარებას თითოეული კლიენტის ინტერესების შესაბამისად.",
+    out_tag: "საერთაშორისო მიმართულებები", out_h: "ახლო აღმოსავლეთი და აფრიკა — მიმართულებების მიმოხილვა",
+    out_p: "გაეცანით მიმართულებების ინფორმაციას, რეგიონულ კონტექსტსა და დამოუკიდებელ ადგილობრივ რესურსებს ახლო აღმოსავლეთსა და აფრიკაში. Two Roots უზრუნველყოფს ინდივიდუალურ კვლევასა და საკონსულტაციო დახმარებას თითოეული კლიენტის ინტერესების შესაბამისად.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "კერძო ავიაციის კვლევა, მარშრუტების ინფორმაცია, საკონსულტაციო რჩევები და კოორდინაციის დახმარება ინდივიდუალური საერთაშორისო მოთხოვნებისთვის. Two Roots არ ახორციელებს საჰაერო ხომალდების ფლობას, ოპერირებას ან ჩარტერული რეისების გაყიდვას.",
     ken: "კენია", ken_d: "მიმართულების კვლევა, რეგიონული ცოდნა, ბუნებრივი პარკების ინფორმაცია და დამოუკიდებელი ადგილობრივი მომწოდებლების მითითებები.", ken_r: "აღმოსავლეთ აფრიკა",
     uga: "უგანდა", uga_d: "რეგიონული კვლევა, ლანდშაფტებისა და ტბების მიმოხილვა და დამოუკიდებელი ადგილობრივი რესურსები.", uga_r: "აღმოსავლეთ აფრიკა",
     tan: "ტანზანია", tan_d: "სამოგზაურო ინფორმაცია, სავანისა და სანაპირო რეგიონების კვლევა და პარტნიორების ცნობარი.", tan_r: "აღმოსავლეთ აფრიკა",
     egy: "ეგვიპტე", egy_d: "ისტორიული კონტექსტი, რეგიონული კვლევა და დამოუკიდებელი მომწოდებლების საინფორმაციო მითითებები.", egy_r: "ჩრდილოეთ აფრიკა",
+    tun: "ტუნისი", tun_d: "რეგიონული კვლევა, ხმელთაშუაზღვისპირა და კულტურული კონტექსტი და დამოუკიდებელი მომწოდებლების მითითებები.", tun_r: "ჩრდილოეთ აფრიკა",
+    mar: "მაროკო", mar_d: "მიმართულების კვლევა, ისტორიული ქალაქებისა და ატლასის რეგიონის ინფორმაცია და დამოუკიდებელი რესურსები.", mar_r: "ჩრდილოეთ აფრიკა",
     dub: "დუბაი", dub_d: "საქმიანი მოგზაურობის კვლევა, რეგიონული ინფორმაცია და დამოუკიდებელი ადგილობრივი კონტაქტების კონტექსტი.", dub_r: "ახლო აღმოსავლეთი",
     jor: "იორდანია", jor_d: "კულტურული კვლევა, მარშრუტების ინფორმაცია და რეგიონული რესურსების მიმოხილვა.", jor_r: "ახლო აღმოსავლეთი",
     out_more: "მიმოხილვა →",
@@ -1134,29 +1139,22 @@ const T = {
     lbl_name: "სრული სახელი", ph_name: "თქვენი სახელი და გვარი",
     lbl_contact: "ელფოსტა / WhatsApp", ph_contact: "email@example.com ან +995...",
     lbl_interest: "ინტერესის სფერო",
-    lbl_region: "ქვეყანა ან რეგიონი", ph_region: "მაგ.: საქართველო, კენია, დუბაი, იორდანია",
+    lbl_region: "ქვეყანა ან რეგიონი", ph_region: "მაგ.: საქართველო, კენია, ტუნისი, მაროკო, დუბაი",
     lbl_note: "თქვენი მოთხოვნა", ph_note: "აღწერეთ რა სახის კვლევა, კონსულტაცია ან კოორდინაცია გესაჭიროებათ...",
     form_notice: "ფორმა განკუთვნილია მხოლოდ საკონსულტაციო მოთხოვნებისთვის და არ წარმოადგენს ტურის დაჯავშნას ან გადახდის მიღებას.",
-    int_dest: "Destination Research",
-    int_indiv: "Individual Travel Advisory",
-    int_biz: "Business Travel Advisory",
-    int_mob: "Regional Mobility Information",
-    int_av: "Private Aviation Advisory",
-    int_cult: "Cultural & Destination Insights",
-    int_part: "International Partner Connections",
     btn_wa: "კონსულტაციის მოთხოვნა WhatsApp-ით", btn_mail: "მოთხოვნის გაგზავნა ელფოსტით",
     m_book: "კონსულტაციის მოთხოვნა", m_close: "დახურვა", foot: "© 2026 Two Roots — International Advisory & Coordination"
   },
   en: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "Georgia", nav_out: "Middle East & East Africa", nav_ea: "East Africa", nav_news: "Insights", nav_book: "Advisory",
+    nav_in: "Georgia", nav_out: "Middle East & Africa", nav_ea: "East Africa", nav_news: "Insights", nav_book: "Advisory",
     h1: "Two roots. One journey.",
-    lead: "Independent international advisory and coordination connecting Georgia, the Middle East and East Africa.",
+    lead: "Independent international advisory and coordination connecting Georgia, the Middle East and Africa.",
     hero_model: "Destination research, individual itinerary advisory, business travel consultancy and coordination assistance — without selling combined tour packages.",
     d1_t: "Georgia Research", d1_d: "Chargali, Kazbegi, cultural context & provider references",
-    d2_t: "Middle East & East Africa", d2_d: "Kenya, Uganda, Tanzania, Egypt, Dubai & Jordan",
+    d2_t: "Middle East & Africa", d2_d: "Kenya, Uganda, Tanzania, Egypt, Tunisia, Morocco, Dubai & Jordan",
     in_tag: "Georgia", in_h: "Destination Information: Georgia",
-    in_p: "Select any card to review destination information, regional context and independent-provider references.",
+    in_p: "Open a card to review regional information and independent-provider context.",
     psh_m: "Chargali · Pshav-Khevsureti", psh_t: "Chargali & Vazha-Pshavela",
     psh_d: "Destination information, cultural background, regional research and insights into the natural environment of Pshavi-Khevsureti.",
     kaz_m: "High Mountains", kaz_t: "Kazbegi",
@@ -1177,14 +1175,16 @@ const T = {
     m4_t: "Individual itinerary research", m4_d: "Advisory structuring aligned with your interests.",
     m5_t: "Regional information & coordination", m5_d: "Communication and preliminary coordination assistance.",
     model_disc: "Two Roots provides its own independent consultancy, research and coordination services. Independent local providers are responsible for delivering their own services; clients contract with and pay independent providers directly. Two Roots does not sell combined tourism packages or collect payment on behalf of local tourism providers.",
-    out_tag: "International Destinations", out_h: "Middle East & East Africa — Destination Insights",
-    out_p: "Explore destination information, regional insights and independent local resources across the Middle East and East Africa. Two Roots provides individual research and advisory assistance according to each client's interests.",
+    out_tag: "International Destinations", out_h: "Middle East & Africa — Destination Insights",
+    out_p: "Open a card to review destination information, regional insights and independent local resources across the Middle East and Africa. Two Roots provides individual research and advisory assistance according to each client's interests.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "Private aviation research, route information, travel consultancy and coordination assistance for individual international travel requirements. Two Roots does not own aircraft, operate flights or sell charters.",
     ken: "Kenya", ken_d: "Destination research, regional knowledge, travel information and independent local-provider references.", ken_r: "East Africa",
     uga: "Uganda", uga_d: "Regional research, landscape and lake information, and independent local-provider references.", uga_r: "East Africa",
     tan: "Tanzania", tan_d: "Destination research, savanna and coastal information, and independent local references.", tan_r: "East Africa",
     egy: "Egypt", egy_d: "Historical context, destination research and independent local-provider references.", egy_r: "North Africa",
+    tun: "Tunisia", tun_d: "Regional research, Mediterranean and cultural context, and independent local-provider references.", tun_r: "North Africa",
+    mar: "Morocco", mar_d: "Destination research, historic cities and Atlas region information, and independent local references.", mar_r: "North Africa",
     dub: "Dubai", dub_d: "Business travel research, regional insights and independent local-provider references.", dub_r: "Middle East",
     jor: "Jordan", jor_d: "Cultural research, route information and independent regional-provider references.", jor_r: "Middle East",
     out_more: "Read overview →",
@@ -1201,29 +1201,22 @@ const T = {
     lbl_name: "Full Name", ph_name: "Your full name",
     lbl_contact: "Email / WhatsApp", ph_contact: "name@example.com or +995...",
     lbl_interest: "Area of Interest",
-    lbl_region: "Country or Region", ph_region: "e.g. Georgia, Kenya, Dubai, Jordan",
+    lbl_region: "Country or Region", ph_region: "e.g. Georgia, Kenya, Tunisia, Morocco, Dubai",
     lbl_note: "Your Enquiry", ph_note: "Describe the research, consultancy or coordination assistance you need...",
     form_notice: "This form is for advisory enquiries only. It does not reserve a tour, confirm travel dates, book a package or collect payment.",
-    int_dest: "Destination Research",
-    int_indiv: "Individual Travel Advisory",
-    int_biz: "Business Travel Advisory",
-    int_mob: "Regional Mobility Information",
-    int_av: "Private Aviation Advisory",
-    int_cult: "Cultural & Destination Insights",
-    int_part: "International Partner Connections",
     btn_wa: "Request Consultation via WhatsApp", btn_mail: "Send Enquiry by Email",
     m_book: "Request Advisory", m_close: "Close", foot: "© 2026 Two Roots — International Advisory & Coordination"
   },
   ru: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "Грузия", nav_out: "Ближний Восток и Восточная Африка", nav_ea: "Восточная Африка", nav_news: "Обзоры", nav_book: "Консультация",
+    nav_in: "Грузия", nav_out: "Ближний Восток и Африка", nav_ea: "Восточная Африка", nav_news: "Обзоры", nav_book: "Консультация",
     h1: "Два корня. Один путь.",
-    lead: "Международные консультационные и координационные услуги по направлениям Грузии, Ближнего Востока и Восточной Африки.",
+    lead: "Международные консультационные и координационные услуги по направлениям Грузии, Ближнего Востока и Африки.",
     hero_model: "Исследование направлений, консультации по маршрутам, деловые поездки и координационная поддержка — без прямых продаж готовых турпакетов.",
     d1_t: "Исследование Грузии", d1_d: "Чаргали, Казбеги, культурный контекст и справки о поставщиках",
-    d2_t: "Ближний Восток и Африка", d2_d: "Кения, Уганда, Танзания, Египет, Дубай и Иордания",
+    d2_t: "Ближний Восток и Африка", d2_d: "Кения, Уганда, Танзания, Египет, Тунис, Марокко, Дубай и Иордания",
     in_tag: "Грузия", in_h: "Информация о направлениях: Грузия",
-    in_p: "Нажмите на карточку, чтобы ознакомиться с региональной информацией и упоминаниями независимых поставщиков.",
+    in_p: "Откройте карточку, чтобы просмотреть региональную информацию и контекст независимых поставщиков.",
     psh_m: "Чаргали · Пшав-Хевсурети", psh_t: "Чаргали и Важа Пшавела",
     psh_d: "Информация о направлении, культурный контекст, региональные исследования и обзор природной среды Пшав-Хевсурети.",
     kaz_m: "Высокогорье", kaz_t: "Казбеги",
@@ -1244,14 +1237,16 @@ const T = {
     m4_t: "Исследование маршрута", m4_d: "Консультационная проработка под ваши задачи.",
     m5_t: "Координационная помощь", m5_d: "Коммуникационная и предварительная координация.",
     model_disc: "Two Roots оказывает собственные независимые консультационные, исследовательские и координационные услуги. Независимые местные поставщики несут ответственность за свои услуги; клиенты заключают договоры и оплачивают их напрямую. Two Roots не продаёт комбинированные турпакеты и не принимает оплату от имени местных поставщиков.",
-    out_tag: "Международные направления", out_h: "Ближний Восток и Восточная Африка — обзор направлений",
-    out_p: "Изучайте информацию о направлениях, региональные обзоры и независимые местные ресурсы на Ближнем Востоке и в Восточной Африке. Two Roots предоставляет индивидуальные исследования и консультации с учётом интересов клиента.",
+    out_tag: "Международные направления", out_h: "Ближний Восток и Африка — обзор направлений",
+    out_p: "Откройте карточку, чтобы просмотреть информацию о направлениях, региональные обзоры и независимые местные ресурсы на Ближнем Востоке и в Африке. Two Roots предоставляет индивидуальные исследования и консультации с учётом интересов клиента.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "Исследования в сфере частной авиации, информация о маршрутах, консультации и координационная помощь для индивидуальных международных запросов. Two Roots не владеет воздушными судами и не продаёт чартеры.",
     ken: "Кения", ken_d: "Исследование направления, региональные знания, справочная информация и упоминания независимых местных поставщиков.", ken_r: "Восточная Африка",
     uga: "Уганда", uga_d: "Региональные исследования, обзор ландшафтов и озёр, ссылки на независимых местных поставщиков.", uga_r: "Восточная Африка",
     tan: "Танзания", tan_d: "Информация о направлении, обзор саванны и побережья, независимые местные справки.", tan_r: "Восточная Африка",
     egy: "Египет", egy_d: "Исторический контекст, исследование направления и справочные ссылки на местных поставщиков.", egy_r: "Северная Африка",
+    tun: "Тунис", tun_d: "Региональные исследования, средиземноморский и культурный контекст, ссылки на независимых поставщиков.", tun_r: "Северная Африка",
+    mar: "Марокко", mar_d: "Исследование направления, исторические города и регион Атласа, независимые местные справки.", mar_r: "Северная Африка",
     dub: "Дубай", dub_d: "Исследование деловых поездок, региональный контекст и ссылки на независимых поставщиков.", dub_r: "Ближний Восток",
     jor: "Иордания", jor_d: "Культурные исследования, информация о маршрутах и независимые региональные ресурсы.", jor_r: "Ближний Восток",
     out_more: "Обзор →",
@@ -1268,29 +1263,22 @@ const T = {
     lbl_name: "Полное имя", ph_name: "Ваше имя и фамилия",
     lbl_contact: "Email / WhatsApp", ph_contact: "name@example.com или +995...",
     lbl_interest: "Сфера интереса",
-    lbl_region: "Страна или регион", ph_region: "Напр.: Грузия, Кения, Дубай, Иордания",
+    lbl_region: "Страна или регион", ph_region: "Напр.: Грузия, Кения, Тунис, Марокко, Дубай",
     lbl_note: "Ваш запрос", ph_note: "Опишите требуемое исследование, консультацию или координацию...",
     form_notice: "Форма предназначена только для консультационных запросов и не является бронированием тура или приёмом оплаты.",
-    int_dest: "Destination Research",
-    int_indiv: "Individual Travel Advisory",
-    int_biz: "Business Travel Advisory",
-    int_mob: "Regional Mobility Information",
-    int_av: "Private Aviation Advisory",
-    int_cult: "Cultural & Destination Insights",
-    int_part: "International Partner Connections",
     btn_wa: "Запросить консультацию в WhatsApp", btn_mail: "Отправить запрос по Email",
     m_book: "Запросить консультацию", m_close: "Закрыть", foot: "© 2026 Two Roots — International Advisory & Coordination"
   },
   ar: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "جورجيا", nav_out: "الشرق الأوسط وشرق أفريقيا", nav_ea: "شرق أفريقيا", nav_news: "رؤى الوجهات", nav_book: "الاستشارة",
+    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا", nav_ea: "شرق أفريقيا", nav_news: "رؤى الوجهات", nav_book: "الاستشارة",
     h1: "جذران. رحلة واحدة.",
-    lead: "خدمات استشارية وتنسيقية دولية مستقلة تربط جورجيا والشرق الأوسط وشرق أفريقيا.",
+    lead: "خدمات استشارية وتنسيقية دولية مستقلة تربط جورجيا والشرق الأوسط وأفريقيا.",
     hero_model: "أبحاث الوجهات، واستشارات المسارات الفردية، واستشارات سفر الأعمال، ودعم التنسيق — دون بيع باقات سياحية متكاملة مباشرة.",
     d1_t: "أبحاث جورجيا", d1_d: "تشارغالي وكازبيغي والسياق الثقافي ومراجع المزودين",
-    d2_t: "الشرق الأوسط وشرق أفريقيا", d2_d: "كينيا وأوغندا وتنزانيا ومصر ودبي والأردن",
+    d2_t: "الشرق الأوسط وأفريقيا", d2_d: "كينيا وأوغندا وتنزانيا ومصر وتونس والمغرب ودبي والأردن",
     in_tag: "جورجيا", in_h: "معلومات الوجهات: جورجيا",
-    in_p: "اختر أي بطاقة للاطلاع على معلومات الوجهة والسياق الإقليمي ومراجع المزودين المستقلين.",
+    in_p: "افتح البطاقة للاطلاع على المعلومات الإقليمية وسياق المزودين المستقلين.",
     psh_m: "تشارغالي · بشاف-خيفسوريتي", psh_t: "تشارغالي وفاجا بشافيلا",
     psh_d: "معلومات عن الوجهة، وخلفية ثقافية، وأبحاث إقليمية، ورؤى حول البيئة الطبيعية في بشاف-خيفسوريتي.",
     kaz_m: "المرتفعات", kaz_t: "كازبيغي",
@@ -1311,14 +1299,16 @@ const T = {
     m4_t: "أبحاث المسار الفردي", m4_d: "هيكلة استشارية وفق اهتماماتك.",
     m5_t: "المعلومات والتنسيق الإقليمي", m5_d: "مساعدة في التواصل والتنسيق الأولي.",
     model_disc: "تقدم Two Roots خدماتها المستقلة في الاستشارة والبحث والتنسيق. يتولى المزودون المحليون المستقلون تقديم خدماتهم ويتعاقد العملاء معهم ويدفعون لهم مباشرة. لا تبيع Two Roots باقات سياحية مجمعة ولا تحصل مدفوعات نيابة عن المزودين المحليين.",
-    out_tag: "الوجهات الدولية", out_h: "الشرق الأوسط وشرق أفريقيا — رؤى الوجهات",
-    out_p: "استكشف معلومات الوجهات والرؤى الإقليمية والموارد المحلية المستقلة عبر الشرق الأوسط وشرق أفريقيا. تقدم Two Roots أبحاثاً فردية ومساعدة استشارية وفق اهتمامات كل عميل.",
+    out_tag: "الوجهات الدولية", out_h: "الشرق الأوسط وأفريقيا — رؤى الوجهات",
+    out_p: "افتح البطاقة للاطلاع على معلومات الوجهات والرؤى الإقليمية والموارد المحلية المستقلة عبر الشرق الأوسط وأفريقيا. تقدم Two Roots أبحاثاً فردية ومساعدة استشارية وفق اهتمامات كل عميل.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "أبحاث الطيران الخاص ومعلومات المسارات والاستشارات ومساعدة التنسيق للمتطلبات الدولية الفردية. لا تمتلك Two Roots طائرات أو تشغل رحلات أو تبيع رحلات عارضة.",
     ken: "كينيا", ken_d: "أبحاث الوجهة والمعرفة الإقليمية ومعلومات السفر ومراجع المزودين المحليين المستقلين.", ken_r: "شرق أفريقيا",
     uga: "أوغندا", uga_d: "أبحاث إقليمية ومعلومات عن المناظر والبحيرات ومراجع لمزودين مستقلين.", uga_r: "شرق أفريقيا",
     tan: "تنزانيا", tan_d: "أبحاث الوجهة ومعلومات السافانا والساحل ومراجع محلية مستقلة.", tan_r: "شرق أفريقيا",
     egy: "مصر", egy_d: "سياق تاريخي وأبحاث للوجهة ومراجع لمزودين محليين مستقلين.", egy_r: "شمال أفريقيا",
+    tun: "تونس", tun_d: "أبحاث إقليمية وسياق متوسطي وثقافي ومراجع لمزودين مستقلين.", tun_r: "شمال أفريقيا",
+    mar: "المغرب", mar_d: "أبحاث الوجهة ومعلومات عن المدن التاريخية والأطلس ومراجع محلية مستقلة.", mar_r: "شمال أفريقيا",
     dub: "دبي", dub_d: "أبحاث سفر الأعمال والرؤى الإقليمية ومراجع المزودين المحليين المستقلين.", dub_r: "الشرق الأوسط",
     jor: "الأردن", jor_d: "أبحاث ثقافية ومعلومات المسارات ومراجع إقليمية مستقلة.", jor_r: "الشرق الأوسط",
     out_more: "عرض النظرة ←",
@@ -1335,16 +1325,9 @@ const T = {
     lbl_name: "الاسم الكامل", ph_name: "الاسم الكامل",
     lbl_contact: "البريد الإلكتروني / واتساب", ph_contact: "name@example.com أو +995...",
     lbl_interest: "مجال الاهتمام",
-    lbl_region: "الدولة أو المنطقة", ph_region: "مثال: جورجيا، كينيا، دبي، الأردن",
+    lbl_region: "الدولة أو المنطقة", ph_region: "مثال: جورجيا، كينيا، تونس، المغرب، دبي",
     lbl_note: "استفسارك", ph_note: "صف البحث أو الاستشارة أو التنسيق الذي تحتاجه...",
     form_notice: "هذا النموذج مخصص للاستفسارات الاستشارية فقط، ولا يمثل حجز جولة أو تحصيل مدفوعات.",
-    int_dest: "Destination Research",
-    int_indiv: "Individual Travel Advisory",
-    int_biz: "Business Travel Advisory",
-    int_mob: "Regional Mobility Information",
-    int_av: "Private Aviation Advisory",
-    int_cult: "Cultural & Destination Insights",
-    int_part: "International Partner Connections",
     btn_wa: "طلب استشارة عبر واتساب", btn_mail: "إرسال الاستفسار بالبريد",
     m_book: "طلب استشارة", m_close: "إغلاق", foot: "© 2026 Two Roots — International Advisory & Coordination"
   }
@@ -1387,7 +1370,7 @@ function applyLang(lang) {
 
   renderGeorgiaCards(dict);
   renderDestCards(dict);
-  populateInterestSelect(dict);
+  populateInterestSelect();
   renderEditorialSection(currentLang);
 }
 
@@ -1433,7 +1416,7 @@ function renderDestCards(dict) {
   }).join("");
 }
 
-function populateInterestSelect(dict) {
+function populateInterestSelect() {
   const select = document.getElementById("fInterest");
   const prevVal = select.value;
   const options = [
