@@ -4,8 +4,12 @@
   <meta name="google-site-verification" content="EKtzLUUIFb171YRPf-fmQpMjeMGwP_SbsoS4cINYA4E" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Two Roots Travel Georgia</title>
-  <meta name="description" content="კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.">
+  <title>Two Roots | International Advisory &amp; Coordination</title>
+  <meta name="description" content="Independent destination research, travel consultancy and international coordination connecting Georgia, the Middle East and East Africa.">
+  <meta property="og:title" content="Two Roots | International Advisory &amp; Coordination">
+  <meta property="og:description" content="Independent destination research, travel consultancy and international coordination connecting Georgia, the Middle East and East Africa.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/">
   <meta name="theme-color" content="#142625">
   <link rel="icon" href="Screenshot_20261130_091925_ChatGPT.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -196,14 +200,28 @@
       font-size: clamp(40px, 6vw, 78px);
       line-height: 1.1;
       font-weight: 700;
-      margin-bottom: 20px;
+      margin-bottom: 14px;
       color: #fff;
+    }
+    .hero-pos {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      margin-bottom: 14px;
     }
     .hero p.lead {
       font-size: clamp(17px, 1.75vw, 19px);
       color: var(--light-mute);
-      max-width: 560px;
-      margin-bottom: 34px;
+      max-width: 600px;
+      margin-bottom: 14px;
+    }
+    .hero p.model-note {
+      font-size: 14.5px;
+      color: rgba(246, 248, 247, 0.68);
+      max-width: 600px;
+      margin-bottom: 30px;
     }
     .doors {
       display: grid;
@@ -255,7 +273,7 @@
     /* Sections */
     section { padding: 96px 4%; }
     .wrap { max-width: 1240px; margin: 0 auto; }
-    .sec-head { max-width: 720px; margin-bottom: 48px; }
+    .sec-head { max-width: 760px; margin-bottom: 48px; }
     .sec-tag {
       display: inline-block;
       font-size: 12px;
@@ -334,21 +352,35 @@
       color: var(--gold-lt);
     }
 
-    /* Pillars */
+    /* Independent Local Resources */
+    .resources-wrap { margin-top: 52px; }
+    .resources-head { max-width: 720px; margin-bottom: 24px; }
+    .resources-head h3 { font-family: var(--serif); font-size: clamp(24px, 3vw, 32px); color: var(--ink); margin-bottom: 6px; }
+    .resources-head p { font-size: 15.5px; color: var(--mute); }
     .pillars {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      margin-top: 44px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
     }
     .pillar {
       background: var(--card);
-      padding: 22px;
+      padding: 20px;
       border-radius: var(--r);
       border: 1px solid rgba(21, 35, 34, 0.08);
     }
-    .pillar strong { display: block; font-family: var(--serif); font-size: 18px; color: var(--ink); margin-bottom: 6px; }
-    .pillar span { font-size: 14px; color: var(--mute); display: block; }
+    .pillar strong { display: block; font-family: var(--serif); font-size: 17px; color: var(--ink); margin-bottom: 6px; }
+    .pillar span { font-size: 13.5px; color: var(--mute); display: block; }
+    .model-disclosure {
+      margin-top: 22px;
+      padding: 18px 22px;
+      border-radius: var(--r);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-inline-start: 3px solid var(--gold);
+      color: var(--mute);
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
 
     /* Outbound Section */
     .out { background: var(--bg); color: var(--light); }
@@ -493,7 +525,7 @@
       border-inline-start: 3px solid var(--gold);
       color: var(--light-mute);
       font-size: 15px;
-      max-width: 780px;
+      max-width: 820px;
     }
 
     .partner-box {
@@ -502,7 +534,7 @@
       border-radius: var(--r);
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--line);
-      max-width: 480px;
+      max-width: 540px;
     }
     .partner-img {
       width: 100%;
@@ -511,6 +543,14 @@
       border-radius: var(--r-sm);
       margin-bottom: 14px;
       border: 1px solid var(--line);
+    }
+    .partner-role {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      margin-bottom: 6px;
     }
     .partner-link {
       display: inline-flex;
@@ -521,6 +561,12 @@
       color: var(--gold-lt);
     }
     .partner-link:hover { color: #fff; text-decoration: underline; }
+    .partner-note {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--light-mute);
+      line-height: 1.55;
+    }
 
     /* Editorial Travel Features (#news) */
     .editorial-wrap { display: grid; gap: 24px; }
@@ -586,7 +632,7 @@
       background: #0a1413;
     }
 
-    /* Contact & Simple Form */
+    /* Contact & Advisory Form */
     .contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 36px; align-items: start; }
     .contact-box { background: var(--bg); color: var(--light); padding: 32px; border-radius: var(--r); border: 1px solid var(--line); }
     .contact-box h3 { font-family: var(--serif); font-size: 24px; color: var(--gold-lt); margin-bottom: 10px; }
@@ -617,13 +663,17 @@
       border: 1px solid rgba(21, 35, 34, 0.18); background: #fafbfa; color: var(--ink); font-size: 14.5px;
     }
     .f-field input:focus, .f-field select:focus, .f-field textarea:focus { outline: none; border-color: var(--gold); background: #fff; }
-    .f-field textarea { min-height: 84px; resize: vertical; }
+    .f-field textarea { min-height: 96px; resize: vertical; }
 
-    .check-row {
-      display: flex; align-items: center; gap: 10px;
-      padding: 10px 14px; border-radius: var(--r-sm); background: #f4f6f4; font-size: 14px; cursor: pointer;
+    .form-notice {
+      font-size: 13px;
+      color: var(--mute);
+      background: #f4f6f4;
+      border-inline-start: 3px solid var(--gold);
+      padding: 10px 14px;
+      border-radius: var(--r-sm);
+      line-height: 1.55;
     }
-    .check-row input { width: 17px; height: 17px; accent-color: var(--bg); }
 
     .f-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
     .btn {
@@ -671,6 +721,9 @@
     }
     .foot-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--bg); }
 
+    @media (max-width: 1120px) {
+      .pillars { grid-template-columns: repeat(3, 1fr); }
+    }
     @media (max-width: 1040px) {
       nav { display: none; }
       .menu-btn { display: inline-flex; }
@@ -699,7 +752,7 @@
 <header>
   <a class="logo" href="#top" data-nav-section="#top">
     <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Logo">
-    <span>Two Roots<small>Travel Georgia</small></span>
+    <span>Two Roots<small>International Advisory &amp; Coordination</small></span>
   </a>
   <nav aria-label="Primary">
     <a href="#georgia" data-i="nav_in" data-nav-section="#georgia"></a>
@@ -734,7 +787,9 @@
       <div>
         <div class="kicker" data-i="kicker"></div>
         <h1 data-i="h1"></h1>
+        <div class="hero-pos">TWO ROOTS · INTERNATIONAL ADVISORY &amp; COORDINATION</div>
         <p class="lead" data-i="lead"></p>
+        <p class="model-note" data-i="hero_model"></p>
         <div class="doors">
           <a class="door" href="#georgia" data-nav-section="#georgia">
             <h3 data-i="d1_t"></h3>
@@ -765,16 +820,24 @@
 
       <div class="cards-grid" id="georgiaGrid"></div>
 
-      <div class="pillars">
-        <div class="pillar"><strong data-i="m1_t"></strong><span data-i="m1_d"></span></div>
-        <div class="pillar"><strong data-i="m2_t"></strong><span data-i="m2_d"></span></div>
-        <div class="pillar"><strong data-i="m3_t"></strong><span data-i="m3_d"></span></div>
-        <div class="pillar"><strong data-i="m4_t"></strong><span data-i="m4_d"></span></div>
+      <div class="resources-wrap">
+        <div class="resources-head">
+          <h3 data-i="res_h"></h3>
+          <p data-i="res_p"></p>
+        </div>
+        <div class="pillars">
+          <div class="pillar"><strong data-i="m1_t"></strong><span data-i="m1_d"></span></div>
+          <div class="pillar"><strong data-i="m2_t"></strong><span data-i="m2_d"></span></div>
+          <div class="pillar"><strong data-i="m3_t"></strong><span data-i="m3_d"></span></div>
+          <div class="pillar"><strong data-i="m4_t"></strong><span data-i="m4_d"></span></div>
+          <div class="pillar"><strong data-i="m5_t"></strong><span data-i="m5_d"></span></div>
+        </div>
+        <div class="model-disclosure" data-i="model_disc"></div>
       </div>
     </div>
   </section>
 
-  <!-- MIDDLE EAST & EXOTIC AFRICA -->
+  <!-- MIDDLE EAST & EAST AFRICA -->
   <section class="out" id="beyond">
     <div class="wrap">
       <div class="video-above-beyond" aria-label="Great Times Travel video">
@@ -789,23 +852,20 @@
         <p data-i="out_p"></p>
       </div>
 
-      <!-- PRIVATE AVIATION SECTION -->
-      <section class="private-aviation" aria-label="Private Aviation and Exclusive Travel">
+      <!-- PRIVATE AVIATION ADVISORY SECTION -->
+      <section class="private-aviation" aria-label="Private Aviation and Exclusive Travel Advisory">
         <div class="private-aviation-image">
           <img
             src="https://raw.githubusercontent.com/chargalilegacy/Two-Roots-Travel-Georgia/main/Screenshot_20261209_000414_ChatGPT.jpg"
-            alt="Private aviation and exclusive travel"
+            alt="Private aviation and exclusive travel advisory"
             loading="lazy"
           />
         </div>
 
         <div class="private-aviation-content">
-          <span data-i="av_tag">EXCLUSIVE TRAVEL EXPERIENCE</span>
-          <h2 data-i="av_h">Private Aviation &amp; Exclusive Travel</h2>
-          <p data-i="av_p">
-            პირადი ავიაციის ესთეტიკა და ინდივიდუალური
-            მოგზაურობის გამოცდილება.
-          </p>
+          <span data-i="av_tag"></span>
+          <h2 data-i="av_h"></h2>
+          <p data-i="av_p"></p>
         </div>
       </section>
 
@@ -815,12 +875,14 @@
 
       <div class="partner-box">
         <img class="partner-img" src="Screenshot_20261201_191014_Chrome.jpg" alt="Great Times Tours & Travel" loading="lazy">
+        <div class="partner-role" data-i="partner_role"></div>
         <a class="partner-link" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" data-i="partner_lbl"></a>
+        <p class="partner-note" data-i="partner_note"></p>
       </div>
     </div>
   </section>
 
-  <!-- EDITORIAL TRAVEL FEATURES -->
+  <!-- EDITORIAL DESTINATION INSIGHTS -->
   <section id="news" aria-labelledby="editorialHeading">
     <div class="wrap">
       <div class="sec-head">
@@ -830,7 +892,7 @@
       </div>
 
       <div class="editorial-wrap" id="editorialFeatures">
-        <article class="editorial-card" data-editorial-slug="east-africa-grand-odyssey">
+        <article class="editorial-card" data-editorial-slug="east-africa-regional-insights">
           <div class="editorial-media">
             <img
               src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSYwzNvOtSGf4y-gs3yUzCtIjmnbPc5WInnb6RnHcLaw67fPXGRaN8GOMhDxw3mTFw7M4lmAJR_TkCN_bw"
@@ -855,7 +917,7 @@
     </div>
   </section>
 
-  <!-- CONTACT & FORM -->
+  <!-- ADVISORY CONSULTATION REQUEST -->
   <section id="book">
     <div class="wrap">
       <div class="video-above-book" aria-label="Travel video">
@@ -901,30 +963,27 @@
             </div>
 
             <div class="f-field">
-              <label for="fTrip" data-i="lbl_trip"></label>
-              <select id="fTrip"></select>
+              <label for="fContact" data-i="lbl_contact"></label>
+              <input id="fContact" type="text" data-ph="ph_contact">
             </div>
 
             <div class="f-field">
-              <label for="fDate" data-i="lbl_date"></label>
-              <input id="fDate" type="text" data-ph="ph_date">
+              <label for="fInterest" data-i="lbl_interest"></label>
+              <select id="fInterest"></select>
             </div>
 
             <div class="f-field">
-              <label for="fGuests" data-i="lbl_guests"></label>
-              <input id="fGuests" type="text" data-ph="ph_guests">
-            </div>
-
-            <div class="f-field full">
-              <label class="check-row">
-                <input type="checkbox" id="fComp">
-                <span data-i="lbl_comp"></span>
-              </label>
+              <label for="fRegion" data-i="lbl_region"></label>
+              <input id="fRegion" type="text" data-ph="ph_region">
             </div>
 
             <div class="f-field full">
               <label for="fNote" data-i="lbl_note"></label>
               <textarea id="fNote" data-ph="ph_note"></textarea>
+            </div>
+
+            <div class="f-field full">
+              <div class="form-notice" data-i="form_notice"></div>
             </div>
 
             <div class="f-field full">
@@ -972,7 +1031,7 @@
 const WA = "995599426782";
 const MAIL = "tworoots.travel.georgia@gmail.com";
 const STORAGE_LANG = "tworoots_lang";
-const STORAGE_TRIP = "tworoots_selected_trip";
+const STORAGE_TOPIC = "tworoots_selected_topic";
 
 const GEORGIA_ROUTES = [
   { key: "psh", img: "Screenshot_20261201_192622_Gallery.jpg" },
@@ -994,27 +1053,27 @@ const OUT_DESTS = [
 
 const EDITORIAL_FEATURES = [
   {
-    slug: "east-africa-grand-odyssey",
+    slug: "east-africa-regional-insights",
     translations: {
       ka: {
-        title: "აღმოსავლეთ აფრიკის დიდი თავგადასავალი",
-        subtitle: "GREAT EXPERIENCE EAST AFRICA · კენია, უგანდა, ტანზანია და ზანზიბარი",
-        lead: "ერთი მოგზაურობა — სამი ქვეყანა და ოთხი განსხვავებული სამყარო. სრული ტურისტული პროგრამა, მარშრუტები, ადგილობრივი პარტნიორი და ინდივიდუალური მოთხოვნის ფორმა."
+        title: "აღმოსავლეთ აფრიკა — რეგიონული მიმოხილვა",
+        subtitle: "East Africa — Regional Destination Insights · კენია, უგანდა, ტანზანია და ზანზიბარი",
+        lead: "სარედაქციო მიმოხილვა კენიის, უგანდის, ტანზანიისა და ზანზიბარის შესახებ — რეგიონული გეოგრაფიის, კულტურული კონტექსტის, ბუნებრივი ღირსშესანიშნაობებისა და დამოუკიდებელი პარტნიორების საინფორმაციო წყაროების აქცენტით."
       },
       en: {
-        title: "GREAT EXPERIENCE EAST AFRICA",
+        title: "East Africa — Regional Destination Insights",
         subtitle: "Kenya, Uganda, Tanzania & Zanzibar",
-        lead: "One journey — three countries and four distinct worlds. Complete tour program, itineraries, local partner details, and inquiry builder."
+        lead: "An editorial overview of Kenya, Uganda, Tanzania and Zanzibar, highlighting regional geography, cultural experiences, natural attractions and destination research."
       },
       ru: {
-        title: "GREAT EXPERIENCE EAST AFRICA",
+        title: "Восточная Африка — региональный обзор",
         subtitle: "Кения, Уганда, Танзания и Занзибар",
-        lead: "Одно путешествие — три страны и четыре разных мира. Полная программа, маршруты, местный партнёр и форма заявки."
+        lead: "Редакционный обзор Кении, Уганды, Танзании и Занзибара с акцентом на географию региона, культурный контекст, природные локации и справочную информацию о независимых партнёрах."
       },
       ar: {
-        title: "GREAT EXPERIENCE EAST AFRICA",
+        title: "شرق أفريقيا — رؤى إقليمية للوجهات",
         subtitle: "كينيا وأوغندا وتنزانيا وزنجبار",
-        lead: "رحلة واحدة — ثلاث دول وأربعة عوالم مختلفة. البرنامج الكامل والمسارات والشريك المحلي ونموذج الاستفسار."
+        lead: "نظرة تحريرية على كينيا وأوغندا وتنزانيا وزنجبار تسلط الضوء على الجغرافيا الإقليمية والتجارب الثقافية والمعالم الطبيعية والبحث حول الوجهات."
       }
     }
   }
@@ -1022,188 +1081,272 @@ const EDITORIAL_FEATURES = [
 
 const T = {
   ka: {
-    kicker: "კერძო მოგზაურობები და პირადი მარშრუტები",
-    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", nav_ea: "აღმოსავლეთ აფრიკა", nav_news: "ავტორისეული პოსტები", nav_book: "კონტაქტი",
+    kicker: "Connecting Places, People & Opportunities",
+    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და აღმოსავლეთ აფრიკა", nav_ea: "აღმოსავლეთ აფრიკა", nav_news: "მიმოხილვები", nav_book: "კონსულტაცია",
     h1: "ორი ფესვი. ერთი გზა.",
-    lead: "კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.",
-    d1_t: "მოგზაურობა საქართველოში", d1_d: "მთა, ხეობები, ჩარგალი და ადგილობრივი გამოცდილება",
-    d2_t: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", d2_d: "კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი და იორდანია",
-    in_tag: "საქართველო", in_h: "მარშრუტები საქართველოში",
-    in_p: "დააჭირეთ ბარათს დეტალური აღწერის სანახავად. დაჯავშნაზე მხოლოდ მას შემდეგ გადახვალთ, რაც ინფორმაციას გაეცნობით.",
-    psh_m: "ჩარგალი · ფშავ-ხევსურეთი", psh_t: "ჩარგალი და ვაჟა-ფშაველას ბუნება და შემოქმედება",
-    psh_d: "მოგზაურობა ჩარგალში, ვაჟა-ფშაველას სახლ-მუზეუმის მონახულება, პოეტის სამყაროსა და მთის ბუნების გაცნობა, ფშავ-ხევსურეთის ხეობებისა და კულტურული გარემოს აღმოჩენა.",
-    kaz_m: "მაღალმთიანეთი", kaz_t: "ყაზბეგის ხედები და მთის მარშრუტები", kaz_d: "პანორამული ხედები მთიდან, სუფთა ჰაერი და მშვიდი გადაადგილება მაღალმთიან მარშრუტებზე.",
-    hrs_m: "მთის ბილიკები", hrs_t: "ცხენებით გასეირნება მთაში", hrs_d: "კერძო საცხენოსნო გასეირნება მთის ბილიკებსა და მდელოებზე, სტუმრის გამოცდილებასა და სასურველ ტემპზე მორგებული.",
-    raf_m: "მდინარე და ხეობა", raf_t: "ჯომარდობა", raf_d: "აქტიური დაშვება მდინარეზე გამოცდილი ინსტრუქტორებისა და უსაფრთხოების წესების სრული დაცვით.",
-    hos_m: "დახვედრა და სუფრა", hos_t: "სტუმრის დახვედრა და ტრადიციული სუფრა", hos_d: "გულთბილი დახვედრა, ადგილობრივი კერძები, ტრადიციული სუფრა და მშვიდი მასპინძლობა.",
-    shat_m: "გზები და გადაფრენები", shat_t: "მთის ხედები და მიმოსვლის მარშრუტები", shat_d: "გააზრებული ლოგისტიკა და მარშრუტების დაგეგმვა მაღალმთიანი და რეგიონული მიმართულებების გათვალისწინებით.",
-    m1_t: "ადგილობრივი მეგზური", m1_d: "მარშრუტის ისტორიული და კულტურული კონტექსტი.",
-    m2_t: "გამოცდილი მძღოლი", m2_d: "უსაფრთხო და მშვიდი მგზავრობა მთის გზებზე.",
-    m3_t: "დახვედრა და მასპინძლობა", m3_d: "ყურადღებიანი დახვედრა ჩამოსვლის პირველივე წუთიდან.",
-    m4_t: "პირადი დაგეგმვა", m4_d: "მარშრუტი ერგება თქვენს ტემპსა და ინტერესებს.",
-    out_tag: "საერთაშორისო მიმართულებები", out_h: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა",
-    out_p: "პირადად დაგეგმილი მარშრუტები — დამოუკიდებლად ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
-    av_p: "პირადი ავიაციის ესთეტიკა, კონფიდენციალური ლოგისტიკა და ინდივიდუალური მოგზაურობის გამოცდილება საერთაშორისო მიმართულებებზე.",
-    ken: "კენია", ken_d: "საფარი, ველური ბუნება და ეგზოტიკური აფრიკული მარშრუტები.", ken_r: "ეგზოტიკური აფრიკა",
-    uga: "უგანდა", uga_d: "ბუნებრივი პეიზაჟები, ტბები და თავგადასავლების მარშრუტები.", uga_r: "ეგზოტიკური აფრიკა",
-    tan: "ტანზანია", tan_d: "სავანა, ველური ბუნება და სანაპირო დასვენება.", tan_r: "ეგზოტიკური აფრიკა",
-    egy: "ეგვიპტე", egy_d: "ძველი ისტორიული ძეგლები, ნილოსი და წითელი ზღვა.", egy_r: "ეგზოტიკური აფრიკა",
-    dub: "დუბაი", dub_d: "თანამედროვე ქალაქი, უდაბნო და კომფორტული დასვენება.", dub_r: "ახლო აღმოსავლეთი",
-    jor: "იორდანია", jor_d: "უდაბნო, ისტორიული ძეგლები და მშვიდი აღმოსავლური გარემო.", jor_r: "ახლო აღმოსავლეთი",
-    out_more: "ინფორმაციის ნახვა →",
-    out_n: "შეგიძლიათ იმოგზაუროთ ადგილობრივი მხარდაჭერით ან გამოცდილ თანმხლებ წარმომადგენელთან ერთად.",
-    partner_lbl: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
-    ed_tag: "Editor's Travel Selection", ed_h: "ავტორისეული პოსტები",
-    ed_p: "„შერჩეული მოგზაურობები, განსაკუთრებული მიმართულებები და ავტორისეული ტურისტული ისტორიები.“",
-    ed_badge: "Featured Travel Experience", ed_cta: "აღმოაჩინეთ მოგზაურობა", ed_inline_open: "სრული ტურის ნახვა",
-    bk_tag: "დაჯავშნა და კონტაქტი", bk_h: "მოგვწერეთ", bk_p: "შეავსეთ მოკლე ფორმა და გამოგვიგზავნეთ WhatsApp-ით ან ელფოსტით.",
-    dir_h: "პირდაპირი კონტაქტი", dir_p: "დაგვიკავშირდით პირდაპირ WhatsApp-ზე, ტელეფონით ან ელფოსტით.",
+    lead: "საერთაშორისო საკონსულტაციო და კოორდინაციის მომსახურება საქართველოს, ახლო აღმოსავლეთისა და აღმოსავლეთ აფრიკის მიმართულებებით.",
+    hero_model: "დამოუკიდებელი კვლევა, ინდივიდუალური მარშრუტების კონსულტაცია, საქმიანი მოგზაურობის რჩევები და კოორდინაციის მხარდაჭერა — ტურისტული პაკეტების პირდაპირი გაყიდვის გარეშე.",
+    d1_t: "საქართველოს კვლევა", d1_d: "ჩარგალი, ყაზბეგი, კულტურული კონტექსტი და მომწოდებლების ცნობარი",
+    d2_t: "ახლო აღმოსავლეთი და აფრიკა", d2_d: "კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი და იორდანია",
+    in_tag: "საქართველო", in_h: "მიმართულებების კვლევა საქართველოში",
+    in_p: "დააჭირეთ ბარათს რეგიონული ინფორმაციისა და დამოუკიდებელი მომწოდებლების კონტექსტის სანახავად.",
+    psh_m: "ჩარგალი · ფშავ-ხევსურეთი", psh_t: "ჩარგალი და ვაჟა-ფშაველა",
+    psh_d: "მიმართულების ინფორმაცია, კულტურული კონტექსტი, რეგიონული კვლევა და ფშავ-ხევსურეთის ბუნებრივი გარემოს მიმოხილვა.",
+    kaz_m: "მაღალმთიანეთი", kaz_t: "ყაზბეგი",
+    kaz_d: "ინფორმაცია მაღალმთიანი მიმართულებების, რეგიონული მარშრუტების, ლანდშაფტებისა და ადგილობრივი გადაადგილების პირობების შესახებ.",
+    hrs_m: "მთის ბილიკები", hrs_t: "ცხენებით სეირნობა",
+    hrs_d: "ინფორმაცია დამოუკიდებელი ადგილობრივი საცხენოსნო მომწოდებლებისა და ხელმისაწვდომი გამოცდილებების შესახებ. ნებისმიერ აქტივობას უზრუნველყოფს და მართავს შესაბამისი დამოუკიდებელი მომწოდებელი.",
+    raf_m: "მდინარე და ხეობა", hrs_raf_t: "ჯომარდობა", raf_t: "ჯომარდობა",
+    raf_d: "ინფორმაცია დამოუკიდებელი ჯომარდობის მომწოდებლებისა და სამდინარო მიმართულებების შესახებ. Two Roots არ ახორციელებს ჯომარდობის ოპერირებას ან საოპერაციო ზედამხედველობას.",
+    hos_m: "კულტურა და სუფრა", hos_t: "ტრადიციული მასპინძლობა",
+    hos_d: "ინფორმაცია ქართული სამზარეულოს, ადგილობრივი ტრადიციებისა და დამოუკიდებელი სარესტორნო/სასტუმრო ობიექტების შესახებ.",
+    shat_m: "მარშრუტები და მობილობა", shat_t: "მთის მარშრუტები და რეგიონული მობილობა",
+    shat_d: "რეგიონული მარშრუტების კვლევა, მობილობის ინფორმაცია და დამოუკიდებელი სატრანსპორტო მომწოდებლების მითითებები.",
+    res_h: "დამოუკიდებელი ადგილობრივი რესურსები",
+    res_p: "მკაფიო გამიჯვნა Two Roots-ის საკონსულტაციო ინფორმაციასა და დამოუკიდებელი მომწოდებლების მიერ უშუალოდ გაწეულ სერვისებს შორის.",
+    m1_t: "ადგილობრივი მეგზურების ინფორმაცია", m1_d: "ცნობარის სახით ინფორმაცია ისტორიულ-კულტურულ სპეციალისტებზე.",
+    m2_t: "დამოუკიდებელი ტრანსპორტი", m2_d: "მითითებები დამოუკიდებელ სატრანსპორტო მომწოდებლებზე.",
+    m3_t: "განთავსებისა და მასპინძლობის ცნობარი", m3_d: "ინფორმაცია დამოუკიდებელ სასტუმროებსა და ობიექტებზე.",
+    m4_t: "ინდივიდუალური მარშრუტის კვლევა", m4_d: "კონსულტაცია და რეგიონული სტრუქტურის დაგეგმვა.",
+    m5_t: "კოორდინაციის მხარდაჭერა", m5_d: "საკომუნიკაციო და წინასწარი კოორდინაციის დახმარება.",
+    model_disc: "Two Roots უზრუნველყოფს საკუთარ დამოუკიდებელ საკონსულტაციო, კვლევით და კოორდინაციის მომსახურებას. დამოუკიდებელი ადგილობრივი მომწოდებლები პასუხისმგებელნი არიან საკუთარი სერვისების მიწოდებაზე; კლიენტები მათთან პირდაპირ აფორმებენ ხელშეკრულებას და პირდაპირ უხდიან საფასურს. Two Roots არ ყიდის კომბინირებულ ტურისტულ პაკეტებს და არ აგროვებს გადახდებს ადგილობრივი მომწოდებლების სახელით.",
+    out_tag: "საერთაშორისო მიმართულებები", out_h: "ახლო აღმოსავლეთი და აღმოსავლეთ აფრიკა — მიმართულებების მიმოხილვა",
+    out_p: "გაეცანით მიმართულებების ინფორმაციას, რეგიონულ კონტექსტსა და დამოუკიდებელ ადგილობრივ რესურსებს ახლო აღმოსავლეთსა და აღმოსავლეთ აფრიკაში. Two Roots უზრუნველყოფს ინდივიდუალურ კვლევასა და საკონსულტაციო დახმარებას თითოეული კლიენტის ინტერესების შესაბამისად.",
+    av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
+    av_p: "კერძო ავიაციის კვლევა, მარშრუტების ინფორმაცია, საკონსულტაციო რჩევები და კოორდინაციის დახმარება ინდივიდუალური საერთაშორისო მოთხოვნებისთვის. Two Roots არ ახორციელებს საჰაერო ხომალდების ფლობას, ოპერირებას ან ჩარტერული რეისების გაყიდვას.",
+    ken: "კენია", ken_d: "მიმართულების კვლევა, რეგიონული ცოდნა, ბუნებრივი პარკების ინფორმაცია და დამოუკიდებელი ადგილობრივი მომწოდებლების მითითებები.", ken_r: "აღმოსავლეთ აფრიკა",
+    uga: "უგანდა", uga_d: "რეგიონული კვლევა, ლანდშაფტებისა და ტბების მიმოხილვა და დამოუკიდებელი ადგილობრივი რესურსები.", uga_r: "აღმოსავლეთ აფრიკა",
+    tan: "ტანზანია", tan_d: "სამოგზაურო ინფორმაცია, სავანისა და სანაპირო რეგიონების კვლევა და პარტნიორების ცნობარი.", tan_r: "აღმოსავლეთ აფრიკა",
+    egy: "ეგვიპტე", egy_d: "ისტორიული კონტექსტი, რეგიონული კვლევა და დამოუკიდებელი მომწოდებლების საინფორმაციო მითითებები.", egy_r: "ჩრდილოეთ აფრიკა",
+    dub: "დუბაი", dub_d: "საქმიანი მოგზაურობის კვლევა, რეგიონული ინფორმაცია და დამოუკიდებელი ადგილობრივი კონტაქტების კონტექსტი.", dub_r: "ახლო აღმოსავლეთი",
+    jor: "იორდანია", jor_d: "კულტურული კვლევა, მარშრუტების ინფორმაცია და რეგიონული რესურსების მიმოხილვა.", jor_r: "ახლო აღმოსავლეთი",
+    out_more: "მიმოხილვა →",
+    out_n: "Two Roots არ გვპირდება ორგანიზებულ პაკეტურ ტურს, ადგილობრივ საოპერაციო მხარდაჭერას ან თანმხლებ წარმომადგენელს როგორც საკუთარ პირდაპირ სერვისს.",
+    partner_role: "დამოუკიდებელი რეგიონული პარტნიორი — აღმოსავლეთ აფრიკა",
+    partner_lbl: "Great Times Tours & Travel →",
+    partner_note: "დამოუკიდებელი რეგიონული პარტნიორი (არ იმყოფება Two Roots-ის მფლობელობაში ან კონტროლში). ნებისმიერ ტურისტულ სერვისზე პასუხისმგებელია თავად მომწოდებელი.",
+    ed_tag: "Regional Destination Insights", ed_h: "აღმოსავლეთ აფრიკა — რეგიონული მიმოხილვა",
+    ed_p: "სარედაქციო კვლევა და რეგიონული ინფორმაცია (არ წარმოადგენს Two Roots-ის მიერ გაყიდულ ტურისტულ პაკეტს).",
+    ed_badge: "Editorial Feature", ed_cta: "საინფორმაციო გვერდის გახსნა", ed_inline_open: "რეგიონული მასალა",
+    bk_tag: "ADVISORY CONSULTATION REQUEST", bk_h: "საკონსულტაციო მოთხოვნა", bk_p: "გამოგვიგზავნეთ კითხვა ან მოთხოვნა კვლევის, კონსულტაციისა და კოორდინაციის შესახებ.",
+    dir_h: "პირდაპირი კონტაქტი", dir_p: "დაგვიკავშირდით საკონსულტაციო კითხვებზე WhatsApp-ით ან ელფოსტით.",
     copy: "კოპირება", copied: "დაკოპირდა",
-    lbl_name: "სახელი", ph_name: "თქვენი სახელი", lbl_trip: "მარშრუტი / მიმართულება",
-    lbl_date: "თარიღები", ph_date: "მაგ: 2026 ან მოქნილი", lbl_guests: "სტუმრები", ph_guests: "მაგ: 2 სტუმარი",
-    lbl_comp: "მსურს თანმხლები წარმომადგენელი", lbl_note: "დამატებითი ინფორმაცია", ph_note: "თქვენი სურვილები ან კითხვები...",
-    trip0: "აირჩიეთ მარშრუტი", trip_in: "საქართველო", trip_out: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა", trip_c: "ინდივიდუალური მარშრუტი",
-    btn_wa: "გაგზავნა WhatsApp-ით", btn_mail: "გაგზავნა ელფოსტით",
-    m_book: "დაჯავშნაზე გადასვლა", m_close: "დახურვა", foot: "© 2026 Two Roots Travel Georgia"
+    lbl_name: "სრული სახელი", ph_name: "თქვენი სახელი და გვარი",
+    lbl_contact: "ელფოსტა / WhatsApp", ph_contact: "email@example.com ან +995...",
+    lbl_interest: "ინტერესის სფერო",
+    lbl_region: "ქვეყანა ან რეგიონი", ph_region: "მაგ.: საქართველო, კენია, დუბაი, იორდანია",
+    lbl_note: "თქვენი მოთხოვნა", ph_note: "აღწერეთ რა სახის კვლევა, კონსულტაცია ან კოორდინაცია გესაჭიროებათ...",
+    form_notice: "ფორმა განკუთვნილია მხოლოდ საკონსულტაციო მოთხოვნებისთვის და არ წარმოადგენს ტურის დაჯავშნას ან გადახდის მიღებას.",
+    int_dest: "Destination Research",
+    int_indiv: "Individual Travel Advisory",
+    int_biz: "Business Travel Advisory",
+    int_mob: "Regional Mobility Information",
+    int_av: "Private Aviation Advisory",
+    int_cult: "Cultural & Destination Insights",
+    int_part: "International Partner Connections",
+    btn_wa: "კონსულტაციის მოთხოვნა WhatsApp-ით", btn_mail: "მოთხოვნის გაგზავნა ელფოსტით",
+    m_book: "კონსულტაციის მოთხოვნა", m_close: "დახურვა", foot: "© 2026 Two Roots — International Advisory & Coordination"
   },
   en: {
-    kicker: "Private Journeys & Personal Itineraries",
-    nav_in: "Georgia", nav_out: "Middle East & Exotic Africa", nav_ea: "East Africa", nav_news: "Editor's Selection", nav_book: "Contact",
+    kicker: "Connecting Places, People & Opportunities",
+    nav_in: "Georgia", nav_out: "Middle East & East Africa", nav_ea: "East Africa", nav_news: "Insights", nav_book: "Advisory",
     h1: "Two roots. One journey.",
-    lead: "Private travel across Georgia and personally planned journeys to the Middle East and exotic Africa.",
-    d1_t: "Travel in Georgia", d1_d: "Mountains, valleys, Chargali & local experience",
-    d2_t: "Middle East & Exotic Africa", d2_d: "Kenya, Uganda, Tanzania, Egypt, Dubai & Jordan",
-    in_tag: "Georgia", in_h: "Routes Across Georgia",
-    in_p: "Click any card to read full details first. You only move to the booking form when you choose to proceed.",
-    psh_m: "Chargali · Pshav-Khevsureti", psh_t: "Chargali: Vazha-Pshavela's Nature & Works",
-    psh_d: "Visit Chargali and Vazha-Pshavela's house museum, explore the poet's world and mountain nature, and experience Pshav-Khevsureti landscapes.",
-    kaz_m: "High Mountains", kaz_t: "Kazbegi Views & Mountain Routes", kaz_d: "Highland vistas, crisp mountain air and unhurried travel through mountain routes.",
-    hrs_m: "Mountain Trails", hrs_t: "Horseback Riding in the Mountains", hrs_d: "Private rides along mountain trails and meadows, paced to your riding experience.",
-    raf_m: "River & Gorge", raf_t: "River Rafting", raf_d: "Guided river rafting with experienced local instructors and safety equipment.",
-    hos_m: "Welcome & Supra", hos_t: "Guest Welcome & Traditional Supra", hos_d: "Warm arrival, local dishes, traditional supra and genuine hospitality.",
-    shat_m: "Routes & Connections", shat_t: "Highland Views & Travel Connections", shat_d: "Thoughtful route planning and local connections across mountain and regional travel points.",
-    m1_t: "Local guide", m1_d: "Cultural and historical context on the route.",
-    m2_t: "Experienced driver", m2_d: "Safe, steady mountain and road driving.",
-    m3_t: "Warm welcome", m3_d: "Attentive hospitality from arrival.",
-    m4_t: "Personal planning", m4_d: "Tailored to your pace and interests.",
-    out_tag: "International Routes", out_h: "Middle East & Exotic Africa",
-    out_p: "Personally planned journeys — independent with local support or accompanied by a travel representative.",
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
-    av_p: "Bespoke private aviation aesthetics, discreet coordination, and tailored journeys across international routes.",
-    ken: "Kenya", ken_d: "Safari, wildlife and exotic African journeys.", ken_r: "Exotic Africa",
-    uga: "Uganda", uga_d: "Natural scenery, lakes and adventure routes.", uga_r: "Exotic Africa",
-    tan: "Tanzania", tan_d: "Savanna, wildlife and coastal relaxation.", tan_r: "Exotic Africa",
-    egy: "Egypt", egy_d: "Ancient monuments, the Nile and the Red Sea.", egy_r: "Exotic Africa",
-    dub: "Dubai", dub_d: "Modern city life, desert and comfort.", dub_r: "Middle East",
-    jor: "Jordan", jor_d: "Desert landscapes, heritage sites and calm hospitality.", jor_r: "Middle East",
-    out_more: "Read details →",
-    out_n: "Travel with local support or accompanied by an experienced travel representative.",
-    partner_lbl: "East Africa Partner: Great Times Tours & Travel →",
-    ed_tag: "Editor's Travel Selection", ed_h: "Editor's Travel Selection",
-    ed_p: "“Curated journeys, signature destinations, and editorial travel stories.”",
-    ed_badge: "Featured Travel Experience", ed_cta: "Discover the Journey", ed_inline_open: "View Full Tour",
-    bk_tag: "Booking & Contact", bk_h: "Get in Touch", bk_p: "Complete the short form and send via WhatsApp or email.",
-    dir_h: "Direct Contact", dir_p: "Reach us directly via WhatsApp, phone or email.",
+    lead: "Independent international advisory and coordination connecting Georgia, the Middle East and East Africa.",
+    hero_model: "Destination research, individual itinerary advisory, business travel consultancy and coordination assistance — without selling combined tour packages.",
+    d1_t: "Georgia Research", d1_d: "Chargali, Kazbegi, cultural context & provider references",
+    d2_t: "Middle East & East Africa", d2_d: "Kenya, Uganda, Tanzania, Egypt, Dubai & Jordan",
+    in_tag: "Georgia", in_h: "Destination Information: Georgia",
+    in_p: "Select any card to review destination information, regional context and independent-provider references.",
+    psh_m: "Chargali · Pshav-Khevsureti", psh_t: "Chargali & Vazha-Pshavela",
+    psh_d: "Destination information, cultural background, regional research and insights into the natural environment of Pshavi-Khevsureti.",
+    kaz_m: "High Mountains", kaz_t: "Kazbegi",
+    kaz_d: "Information about mountain destinations, regional routes, landscapes and local travel conditions.",
+    hrs_m: "Mountain Trails", hrs_t: "Horse Riding",
+    hrs_d: "Information about independent local equestrian providers and available experiences. Any actual activity is provided and managed by the relevant independent provider.",
+    raf_m: "River & Gorge", raf_t: "Rafting",
+    raf_d: "Information about independent rafting providers and available river experiences. Two Roots does not operate rafting activities or provide operational supervision.",
+    hos_m: "Culture & Dining", hos_t: "Traditional Hospitality",
+    hos_d: "Information about Georgian cuisine, local traditions and independent hospitality establishments.",
+    shat_m: "Routes & Mobility", shat_t: "Mountain Routes & Regional Mobility",
+    shat_d: "Regional route research, mobility information and independent transport-provider references.",
+    res_h: "Independent Local Resources",
+    res_p: "Clear distinction between Two Roots advisory information and services delivered directly by independent providers.",
+    m1_t: "Local guide information", m1_d: "Reference details on historical and cultural specialists.",
+    m2_t: "Independent transport providers", m2_d: "References to independent road and regional operators.",
+    m3_t: "Hospitality & accommodation references", m3_d: "Information on independent lodging and dining venues.",
+    m4_t: "Individual itinerary research", m4_d: "Advisory structuring aligned with your interests.",
+    m5_t: "Regional information & coordination", m5_d: "Communication and preliminary coordination assistance.",
+    model_disc: "Two Roots provides its own independent consultancy, research and coordination services. Independent local providers are responsible for delivering their own services; clients contract with and pay independent providers directly. Two Roots does not sell combined tourism packages or collect payment on behalf of local tourism providers.",
+    out_tag: "International Destinations", out_h: "Middle East & East Africa — Destination Insights",
+    out_p: "Explore destination information, regional insights and independent local resources across the Middle East and East Africa. Two Roots provides individual research and advisory assistance according to each client's interests.",
+    av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
+    av_p: "Private aviation research, route information, travel consultancy and coordination assistance for individual international travel requirements. Two Roots does not own aircraft, operate flights or sell charters.",
+    ken: "Kenya", ken_d: "Destination research, regional knowledge, travel information and independent local-provider references.", ken_r: "East Africa",
+    uga: "Uganda", uga_d: "Regional research, landscape and lake information, and independent local-provider references.", uga_r: "East Africa",
+    tan: "Tanzania", tan_d: "Destination research, savanna and coastal information, and independent local references.", tan_r: "East Africa",
+    egy: "Egypt", egy_d: "Historical context, destination research and independent local-provider references.", egy_r: "North Africa",
+    dub: "Dubai", dub_d: "Business travel research, regional insights and independent local-provider references.", dub_r: "Middle East",
+    jor: "Jordan", jor_d: "Cultural research, route information and independent regional-provider references.", jor_r: "Middle East",
+    out_more: "Read overview →",
+    out_n: "Two Roots does not promise a complete organized tour, local operational support or an accompanying representative as a service directly provided by Two Roots.",
+    partner_role: "Independent Regional Partner — East Africa",
+    partner_lbl: "Great Times Tours & Travel →",
+    partner_note: "Independent provider; not owned, controlled or operated by Two Roots. Any actual tourism services remain the responsibility of the independent provider.",
+    ed_tag: "Editorial Destination Research", ed_h: "East Africa — Regional Destination Insights",
+    ed_p: "An editorial overview of Kenya, Uganda, Tanzania and Zanzibar, highlighting regional geography, cultural experiences, natural attractions and destination research.",
+    ed_badge: "Editorial Feature", ed_cta: "Open Editorial Resource", ed_inline_open: "Regional Overview",
+    bk_tag: "ADVISORY CONSULTATION REQUEST", bk_h: "Advisory Consultation Request", bk_p: "Share your research, advisory or coordination enquiry via WhatsApp or email.",
+    dir_h: "Direct Contact", dir_p: "Reach us directly for advisory enquiries via WhatsApp, phone or email.",
     copy: "Copy", copied: "Copied",
-    lbl_name: "Name", ph_name: "Your name", lbl_trip: "Route / Destination",
-    lbl_date: "Dates", ph_date: "e.g. Flexible dates", lbl_guests: "Guests", ph_guests: "e.g. 2 guests",
-    lbl_comp: "Include an accompanying travel representative", lbl_note: "Notes", ph_note: "Your preferences or questions...",
-    trip0: "Select a route", trip_in: "Georgia", trip_out: "Middle East & Exotic Africa", trip_c: "Custom itinerary",
-    btn_wa: "Send via WhatsApp", btn_mail: "Send via Email",
-    m_book: "Proceed to Booking", m_close: "Close", foot: "© 2026 Two Roots Travel Georgia"
+    lbl_name: "Full Name", ph_name: "Your full name",
+    lbl_contact: "Email / WhatsApp", ph_contact: "name@example.com or +995...",
+    lbl_interest: "Area of Interest",
+    lbl_region: "Country or Region", ph_region: "e.g. Georgia, Kenya, Dubai, Jordan",
+    lbl_note: "Your Enquiry", ph_note: "Describe the research, consultancy or coordination assistance you need...",
+    form_notice: "This form is for advisory enquiries only. It does not reserve a tour, confirm travel dates, book a package or collect payment.",
+    int_dest: "Destination Research",
+    int_indiv: "Individual Travel Advisory",
+    int_biz: "Business Travel Advisory",
+    int_mob: "Regional Mobility Information",
+    int_av: "Private Aviation Advisory",
+    int_cult: "Cultural & Destination Insights",
+    int_part: "International Partner Connections",
+    btn_wa: "Request Consultation via WhatsApp", btn_mail: "Send Enquiry by Email",
+    m_book: "Request Advisory", m_close: "Close", foot: "© 2026 Two Roots — International Advisory & Coordination"
   },
   ru: {
-    kicker: "Частные путешествия и индивидуальные маршруты",
-    nav_in: "Грузия", nav_out: "Ближний Восток и экзотическая Африка", nav_ea: "Восточная Африка", nav_news: "Авторские посты", nav_book: "Контакты",
+    kicker: "Connecting Places, People & Opportunities",
+    nav_in: "Грузия", nav_out: "Ближний Восток и Восточная Африка", nav_ea: "Восточная Африка", nav_news: "Обзоры", nav_book: "Консультация",
     h1: "Два корня. Один путь.",
-    lead: "Частные путешествия по Грузии и индивидуальные маршруты на Ближний Восток и в экзотическую Африку.",
-    d1_t: "Путешествия по Грузии", d1_d: "Горы, ущелья, Чаргали и местный опыт",
-    d2_t: "Ближний Восток и экзотическая Африка", d2_d: "Кения, Уганда, Танзания, Египет, Дубай и Иордания",
-    in_tag: "Грузия", in_h: "Маршруты по Грузии",
-    in_p: "Нажмите на карточку, чтобы прочитать подробности. К форме заявки вы перейдёте после ознакомления.",
-    psh_m: "Чаргали · Пшав-Хевсурети", psh_t: "Чаргали: природа и творчество Важа Пшавела",
-    psh_d: "Поездка в Чаргали, посещение дома-музея Важа Пшавела, знакомство с миром поэта, горной природой и долинами Пшав-Хевсурети.",
-    kaz_m: "Высокогорье", kaz_t: "Виды Казбеги и горные маршруты", kaz_d: "Панорамные горные виды, чистый воздух и спокойное путешествие по высокогорным маршрутам.",
-    hrs_m: "Горные тропы", hrs_t: "Конные прогулки в горах", hrs_d: "Индивидуальные прогулки верхом по горным тропам и лугам с учётом вашего опыта и темпа.",
-    raf_m: "Река и ущелье", raf_t: "Рафтинг", raf_d: "Сплав по реке в сопровождении опытных инструкторов и с соблюдением правил безопасности.",
-    hos_m: "Встреча и супра", hos_t: "Встреча гостей и традиционная супра", hos_d: "Тёплый приём, местные блюда, традиционная супра и искреннее гостеприимство.",
-    shat_m: "Дороги и перелёты", shat_t: "Горные виды и транспортные маршруты", shat_d: "Продуманная логистика и планирование поездок между высокогорными и региональными точками.",
-    m1_t: "Местный гид", m1_d: "Исторический и культурный контекст маршрута.",
-    m2_t: "Опытный водитель", m2_d: "Безопасное и спокойное вождение в горах.",
-    m3_t: "Тёплый приём", m3_d: "Внимательная встреча с первых минут.",
-    m4_t: "Личный план", m4_d: "Маршрут под ваш темп и интересы.",
-    out_tag: "Международные направления", out_h: "Ближний Восток и экзотическая Африка",
-    out_p: "Индивидуальные маршруты — самостоятельно при местной поддержке или в сопровождении представителя.",
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
-    av_p: "Эстетика частной авиации, продуманная логистика и индивидуальный формат путешествий по международным направлениям.",
-    ken: "Кения", ken_d: "Сафари, дикая природа и экзотические африканские маршруты.", ken_r: "Экзотическая Африка",
-    uga: "Уганда", uga_d: "Природные пейзажи, озёра и приключенческие маршруты.", uga_r: "Экзотическая Африка",
-    tan: "Танзания", tan_d: "Саванна, дикая природа и отдых на побережье.", tan_r: "Экзотическая Африка",
-    egy: "Египет", egy_d: "Древние памятники, Нил и Красное море.", egy_r: "Экзотическая Африка",
-    dub: "Дубай", dub_d: "Современный мегаполис, пустыня и комфорт.", dub_r: "Ближний Восток",
-    jor: "Иордания", jor_d: "Пустынные пейзажи, исторические места и спокойный приём.", jor_r: "Ближний Восток",
-    out_more: "Подробнее →",
-    out_n: "Путешествуйте при местной поддержке или в сопровождении опытного представителя.",
-    partner_lbl: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
-    ed_tag: "Editor's Travel Selection", ed_h: "Авторские посты",
-    ed_p: "«Отобранные путешествия, особые направления и авторские туристические истории.»",
-    ed_badge: "Featured Travel Experience", ed_cta: "Открыть путешествие", ed_inline_open: "Смотреть полный тур",
-    bk_tag: "Заявка и контакты", bk_h: "Свяжитесь с нами", bk_p: "Заполните короткую форму и отправьте через WhatsApp или по электронной почте.",
-    dir_h: "Прямые контакты", dir_p: "Свяжитесь с нами напрямую в WhatsApp, по телефону или по почте.",
+    lead: "Международные консультационные и координационные услуги по направлениям Грузии, Ближнего Востока и Восточной Африки.",
+    hero_model: "Исследование направлений, консультации по маршрутам, деловые поездки и координационная поддержка — без прямых продаж готовых турпакетов.",
+    d1_t: "Исследование Грузии", d1_d: "Чаргали, Казбеги, культурный контекст и справки о поставщиках",
+    d2_t: "Ближний Восток и Африка", d2_d: "Кения, Уганда, Танзания, Египет, Дубай и Иордания",
+    in_tag: "Грузия", in_h: "Информация о направлениях: Грузия",
+    in_p: "Нажмите на карточку, чтобы ознакомиться с региональной информацией и упоминаниями независимых поставщиков.",
+    psh_m: "Чаргали · Пшав-Хевсурети", psh_t: "Чаргали и Важа Пшавела",
+    psh_d: "Информация о направлении, культурный контекст, региональные исследования и обзор природной среды Пшав-Хевсурети.",
+    kaz_m: "Высокогорье", kaz_t: "Казбеги",
+    kaz_d: "Информация о горных направлениях, региональных маршрутах, ландшафтах и местных условиях передвижения.",
+    hrs_m: "Горные тропы", hrs_t: "Конные прогулки",
+    hrs_d: "Информация о независимых местных конных поставщиках и доступных форматах. Фактическая активность организуется и контролируется соответствующим независимым поставщиком.",
+    raf_m: "Река и ущелье", raf_t: "Рафтинг",
+    raf_d: "Информация о независимых операторах рафтинга и речных маршрутах. Two Roots не проводит сплавы и не осуществляет операционный надзор.",
+    hos_m: "Культура и кухня", hos_t: "Традиционное гостеприимство",
+    hos_d: "Информация о грузинской кухне, местных традициях и независимых объектах размещения и питания.",
+    shat_m: "Маршруты и мобильность", shat_t: "Горные маршруты и региональная мобильность",
+    shat_d: "Исследование маршрутов, информация о мобильности и ссылки на независимых транспортных поставщиков.",
+    res_h: "Независимые местные ресурсы",
+    res_p: "Чёткое разграничение консультационной информации Two Roots и услуг, оказываемых напрямую независимыми поставщиками.",
+    m1_t: "Информация о гидах", m1_d: "Справочные сведения об историко-культурных специалистах.",
+    m2_t: "Независимый транспорт", m2_d: "Ссылки на независимых перевозчиков.",
+    m3_t: "Размещение и приём", m3_d: "Справочная информация о независимых объектах.",
+    m4_t: "Исследование маршрута", m4_d: "Консультационная проработка под ваши задачи.",
+    m5_t: "Координационная помощь", m5_d: "Коммуникационная и предварительная координация.",
+    model_disc: "Two Roots оказывает собственные независимые консультационные, исследовательские и координационные услуги. Независимые местные поставщики несут ответственность за свои услуги; клиенты заключают договоры и оплачивают их напрямую. Two Roots не продаёт комбинированные турпакеты и не принимает оплату от имени местных поставщиков.",
+    out_tag: "Международные направления", out_h: "Ближний Восток и Восточная Африка — обзор направлений",
+    out_p: "Изучайте информацию о направлениях, региональные обзоры и независимые местные ресурсы на Ближнем Востоке и в Восточной Африке. Two Roots предоставляет индивидуальные исследования и консультации с учётом интересов клиента.",
+    av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
+    av_p: "Исследования в сфере частной авиации, информация о маршрутах, консультации и координационная помощь для индивидуальных международных запросов. Two Roots не владеет воздушными судами и не продаёт чартеры.",
+    ken: "Кения", ken_d: "Исследование направления, региональные знания, справочная информация и упоминания независимых местных поставщиков.", ken_r: "Восточная Африка",
+    uga: "Уганда", uga_d: "Региональные исследования, обзор ландшафтов и озёр, ссылки на независимых местных поставщиков.", uga_r: "Восточная Африка",
+    tan: "Танзания", tan_d: "Информация о направлении, обзор саванны и побережья, независимые местные справки.", tan_r: "Восточная Африка",
+    egy: "Египет", egy_d: "Исторический контекст, исследование направления и справочные ссылки на местных поставщиков.", egy_r: "Северная Африка",
+    dub: "Дубай", dub_d: "Исследование деловых поездок, региональный контекст и ссылки на независимых поставщиков.", dub_r: "Ближний Восток",
+    jor: "Иордания", jor_d: "Культурные исследования, информация о маршрутах и независимые региональные ресурсы.", jor_r: "Ближний Восток",
+    out_more: "Обзор →",
+    out_n: "Two Roots не обещает готовый организованный тур, местную операционную поддержку или сопровождающего представителя как услугу, оказываемую напрямую Two Roots.",
+    partner_role: "Независимый региональный партнёр — Восточная Африка",
+    partner_lbl: "Great Times Tours & Travel →",
+    partner_note: "Независимый поставщик; не принадлежит Two Roots и не контролируется им. Ответственность за туристические услуги несёт сам поставщик.",
+    ed_tag: "Regional Destination Insights", ed_h: "Восточная Африка — региональный обзор",
+    ed_p: "Редакционный обзор Кении, Уганды, Танзании и Занзибара: география, культурный контекст, природные локации и справочная информация.",
+    ed_badge: "Editorial Feature", ed_cta: "Открыть обзор", ed_inline_open: "Региональный материал",
+    bk_tag: "ADVISORY CONSULTATION REQUEST", bk_h: "Запрос на консультацию", bk_p: "Направьте запрос на исследование, консультацию или координацию через WhatsApp или email.",
+    dir_h: "Прямые контакты", dir_p: "Свяжитесь с нами по консультационным вопросам в WhatsApp, по телефону или email.",
     copy: "Копировать", copied: "Скопировано",
-    lbl_name: "Имя", ph_name: "Ваше имя", lbl_trip: "Маршрут / направление",
-    lbl_date: "Даты", ph_date: "Напр.: гибкие даты", lbl_guests: "Гости", ph_guests: "Напр.: 2 гостя",
-    lbl_comp: "Нужен сопровождающий представитель", lbl_note: "Дополнительно", ph_note: "Ваши пожелания или вопросы...",
-    trip0: "Выберите маршрут", trip_in: "Грузия", trip_out: "Ближний Восток и экзотическая Африка", trip_c: "Индивидуальный маршрут",
-    btn_wa: "Отправить в WhatsApp", btn_mail: "Отправить по Email",
-    m_book: "Перейти к заявке", m_close: "Закрыть", foot: "© 2026 Two Roots Travel Georgia"
+    lbl_name: "Полное имя", ph_name: "Ваше имя и фамилия",
+    lbl_contact: "Email / WhatsApp", ph_contact: "name@example.com или +995...",
+    lbl_interest: "Сфера интереса",
+    lbl_region: "Страна или регион", ph_region: "Напр.: Грузия, Кения, Дубай, Иордания",
+    lbl_note: "Ваш запрос", ph_note: "Опишите требуемое исследование, консультацию или координацию...",
+    form_notice: "Форма предназначена только для консультационных запросов и не является бронированием тура или приёмом оплаты.",
+    int_dest: "Destination Research",
+    int_indiv: "Individual Travel Advisory",
+    int_biz: "Business Travel Advisory",
+    int_mob: "Regional Mobility Information",
+    int_av: "Private Aviation Advisory",
+    int_cult: "Cultural & Destination Insights",
+    int_part: "International Partner Connections",
+    btn_wa: "Запросить консультацию в WhatsApp", btn_mail: "Отправить запрос по Email",
+    m_book: "Запросить консультацию", m_close: "Закрыть", foot: "© 2026 Two Roots — International Advisory & Coordination"
   },
   ar: {
-    kicker: "رحلات خاصة ومسارات مصممة شخصياً",
-    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا الاستوائية", nav_ea: "شرق أفريقيا", nav_news: "مختارات المحرر", nav_book: "تواصل معنا",
+    kicker: "Connecting Places, People & Opportunities",
+    nav_in: "جورجيا", nav_out: "الشرق الأوسط وشرق أفريقيا", nav_ea: "شرق أفريقيا", nav_news: "رؤى الوجهات", nav_book: "الاستشارة",
     h1: "جذران. رحلة واحدة.",
-    lead: "رحلات خاصة في جورجيا ومسارات مخططة شخصياً إلى الشرق الأوسط وأفريقيا الاستوائية.",
-    d1_t: "السفر في جورجيا", d1_d: "الجبال والوديان وتشارغالي والتجربة المحلية",
-    d2_t: "الشرق الأوسط وأفريقيا الاستوائية", d2_d: "كينيا وأوغندا وتنزانيا ومصر ودبي والأردن",
-    in_tag: "جورجيا", in_h: "مسارات في جورجيا",
-    in_p: "اضغط على أي بطاقة لقراءة التفاصيل أولاً. تنتقل إلى نموذج الحجز فقط عندما تختار المتابعة.",
-    psh_m: "تشارغالي · بشاف-خيفسوريتي", psh_t: "تشارغالي: طبيعة وأعمال فاجا بشافيلا",
-    psh_d: "زيارة تشارغالي ومتحف فاجا بشافيلا والتعرف على عالم الشاعر وطبيعة الجبال ووديان بشاف-خيفسوريتي.",
-    kaz_m: "المرتفعات", kaz_t: "إطلالات كازبيغي ومسارات الجبال", kaz_d: "إطلالات جبلية وهواء نقي وتنقل هادئ عبر المسارات الجبلية.",
-    hrs_m: "دروب الجبال", hrs_t: "ركوب الخيل في الجبال", hrs_d: "جولات خاصة على الخيل بين الدروب والمروج الجبلية بما يناسب خبرتك ووتيرتك.",
-    raf_m: "النهر والوادي", raf_t: "التجديف في النهر", raf_d: "تجربة تجديف بإشراف مرشدين محليين ومع الالتزام الكامل بقواعد السلامة.",
-    hos_m: "الاستقبال والضيافة", hos_t: "استقبال الضيوف والمائدة التقليدية", hos_d: "استقبال دافئ وأطباق محلية ومائدة تقليدية وضيافة أصيلة.",
-    shat_m: "الطرق والرحلات", shat_t: "إطلالات الجبال ومسارات التنقل", shat_d: "تنظيم مدروس للمسارات والتنقل بين المرتفعات والوجهات الإقليمية.",
-    m1_t: "مرشد محلي", m1_d: "سياق تاريخي وثقافي للمسار.",
-    m2_t: "سائق خبير", m2_d: "قيادة آمنة ومستقرة في الطرق الجبلية.",
-    m3_t: "استقبال حافل", m3_d: "اهتمام وضيافة منذ لحظة الوصول.",
-    m4_t: "تخطيط شخصي", m4_d: "مسار مصمم حسب وتيرتك واهتماماتك.",
-    out_tag: "الوجهات الدولية", out_h: "الشرق الأوسط وأفريقيا الاستوائية",
-    out_p: "مسارات مخططة شخصياً — بشكل مستقل مع دعم محلي أو برفقة ممثل سفر.",
-    av_tag: "EXCLUSIVE TRAVEL EXPERIENCE", av_h: "Private Aviation & Exclusive Travel",
-    av_p: "طابع الطيران الخاص وتنسيق دقيق وتجربة سفر مصممة بعناية عبر الوجهات الدولية.",
-    ken: "كينيا", ken_d: "رحلات السفاري والحياة البرية ومسارات أفريقية مميزة.", ken_r: "أفريقيا الاستوائية",
-    uga: "أوغندا", uga_d: "مناظر طبيعية وبحيرات ومسارات مغامرة.", uga_r: "أفريقيا الاستوائية",
-    tan: "تنزانيا", tan_d: "السافانا والحياة البرية والاستجمام الساحلي.", tan_r: "أفريقيا الاستوائية",
-    egy: "مصر", egy_d: "آثار تاريخية عريقة والنيل والبحر الأحمر.", egy_r: "أفريقيا الاستوائية",
-    dub: "دبي", dub_d: "مدينة عصرية وصحراء وإقامة مريحة.", dub_r: "الشرق الأوسط",
-    jor: "الأردن", jor_d: "مناظر صحراوية ومواقع تراثية وضيافة هادئة.", jor_r: "الشرق الأوسط",
-    out_more: "عرض التفاصيل ←",
-    out_n: "يمكن السفر بدعم محلي أو برفقة ممثل سفر ذي خبرة.",
-    partner_lbl: "شريكنا في شرق أفريقيا: Great Times Tours & Travel ←",
-    ed_tag: "Editor's Travel Selection", ed_h: "مختارات المحرر",
-    ed_p: "«رحلات مختارة ووجهات مميزة وقصص سفر تحريرية.»",
-    ed_badge: "Featured Travel Experience", ed_cta: "اكتشف الرحلة", ed_inline_open: "عرض الجولة الكاملة",
-    bk_tag: "الحجز والتواصل", bk_h: "تواصل معنا", bk_p: "املأ النموذج المختصر وأرسله عبر واتساب أو البريد الإلكتروني.",
-    dir_h: "تواصل مباشر", dir_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
+    lead: "خدمات استشارية وتنسيقية دولية مستقلة تربط جورجيا والشرق الأوسط وشرق أفريقيا.",
+    hero_model: "أبحاث الوجهات، واستشارات المسارات الفردية، واستشارات سفر الأعمال، ودعم التنسيق — دون بيع باقات سياحية متكاملة مباشرة.",
+    d1_t: "أبحاث جورجيا", d1_d: "تشارغالي وكازبيغي والسياق الثقافي ومراجع المزودين",
+    d2_t: "الشرق الأوسط وشرق أفريقيا", d2_d: "كينيا وأوغندا وتنزانيا ومصر ودبي والأردن",
+    in_tag: "جورجيا", in_h: "معلومات الوجهات: جورجيا",
+    in_p: "اختر أي بطاقة للاطلاع على معلومات الوجهة والسياق الإقليمي ومراجع المزودين المستقلين.",
+    psh_m: "تشارغالي · بشاف-خيفسوريتي", psh_t: "تشارغالي وفاجا بشافيلا",
+    psh_d: "معلومات عن الوجهة، وخلفية ثقافية، وأبحاث إقليمية، ورؤى حول البيئة الطبيعية في بشاف-خيفسوريتي.",
+    kaz_m: "المرتفعات", kaz_t: "كازبيغي",
+    kaz_d: "معلومات عن الوجهات الجبلية والمسارات الإقليمية والمناظر الطبيعية وظروف التنقل المحلية.",
+    hrs_m: "دروب الجبال", hrs_t: "ركوب الخيل",
+    hrs_d: "معلومات عن مزودي الفروسية المحليين المستقلين والتجارب المتاحة. أي نشاط فعلي يقدمه ويديره المزود المستقل المعني.",
+    raf_m: "النهر والوادي", raf_t: "التجديف",
+    raf_d: "معلومات عن مزودي التجديف المستقلين والتجارب النهرية. لا تقوم Two Roots بتشغيل أنشطة التجديف أو تقديم إشراف تشغيلي.",
+    hos_m: "الثقافة والضيافة", hos_t: "الضيافة التقليدية",
+    hos_d: "معلومات عن المطبخ الجورجي والتقاليد المحلية ومنشآت الضيافة المستقلة.",
+    shat_m: "المسارات والتنقل", shat_t: "المسارات الجبلية والتنقل الإقليمي",
+    shat_d: "أبحاث المسارات الإقليمية ومعلومات التنقل ومراجع مزودي النقل المستقلين.",
+    res_h: "موارد محلية مستقلة",
+    res_p: "تمييز واضح بين المعلومات الاستشارية لـ Two Roots والخدمات التي يقدمها المزودون المستقلون مباشرة.",
+    m1_t: "معلومات المرشدين المحليين", m1_d: "مراجع تعريفية بالمتخصصين التاريخيين والثقافيين.",
+    m2_t: "مزودو النقل المستقلون", m2_d: "مراجع لمشغلي النقل البري والإقليمي المستقلين.",
+    m3_t: "مراجع الإقامة والضيافة", m3_d: "معلومات عن المنشآت المستقلة.",
+    m4_t: "أبحاث المسار الفردي", m4_d: "هيكلة استشارية وفق اهتماماتك.",
+    m5_t: "المعلومات والتنسيق الإقليمي", m5_d: "مساعدة في التواصل والتنسيق الأولي.",
+    model_disc: "تقدم Two Roots خدماتها المستقلة في الاستشارة والبحث والتنسيق. يتولى المزودون المحليون المستقلون تقديم خدماتهم ويتعاقد العملاء معهم ويدفعون لهم مباشرة. لا تبيع Two Roots باقات سياحية مجمعة ولا تحصل مدفوعات نيابة عن المزودين المحليين.",
+    out_tag: "الوجهات الدولية", out_h: "الشرق الأوسط وشرق أفريقيا — رؤى الوجهات",
+    out_p: "استكشف معلومات الوجهات والرؤى الإقليمية والموارد المحلية المستقلة عبر الشرق الأوسط وشرق أفريقيا. تقدم Two Roots أبحاثاً فردية ومساعدة استشارية وفق اهتمامات كل عميل.",
+    av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
+    av_p: "أبحاث الطيران الخاص ومعلومات المسارات والاستشارات ومساعدة التنسيق للمتطلبات الدولية الفردية. لا تمتلك Two Roots طائرات أو تشغل رحلات أو تبيع رحلات عارضة.",
+    ken: "كينيا", ken_d: "أبحاث الوجهة والمعرفة الإقليمية ومعلومات السفر ومراجع المزودين المحليين المستقلين.", ken_r: "شرق أفريقيا",
+    uga: "أوغندا", uga_d: "أبحاث إقليمية ومعلومات عن المناظر والبحيرات ومراجع لمزودين مستقلين.", uga_r: "شرق أفريقيا",
+    tan: "تنزانيا", tan_d: "أبحاث الوجهة ومعلومات السافانا والساحل ومراجع محلية مستقلة.", tan_r: "شرق أفريقيا",
+    egy: "مصر", egy_d: "سياق تاريخي وأبحاث للوجهة ومراجع لمزودين محليين مستقلين.", egy_r: "شمال أفريقيا",
+    dub: "دبي", dub_d: "أبحاث سفر الأعمال والرؤى الإقليمية ومراجع المزودين المحليين المستقلين.", dub_r: "الشرق الأوسط",
+    jor: "الأردن", jor_d: "أبحاث ثقافية ومعلومات المسارات ومراجع إقليمية مستقلة.", jor_r: "الشرق الأوسط",
+    out_more: "عرض النظرة ←",
+    out_n: "لا تعد Two Roots بجولة منظمة متكاملة أو دعم تشغيلي محلي أو ممثل مرافق كخدمة تقدمها Two Roots مباشرة.",
+    partner_role: "شريك إقليمي مستقل — شرق أفريقيا",
+    partner_lbl: "Great Times Tours & Travel ←",
+    partner_note: "مزود مستقل؛ لا تملكه أو تديره Two Roots. تبقى أي خدمات سياحية فعلية من مسؤولية المزود المستقل.",
+    ed_tag: "Regional Destination Insights", ed_h: "شرق أفريقيا — رؤى إقليمية للوجهات",
+    ed_p: "نظرة تحريرية على كينيا وأوغندا وتنزانيا وزنجبار تسلط الضوء على الجغرافيا الإقليمية والتجارب الثقافية والمعالم الطبيعية والبحث حول الوجهات.",
+    ed_badge: "Editorial Feature", ed_cta: "فتح المصدر التحريري", ed_inline_open: "نظرة إقليمية",
+    bk_tag: "ADVISORY CONSULTATION REQUEST", bk_h: "طلب استشارة", bk_p: "أرسل استفسارك للبحث أو الاستشارة أو التنسيق عبر واتساب أو البريد الإلكتروني.",
+    dir_h: "تواصل مباشر", dir_p: "تواصل معنا للاستفسارات الاستشارية عبر واتساب أو الهاتف أو البريد الإلكتروني.",
     copy: "نسخ", copied: "تم النسخ",
-    lbl_name: "الاسم", ph_name: "اسمك", lbl_trip: "المسار / الوجهة",
-    lbl_date: "التواريخ", ph_date: "مثال: مواعيد مرنة", lbl_guests: "عدد الضيوف", ph_guests: "مثال: ضيفان",
-    lbl_comp: "أرغب في مرافقة ممثل سفر", lbl_note: "معلومات إضافية", ph_note: "تفضيلاتك أو أسئلتك...",
-    trip0: "اختر المسار", trip_in: "جورجيا", trip_out: "الشرق الأوسط وأفريقيا الاستوائية", trip_c: "مسار مخصص",
-    btn_wa: "إرسال عبر واتساب", btn_mail: "إرسال عبر البريد",
-    m_book: "الانتقال إلى الحجز", m_close: "إغلاق", foot: "© 2026 Two Roots Travel Georgia"
+    lbl_name: "الاسم الكامل", ph_name: "الاسم الكامل",
+    lbl_contact: "البريد الإلكتروني / واتساب", ph_contact: "name@example.com أو +995...",
+    lbl_interest: "مجال الاهتمام",
+    lbl_region: "الدولة أو المنطقة", ph_region: "مثال: جورجيا، كينيا، دبي، الأردن",
+    lbl_note: "استفسارك", ph_note: "صف البحث أو الاستشارة أو التنسيق الذي تحتاجه...",
+    form_notice: "هذا النموذج مخصص للاستفسارات الاستشارية فقط، ولا يمثل حجز جولة أو تحصيل مدفوعات.",
+    int_dest: "Destination Research",
+    int_indiv: "Individual Travel Advisory",
+    int_biz: "Business Travel Advisory",
+    int_mob: "Regional Mobility Information",
+    int_av: "Private Aviation Advisory",
+    int_cult: "Cultural & Destination Insights",
+    int_part: "International Partner Connections",
+    btn_wa: "طلب استشارة عبر واتساب", btn_mail: "إرسال الاستفسار بالبريد",
+    m_book: "طلب استشارة", m_close: "إغلاق", foot: "© 2026 Two Roots — International Advisory & Coordination"
   }
 };
 
@@ -1215,7 +1358,7 @@ function safeSet(key, val) {
 }
 
 let currentLang = T[safeGet(STORAGE_LANG)] ? safeGet(STORAGE_LANG) : "ka";
-let selectedTripLabel = safeGet(STORAGE_TRIP) || "";
+let selectedTopicLabel = safeGet(STORAGE_TOPIC) || "";
 
 function getEditorialContent(feature, lang = currentLang) {
   return (feature && feature.translations && (feature.translations[lang] || feature.translations.ka)) || {};
@@ -1244,7 +1387,7 @@ function applyLang(lang) {
 
   renderGeorgiaCards(dict);
   renderDestCards(dict);
-  populateTripSelect(dict);
+  populateInterestSelect(dict);
   renderEditorialSection(currentLang);
 }
 
@@ -1290,16 +1433,20 @@ function renderDestCards(dict) {
   }).join("");
 }
 
-function populateTripSelect(dict) {
-  const select = document.getElementById("fTrip");
+function populateInterestSelect(dict) {
+  const select = document.getElementById("fInterest");
   const prevVal = select.value;
-  select.innerHTML = `
-    <option value="">${dict.trip0}</option>
-    <option value="${dict.trip_in}">${dict.trip_in}</option>
-    <option value="${dict.trip_out}">${dict.trip_out}</option>
-    <option value="${dict.trip_c}">${dict.trip_c}</option>
-  `;
-  if (prevVal) select.value = prevVal;
+  const options = [
+    "Destination Research",
+    "Individual Travel Advisory",
+    "Business Travel Advisory",
+    "Regional Mobility Information",
+    "Private Aviation Advisory",
+    "Cultural & Destination Insights",
+    "International Partner Connections"
+  ];
+  select.innerHTML = options.map(val => `<option value="${val}">${val}</option>`).join("");
+  if (prevVal && options.includes(prevVal)) select.value = prevVal;
 }
 
 function renderEditorialSection(lang = currentLang) {
@@ -1350,7 +1497,7 @@ function openDetailModal(type, key) {
     mMeta.textContent = dict[`${key}_m`] || "";
     mTitle.textContent = dict[`${key}_t`] || "";
     mDesc.textContent = dict[`${key}_d`] || "";
-    selectedTripLabel = `${dict.trip_in}: ${dict[`${key}_t`] || ""}`;
+    selectedTopicLabel = `Georgia: ${dict[`${key}_t`] || ""}`;
   } else {
     const item = OUT_DESTS.find(d => d.key === key);
     mImg.src = item ? item.img : "";
@@ -1359,9 +1506,9 @@ function openDetailModal(type, key) {
     mMeta.textContent = dict[`${key}_r`] || "";
     mTitle.textContent = dict[key] || "";
     mDesc.textContent = dict[`${key}_d`] || "";
-    selectedTripLabel = `${dict.trip_out}: ${dict[key] || ""}`;
+    selectedTopicLabel = `International: ${dict[key] || ""}`;
   }
-  safeSet(STORAGE_TRIP, selectedTripLabel);
+  safeSet(STORAGE_TOPIC, selectedTopicLabel);
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
 }
@@ -1394,16 +1541,17 @@ document.getElementById("mCloseBtn").addEventListener("click", closeDetailModal)
 modal.addEventListener("click", e => { if (e.target === modal) closeDetailModal(); });
 
 document.getElementById("mBookBtn").addEventListener("click", () => {
-  const dict = T[currentLang] || T.ka;
-  const select = document.getElementById("fTrip");
-  const matchedOption = Array.from(select.options).find(opt =>
-    selectedTripLabel.startsWith(dict.trip_in) ? opt.value === dict.trip_in : opt.value === dict.trip_out
-  );
-  if (matchedOption) select.value = matchedOption.value;
+  const interestSelect = document.getElementById("fInterest");
+  if (interestSelect) interestSelect.value = "Destination Research";
+
+  const regionInput = document.getElementById("fRegion");
+  if (selectedTopicLabel && regionInput && !regionInput.value) {
+    regionInput.value = selectedTopicLabel.replace(/^(Georgia|International):\s*/i, "");
+  }
 
   const note = document.getElementById("fNote");
-  if (selectedTripLabel && !note.value.includes(selectedTripLabel)) {
-    note.value = note.value ? `${selectedTripLabel}\n${note.value}` : selectedTripLabel;
+  if (selectedTopicLabel && !note.value.includes(selectedTopicLabel)) {
+    note.value = note.value ? `${selectedTopicLabel}\n${note.value}` : selectedTopicLabel;
   }
   closeDetailModal();
   document.getElementById("book").scrollIntoView({ behavior: "smooth" });
@@ -1412,19 +1560,17 @@ document.getElementById("mBookBtn").addEventListener("click", () => {
 function buildMessage() {
   const dict = T[currentLang] || T.ka;
   const name = document.getElementById("fName").value.trim();
-  const trip = document.getElementById("fTrip").value;
-  const date = document.getElementById("fDate").value.trim();
-  const guests = document.getElementById("fGuests").value.trim();
-  const comp = document.getElementById("fComp").checked ? dict.lbl_comp : "";
+  const contact = document.getElementById("fContact").value.trim();
+  const interest = document.getElementById("fInterest").value;
+  const region = document.getElementById("fRegion").value.trim();
   const note = document.getElementById("fNote").value.trim();
 
   return [
-    "Two Roots Travel Georgia",
+    "Two Roots — International Advisory & Coordination",
     name ? `${dict.lbl_name}: ${name}` : "",
-    trip ? `${dict.lbl_trip}: ${trip}` : "",
-    date ? `${dict.lbl_date}: ${date}` : "",
-    guests ? `${dict.lbl_guests}: ${guests}` : "",
-    comp ? `• ${comp}` : "",
+    contact ? `${dict.lbl_contact}: ${contact}` : "",
+    interest ? `${dict.lbl_interest}: ${interest}` : "",
+    region ? `${dict.lbl_region}: ${region}` : "",
     note ? `${dict.lbl_note}: ${note}` : ""
   ].filter(Boolean).join("\n");
 }
@@ -1435,7 +1581,7 @@ document.getElementById("sendWa").addEventListener("click", () => {
 });
 
 document.getElementById("sendMail").addEventListener("click", () => {
-  const subject = encodeURIComponent("Two Roots Travel Georgia — Inquiry");
+  const subject = encodeURIComponent("Two Roots — Advisory Consultation Request");
   const body = encodeURIComponent(buildMessage());
   window.location.href = `mailto:${MAIL}?subject=${subject}&body=${body}`;
 });
