@@ -1,46 +1,46 @@
 # Two Roots — International Advisory & Coordination
 
-**Georgia · Middle East · Africa**  
-*Connecting Places, People & Opportunities*
+**Repository / Website:** `https://chargalilegacy.github.io/Travel-Two-Roots-Georgia/`
 
-GitHub Pages: `https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/`
-
----
-
-## Overview
-
-**Two Roots — International Advisory & Coordination** is an independent consultancy, research, and coordination platform connecting **Georgia**, the **Middle East**, and **Africa**.
-
-This repository contains the revised `index.html` for `Travel-Two-Roots-Georgia`, reflecting an independent advisory and coordination model rather than direct tour-package sales.
+საერთაშორისო საკონსულტაციო და კოორდინაციის პლატფორმის სტატიკური ვებსაიტი, რომელიც აკავშირებს **საქართველოს**, **ახლო აღმოსავლეთსა** და **აფრიკას**. პროექტი აგებულია როგორც მრავალენოვანი (`ka`, `en`, `ru`, `ar`, RTL მხარდაჭერით არაბულისთვის) GitHub Pages-ზე გასაშვები `index.html` ფაილი.
 
 ---
 
-## Core Business & Payment Model
+## პოზიციონირება და სამართლებრივი ჩარჩო
 
-- **Independent Consultancy Scope:** Destination research, individual itinerary advisory, business travel consultancy, cultural/regional insights, private aviation enquiry consultancy, and communication/coordination assistance.
-- **Independent Providers:** Third-party local providers deliver their own services independently.
-- **Direct Contracting & Payment:** Clients contract with and pay independent providers directly. Two Roots does not sell combined tourism packages or collect payments on behalf of local providers.
-- **No Operational or Regulatory Claims:** Two Roots does not operate tours, own/operate aircraft, supervise activities, or claim legal exemptions, licences, or approvals.
-
----
-
-## Key Updates in `index.html`
-
-- **Expanded Destinations (`#beyond`):** Added **Tunisia** (`tun`) and **Morocco** (`mar`) under *North Africa* alongside **Kenya**, **Uganda**, **Tanzania**, **Egypt**, **Dubai**, and **Jordan**, and updated the section grid to a 4-column desktop layout.
-- **Card Prompt Copy:** Replaced *“Click any card…”* with natural card-opening phrasing across all four languages (`ka`, `en`, `ru`, `ar`):
-  - **KA:** „გახსენით ბარათი რეგიონული ინფორმაციისა და დამოუკიდებელი მომწოდებლების კონტექსტის სანახავად.“
-  - **EN:** “Open a card to review regional information and independent-provider context.”
-  - **RU:** «Откройте карточку, чтобы просмотреть региональную информацию и контекст независимых поставщиков.»
-  - **AR:** «افتح البطاقة للاطلاع على المعلومات الإقليمية وسياق المزودين المستقلين.»
-- **Georgia Section (`#georgia`):** Retains the 6 destination cards, **Independent Local Resources** (5 pillars), and the business/payment disclosure.
-- **Private Aviation & Partner Attribution:** Preserves **Private Aviation & Exclusive Travel Advisory** and **Great Times Tours & Travel** (`https://greattimestravel.co.ke/`) as *Independent Regional Partner — East Africa*.
-- **Editorial Feature (`#news`):** Presents *East Africa — Regional Destination Insights* linked to `great-experience-east-africa.html`.
-- **Advisory Consultation Request (`#book`):** Uses Full Name, Email / WhatsApp, Area of Interest, Country or Region, and Your Enquiry with WhatsApp (`wa.me/995599426782`) and Email (`mailto:tworoots.travel.georgia@gmail.com`) actions.
+**Two Roots** ფუნქციონირებს მხოლოდ როგორც **დამოუკიდებელი კვლევის, საკონსულტაციო და წინასწარი კოორდინაციის პლატფორმა**:
+* არ წარმოადგენს პირდაპირ ტუროპერატორს, ავიაკომპანიას, საიახტო/სანაოსნო კომპანიას ან სათევზაო ბაზის ოპერატორს.
+* არ ფლობს და არ მართავს საჰაერო ხომალდებს, იახტებს, ნავებს ან სპეციალიზებულ აღჭურვილობას.
+* არ გასცემს ლიცენზიებს ან ნებართვებს, არ ყიდის კომბინირებულ ტურისტულ პაკეტებს და არ აგროვებს გადახდებს მესამე მხარის სახელით.
+* კლიენტები ხელშეკრულებებსა და ანგარიშსწორებას ახორციელებენ უშუალოდ დამოუკიდებელ, შესაბამისად უფლებამოსილ მიმწოდებლებთან.
 
 ---
 
-## Deployment
+## ძირითადი სექციები (`index.html`)
 
-1. Replace `index.html` in the `Travel-Two-Roots-Georgia-` repository root.
-2. Keep all referenced images, videos, and `great-experience-east-africa.html` in the repository root.
-3. Verify `ka`, `en`, `ru`, and `ar` switching (including RTL for Arabic), modal detail previews, and WhatsApp/`mailto:` message formatting.
+1. **Header & Navigation** — ლოგო, სექციების ნავიგაცია, მობილური მენიუ და ენების გადამრთველი (`ქარ`, `EN`, `РУС`, `عربي`).
+2. **Hero** — პლატფორმის პოზიციონირება და სწრაფი გადასვლები საქართველოსა და საერთაშორისო მიმართულებებზე.
+3. **Georgia (`#georgia`)** — რეგიონული ბარათები (ჩარგალი, ყაზბეგი, ცხენებით სეირნობა, ჯომარდობა, მასპინძლობა, მობილობა), მოდალური ხედი და დამოუკიდებელი ადგილობრივი რესურსების ჩარჩო.
+4. **Middle East & Africa (`#beyond`)**:
+   * **Private Aviation & Exclusive Travel Advisory**
+   * **Exclusive Experiences & Special Access (`#exclusive-experiences`)**:
+     * ვერტმფრენით ფრენები
+     * კერძო იახტები და საზღვაო გამოცდილებები (ინდოეთის ოკეანე, ხმელთაშუა ზღვა და სხვა მიმართულებები)
+     * ექსკლუზიური ბუნებრივი და სათავგადასავლო გამოცდილებები
+     * სპორტული თევზაობა და ექსკლუზიური სათევზაო ექსპედიციები (ინდოეთის ოკეანის აფრიკის სანაპირო — კენია, ტანზანია, ზანზიბარი; ვიქტორიას ტბა — კენია, უგანდა, ტანზანია)
+     * 4-ენოვანი სამართლებრივი გაფრთხილება (ლიცენზირება, სეზონები, დაცული ტერიტორიები, Catch & Release და კონსერვაციული მოთხოვნები)
+   * საერთაშორისო მიმართულებების ბარათები (`#destGrid`)
+   * დამოუკიდებელი რეგიონული პარტნიორი: **Great Times Tours & Travel**
+5. **Editorial Destination Insights (`#news`)** — აღმოსავლეთ აფრიკის რეგიონული მიმოხილვა და ბმული `great-experience-east-africa.html`-ზე.
+6. **Advisory Consultation Request (`#book`)** — საკონსულტაციო ფორმა (სპეციალიზებული კატეგორიების ჩათვლით), WhatsApp და Email გაგზავნის სკრიპტები და კოპირების ღილაკები.
+
+---
+
+## ფაილური სტრუქტურა (მოსალოდნელი რეპოზიტორიუმში)
+
+```text
+├── index.html
+├── great-experience-east-africa.html
+├── Greattimes-Travel_20261222_3.mp4
+├── Screenshot_*.jpg
+└── file_*.png
