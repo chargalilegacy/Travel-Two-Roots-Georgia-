@@ -273,7 +273,7 @@
     /* Sections */
     section { padding: 96px 4%; }
     .wrap { max-width: 1240px; margin: 0 auto; }
-    .sec-head { max-width: 760px; margin-bottom: 48px; }
+    .sec-head { max-width: 780px; margin-bottom: 48px; }
     .sec-tag {
       display: inline-block;
       font-size: 12px;
@@ -409,7 +409,7 @@
       display: flex;
       align-items: center;
       gap: 28px;
-      margin: 0 0 36px;
+      margin: 0 0 44px;
       padding: 22px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--line);
@@ -463,6 +463,200 @@
       .private-aviation-image, .private-aviation-content { width: 100%; }
       .private-aviation-image img { height: 210px; }
       .private-aviation-content h2 { font-size: 21px; }
+    }
+
+    /* Exclusive Experiences & Special Access */
+    .exclusive-section {
+      margin: 0 0 48px;
+      padding: 32px;
+      border-radius: var(--r);
+      background: linear-gradient(160deg, rgba(23, 43, 42, 0.88) 0%, rgba(12, 24, 23, 0.96) 100%);
+      border: 1px solid var(--line);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.28);
+    }
+    .exclusive-head {
+      max-width: 820px;
+      margin-bottom: 28px;
+    }
+    .exclusive-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      margin-bottom: 8px;
+    }
+    .exclusive-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(26px, 3.4vw, 38px);
+      line-height: 1.18;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .exclusive-head p {
+      font-size: 15.5px;
+      color: var(--light-mute);
+      line-height: 1.72;
+    }
+    .exclusive-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .exclusive-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--r);
+      overflow: hidden;
+      background: rgba(16, 31, 30, 0.92);
+      border: 1px solid var(--line);
+      transition: var(--tr);
+    }
+    .exclusive-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.35);
+    }
+    .exclusive-media {
+      position: relative;
+      height: 215px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .exclusive-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s ease;
+    }
+    .exclusive-card:hover .exclusive-media img {
+      transform: scale(1.05);
+    }
+    .exclusive-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16, 31, 30, 0.08) 25%, rgba(16, 31, 30, 0.85) 100%);
+    }
+    .exclusive-badge {
+      position: absolute;
+      bottom: 14px;
+      inset-inline-start: 16px;
+      z-index: 2;
+      padding: 4px 12px;
+      border-radius: 100px;
+      background: rgba(16, 31, 30, 0.84);
+      border: 1px solid rgba(197, 164, 103, 0.5);
+      color: var(--gold-lt);
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .exclusive-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 12px;
+    }
+    .exclusive-body h3 {
+      font-family: var(--serif);
+      font-size: 22px;
+      color: #fff;
+      line-height: 1.25;
+    }
+    .exclusive-body > p {
+      font-size: 14.5px;
+      color: var(--light-mute);
+      line-height: 1.68;
+    }
+    .fishing-zones {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 2px;
+    }
+    .fishing-zone {
+      padding: 12px 14px;
+      border-radius: var(--r-sm);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(197, 164, 103, 0.18);
+    }
+    .fishing-zone strong {
+      display: block;
+      font-size: 13px;
+      color: var(--gold-lt);
+      margin-bottom: 5px;
+    }
+    .fishing-zone ul {
+      list-style: none;
+      font-size: 12.5px;
+      color: var(--light-mute);
+      line-height: 1.55;
+    }
+    .fishing-zone li::before {
+      content: "• ";
+      color: var(--gold);
+    }
+    .exclusive-foot {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .exclusive-action {
+      background: none;
+      border: 0;
+      padding: 0;
+      color: var(--gold-lt);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .exclusive-action:hover { color: #fff; text-decoration: underline; }
+    .exclusive-link {
+      font-size: 13px;
+      color: var(--light-mute);
+      border-bottom: 1px dashed rgba(227, 202, 155, 0.5);
+      padding-bottom: 1px;
+    }
+    .exclusive-link:hover { color: var(--gold-lt); }
+
+    .legal-disclaimer {
+      margin-top: 24px;
+      padding: 22px 24px;
+      border-radius: var(--r);
+      background: rgba(10, 20, 19, 0.72);
+      border: 1px solid rgba(197, 164, 103, 0.35);
+      border-inline-start: 4px solid var(--gold);
+    }
+    .legal-disclaimer-title {
+      font-family: var(--serif);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold-lt);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .legal-disclaimer p {
+      font-size: 13.5px;
+      color: rgba(246, 248, 247, 0.84);
+      line-height: 1.72;
+      margin-bottom: 9px;
+    }
+    .legal-disclaimer p:last-child { margin-bottom: 0; }
+
+    @media (max-width: 900px) {
+      .exclusive-grid, .fishing-zones { grid-template-columns: 1fr; }
+      .exclusive-section { padding: 22px 18px; }
     }
 
     .dest-grid {
@@ -758,6 +952,7 @@
   <nav aria-label="Primary">
     <a href="#georgia" data-i="nav_in" data-nav-section="#georgia"></a>
     <a href="#beyond" data-i="nav_out" data-nav-section="#beyond"></a>
+    <a href="#exclusive-experiences" data-i="nav_exp" data-nav-section="#exclusive-experiences"></a>
     <a href="great-experience-east-africa.html" data-i="nav_ea"></a>
     <a href="#news" data-i="nav_news" data-nav-section="#news"></a>
     <a href="#book" data-i="nav_book" data-nav-section="#book"></a>
@@ -776,6 +971,7 @@
 <div class="mobile-nav" id="mobileNav" aria-hidden="true">
   <a href="#georgia" data-i="nav_in" data-nav-section="#georgia"></a>
   <a href="#beyond" data-i="nav_out" data-nav-section="#beyond"></a>
+  <a href="#exclusive-experiences" data-i="nav_exp" data-nav-section="#exclusive-experiences"></a>
   <a href="great-experience-east-africa.html" data-i="nav_ea"></a>
   <a href="#news" data-i="nav_news" data-nav-section="#news"></a>
   <a href="#book" data-i="nav_book" data-nav-section="#book"></a>
@@ -867,6 +1063,27 @@
           <span data-i="av_tag"></span>
           <h2 data-i="av_h"></h2>
           <p data-i="av_p"></p>
+        </div>
+      </section>
+
+      <!-- EXCLUSIVE EXPERIENCES & SPECIAL ACCESS -->
+      <section class="exclusive-section" id="exclusive-experiences" aria-labelledby="exclusiveHeading">
+        <div class="exclusive-head">
+          <span class="exclusive-tag" data-i="exp_tag"></span>
+          <h2 id="exclusiveHeading" data-i="exp_h"></h2>
+          <p data-i="exp_p"></p>
+        </div>
+
+        <div class="exclusive-grid" id="exclusiveGrid"></div>
+
+        <div class="legal-disclaimer" role="note" aria-label="Legal Disclaimer">
+          <div class="legal-disclaimer-title" data-i="disc_title"></div>
+          <p data-i="disc_p1"></p>
+          <p data-i="disc_p2"></p>
+          <p data-i="disc_p3"></p>
+          <p data-i="disc_p4"></p>
+          <p data-i="disc_p5"></p>
+          <p data-i="disc_fishing"></p>
         </div>
       </section>
 
@@ -1043,6 +1260,37 @@ const GEORGIA_ROUTES = [
   { key: "shat", img: "Screenshot_20261204_224628_Facebook.jpg" }
 ];
 
+const EXCLUSIVE_CARDS = [
+  {
+    key: "heli",
+    img: "Screenshot_20261106_164300_ChatGPT.jpg",
+    interestValue: "Helicopter Experiences",
+    hasFishingZones: false,
+    learnMoreHref: null
+  },
+  {
+    key: "yacht",
+    img: "IMG-20260624-WA0009.jpg",
+    interestValue: "Private Yacht Experiences",
+    hasFishingZones: false,
+    learnMoreHref: null
+  },
+  {
+    key: "nature",
+    img: "Screenshot_20261201_192622_Gallery.jpg",
+    interestValue: "Nature & Adventure Expeditions",
+    hasFishingZones: false,
+    learnMoreHref: "great-experience-east-africa.html"
+  },
+  {
+    key: "fishing",
+    img: "file_000000009090821195a8fd0b1d17a9ba.png",
+    interestValue: "Sport Fishing & Fishing Expeditions",
+    hasFishingZones: true,
+    learnMoreHref: "great-experience-east-africa.html"
+  }
+];
+
 const OUT_DESTS = [
   { key: "ken", img: "IMG-20260624-WA0009.jpg" },
   { key: "uga", img: "file_00000000311482119bb9a60fa70fd6ab.png" },
@@ -1085,7 +1333,7 @@ const EDITORIAL_FEATURES = [
 const T = {
   ka: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და აფრიკა", nav_ea: "აღმოსავლეთ აფრიკა", nav_news: "მიმოხილვები", nav_book: "კონსულტაცია",
+    nav_in: "საქართველო", nav_out: "ახლო აღმოსავლეთი და აფრიკა", nav_exp: "ექსკლუზიური გამოცდილებები", nav_ea: "აღმოსავლეთ აფრიკა", nav_news: "მიმოხილვები", nav_book: "კონსულტაცია",
     h1: "ორი ფესვი. ერთი გზა.",
     lead: "საერთაშორისო საკონსულტაციო და კოორდინაციის მომსახურება საქართველოს, ახლო აღმოსავლეთისა და აფრიკის მიმართულებებით.",
     hero_model: "დამოუკიდებელი კვლევა, ინდივიდუალური მარშრუტების კონსულტაცია, საქმიანი მოგზაურობის რჩევები და კოორდინაციის მხარდაჭერა — ტურისტული პაკეტების პირდაპირი გაყიდვის გარეშე.",
@@ -1117,6 +1365,29 @@ const T = {
     out_p: "გაეცანით მიმართულებების ინფორმაციას, რეგიონულ კონტექსტსა და დამოუკიდებელ ადგილობრივ რესურსებს ახლო აღმოსავლეთსა და აფრიკაში. Two Roots უზრუნველყოფს ინდივიდუალურ კვლევასა და საკონსულტაციო დახმარებას თითოეული კლიენტის ინტერესების შესაბამისად.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "კერძო ავიაციის კვლევა, მარშრუტების ინფორმაცია, საკონსულტაციო რჩევები და კოორდინაციის დახმარება ინდივიდუალური საერთაშორისო მოთხოვნებისთვის. Two Roots არ ახორციელებს საჰაერო ხომალდების ფლობას, ოპერირებას ან ჩარტერული რეისების გაყიდვას.",
+    exp_tag: "INDEPENDENT ADVISORY & COORDINATION",
+    exp_h: "ექსკლუზიური გამოცდილებები და სპეციალური წვდომა",
+    exp_p: "Two Roots წარმოადგენს საერთაშორისო საკონსულტაციო და კოორდინაციის პლატფორმას ინდივიდუალურად შესწავლილი სპეციალიზებული გამოცდილებებისთვის. პლატფორმა არ წარმოადგენს პირდაპირ ტუროპერატორს და არ ფლობს ან მართავს საჰაერო ხომალდებს, იახტებს, ნავებს ან სათევზაო ბაზებს.",
+    exp_heli_b: "საჰაერო კვლევა", exp_heli_t: "ვერტმფრენით ფრენები",
+    exp_heli_d: "ვერტმფრენით ფრენები, საჰაერო მარშრუტების კვლევა და დამოუკიდებელ ლიცენზირებულ საავიაციო ოპერატორებთან წინასწარი კოორდინაცია.",
+    exp_yacht_b: "საზღვაო კოორდინაცია", exp_yacht_t: "კერძო იახტები და საზღვაო გამოცდილებები",
+    exp_yacht_d: "კერძო იახტები, საზღვაო მარშრუტები, სანაპირო ექსკურსიები და დამოუკიდებელ უფლებამოსილ საზღვაო ოპერატორებთან კოორდინაცია — მათ შორის ინდოეთის ოკეანის, ხმელთაშუა ზღვისა და შესაბამისი მიმართულებების მასშტაბით.",
+    exp_nature_b: "ბუნება და ექსპედიციები", exp_nature_t: "ექსკლუზიური ბუნებრივი და სათავგადასავლო გამოცდილებები",
+    exp_nature_d: "ინდივიდუალური ბუნებრივი და სათავგადასავლო ექსპედიციები, მთის და ველური ბუნების მარშრუტები და ადგილობრივ დამოუკიდებელ სპეციალისტებთან დაკავშირება.",
+    exp_fish_b: "სპორტული თევზაობა", exp_fish_t: "სპორტული თევზაობა და ექსკლუზიური სათევზაო ექსპედიციები",
+    exp_fish_d: "ინდოეთის ოკეანის აფრიკული სანაპიროებიდან ვიქტორიას ტბამდე — ინდივიდუალური სათევზაო გამოცდილებების კვლევა და კოორდინაცია დამოუკიდებელ ადგილობრივ ოპერატორებთან თანამშრომლობით. შესაძლებლობები მოიცავს ღრმა წყლის სპორტულ თევზაობას, კერძო სათევზაო გასვლებს იახტითა და ნავით, მტკნარი წყლის თევზაობას, ადგილობრივ სათევზაო გიდებთან დაკავშირებასა და ინდივიდუალური სათევზაო მარშრუტების კვლევას.",
+    fz1_t: "ინდოეთის ოკეანე — აფრიკის სანაპირო",
+    fz1_i: ["კენიის სანაპირო", "ტანზანიის სანაპირო", "ზანზიბარი და სხვა შესაბამისი მიმართულებები", "ღრმა წყლის სპორტული თევზაობა, იახტის/ნავის გასვლები", "Catch & Release — კანონმდებლობით დაშვების შემთხვევაში"],
+    fz2_t: "ვიქტორიას ტბა — აღმოსავლეთ აფრიკა",
+    fz2_i: ["კენია, უგანდა და ტანზანია", "მტკნარი წყლის თევზაობა", "ნილოსის ქორჭილას თევზაობა — კანონმდებლობით დაშვებისას", "კერძო ნავის გასვლები და დამოუკიდებელი გიდები", "Catch & Release — დაშვებულ პირობებში"],
+    exp_inquire: "კონსულტაციის მოთხოვნა →", exp_learn: "მიმოხილვის გახსნა",
+    disc_title: "სამართლებრივი გაფრთხილება",
+    disc_p1: "ყველა სპეციალიზებული აქტივობა ექვემდებარება მოქმედ ეროვნულ და ადგილობრივ კანონმდებლობას, ლიცენზირების მოთხოვნებს, ნებართვებს, დაცული ტერიტორიების შეზღუდვებს, სახეობების რეგულაციებსა და უსაფრთხოების სტანდარტებს.",
+    disc_p2: "Two Roots უზრუნველყოფს დამოუკიდებელ კვლევას, საკონსულტაციო მომსახურებასა და წინასწარი კოორდინაციის მხარდაჭერას. ყველა აქტივობა უშუალოდ სრულდება დამოუკიდებელი, შესაბამისად უფლებამოსილი სერვისის მიმწოდებლების მიერ.",
+    disc_p3: "Two Roots არ ფლობს და არ მართავს საჰაერო ხომალდებს, იახტებს, ნავებს, სათევზაო ბაზებს ან სხვა სპეციალიზებულ აღჭურვილობას და არ გასცემს ნებართვებსა თუ ლიცენზიებს.",
+    disc_p4: "კლიენტები ხელშეკრულებებს აფორმებენ უშუალოდ შესაბამის დამოუკიდებელ მიმწოდებლებთან და გადახდასაც მათთან პირდაპირ ახორციელებენ. Two Roots არ ყიდის კომბინირებულ სამოგზაურო პაკეტებს და არ აგროვებს გადახდებს დამოუკიდებელი ოპერატორების სახელით.",
+    disc_p5: "ნებისმიერი გამოცდილების ხელმისაწვდომობა დამოკიდებულია წინასწარ სამართლებრივ, საოპერაციო და უსაფრთხოების გადამოწმებაზე.",
+    disc_fishing: "სათევზაო აქტივობების შემთხვევაში სავალდებულოა ადგილობრივი სალიცენზიო წესების, სათევზაო სეზონების, დაშვებული სახეობების, დაჭერის ლიმიტების, დაცული ტერიტორიებისა და კონსერვაციული მოთხოვნების სრული დაცვა. თევზაობა ავტომატურად დაშვებულად არ მიიჩნევა ყველა მიმართულებაში.",
     ken: "კენია", ken_d: "მიმართულების კვლევა, რეგიონული ცოდნა, ბუნებრივი პარკების ინფორმაცია და დამოუკიდებელი ადგილობრივი მომწოდებლების მითითებები.", ken_r: "აღმოსავლეთ აფრიკა",
     uga: "უგანდა", uga_d: "რეგიონული კვლევა, ლანდშაფტებისა და ტბების მიმოხილვა და დამოუკიდებელი ადგილობრივი რესურსები.", uga_r: "აღმოსავლეთ აფრიკა",
     tan: "ტანზანია", tan_d: "სამოგზაურო ინფორმაცია, სავანისა და სანაპირო რეგიონების კვლევა და პარტნიორების ცნობარი.", tan_r: "აღმოსავლეთ აფრიკა",
@@ -1143,11 +1414,15 @@ const T = {
     lbl_note: "თქვენი მოთხოვნა", ph_note: "აღწერეთ რა სახის კვლევა, კონსულტაცია ან კოორდინაცია გესაჭიროებათ...",
     form_notice: "ფორმა განკუთვნილია მხოლოდ საკონსულტაციო მოთხოვნებისთვის და არ წარმოადგენს ტურის დაჯავშნას ან გადახდის მიღებას.",
     btn_wa: "კონსულტაციის მოთხოვნა WhatsApp-ით", btn_mail: "მოთხოვნის გაგზავნა ელფოსტით",
-    m_book: "კონსულტაციის მოთხოვნა", m_close: "დახურვა", foot: "© 2026 Two Roots — International Advisory & Coordination"
+    m_book: "კონსულტაციის მოთხოვნა", m_close: "დახურვა", foot: "© 2026 Two Roots — International Advisory & Coordination",
+    opt_dest: "Destination Research", opt_ind: "Individual Travel Advisory", opt_biz: "Business Travel Advisory",
+    opt_mob: "Regional Mobility Information", opt_av: "Private Aviation Advisory", opt_heli: "ვერტმფრენით ფრენები (კოორდინაცია)",
+    opt_yacht: "კერძო იახტები (კოორდინაცია)", opt_nature: "ბუნებრივი და სათავგადასავლო ექსპედიციები",
+    opt_fish: "სპორტული თევზაობა და ექსპედიციები", opt_cult: "Cultural & Destination Insights", opt_part: "International Partner Connections"
   },
   en: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "Georgia", nav_out: "Middle East & Africa", nav_ea: "East Africa", nav_news: "Insights", nav_book: "Advisory",
+    nav_in: "Georgia", nav_out: "Middle East & Africa", nav_exp: "Exclusive Experiences", nav_ea: "East Africa", nav_news: "Insights", nav_book: "Advisory",
     h1: "Two roots. One journey.",
     lead: "Independent international advisory and coordination connecting Georgia, the Middle East and Africa.",
     hero_model: "Destination research, individual itinerary advisory, business travel consultancy and coordination assistance — without selling combined tour packages.",
@@ -1179,6 +1454,29 @@ const T = {
     out_p: "Open a card to review destination information, regional insights and independent local resources across the Middle East and Africa. Two Roots provides individual research and advisory assistance according to each client's interests.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "Private aviation research, route information, travel consultancy and coordination assistance for individual international travel requirements. Two Roots does not own aircraft, operate flights or sell charters.",
+    exp_tag: "INDEPENDENT ADVISORY & COORDINATION",
+    exp_h: "EXCLUSIVE EXPERIENCES & SPECIAL ACCESS",
+    exp_p: "Two Roots operates as an international advisory and coordination platform for individually researched experiences. It does not operate as a direct tour operator or own/operate aircraft, yachts, boats or fishing facilities.",
+    exp_heli_b: "Aerial Research", exp_heli_t: "Helicopter Experiences",
+    exp_heli_d: "Private helicopter flights, scenic aerial experiences, route research and preliminary coordination with independently licensed aviation operators.",
+    exp_yacht_b: "Maritime Coordination", exp_yacht_t: "Private Yacht & Marine Experiences",
+    exp_yacht_d: "Private yacht experiences, exclusive marine routes, coastal excursions and coordination with independent authorized maritime operators across the Indian Ocean, Mediterranean and other relevant destinations.",
+    exp_nature_b: "Nature & Expeditions", exp_nature_t: "Exclusive Nature & Adventure",
+    exp_nature_d: "Individually researched nature expeditions, exclusive outdoor experiences, mountain and wilderness routes, and access to independent local specialists.",
+    exp_fish_b: "Sport Fishing", exp_fish_t: "Sport Fishing & Exclusive Fishing Expeditions",
+    exp_fish_d: "Individually researched fishing itineraries and coordination with independent local specialists across the African coast of the Indian Ocean and Lake Victoria — including deep-sea sport fishing, private boat and yacht excursions, freshwater fishing and catch-and-release where legally permitted.",
+    fz1_t: "Indian Ocean — African Coast",
+    fz1_i: ["Kenya coastline, Tanzania coastline & Zanzibar", "Other suitable Indian Ocean destinations", "Deep-sea sport fishing & private boat/yacht excursions", "Catch & Release where legally permitted"],
+    fz2_t: "Lake Victoria — East Africa",
+    fz2_i: ["Kenya, Uganda & Tanzania", "Freshwater fishing & Nile perch where legally permitted", "Private boat excursions & independent local guides", "Catch & Release where permitted"],
+    exp_inquire: "Request Advisory →", exp_learn: "Open Overview",
+    disc_title: "Legal Disclaimer",
+    disc_p1: "All specialized activities are subject to applicable national and local legislation, licensing requirements, permits, protected-area restrictions, species regulations and safety standards.",
+    disc_p2: "Two Roots provides independent research, advisory services and preliminary coordination support. All activities are delivered directly by independent, appropriately authorized service providers.",
+    disc_p3: "Two Roots does not own or operate aircraft, yachts, boats, fishing facilities or other specialized equipment, and does not issue permits or licences.",
+    disc_p4: "Clients enter into agreements directly with the relevant independent service providers and pay them directly. Two Roots does not sell combined travel packages or collect payments on behalf of independent operators.",
+    disc_p5: "The availability of any experience is subject to prior legal, operational and safety verification.",
+    disc_fishing: "For fishing specifically, all fishing activities must comply with local licensing rules, fishing seasons, permitted species, catch limits, protected areas and applicable conservation requirements. Fishing is not automatically permitted in every destination.",
     ken: "Kenya", ken_d: "Destination research, regional knowledge, travel information and independent local-provider references.", ken_r: "East Africa",
     uga: "Uganda", uga_d: "Regional research, landscape and lake information, and independent local-provider references.", uga_r: "East Africa",
     tan: "Tanzania", tan_d: "Destination research, savanna and coastal information, and independent local references.", tan_r: "East Africa",
@@ -1205,11 +1503,15 @@ const T = {
     lbl_note: "Your Enquiry", ph_note: "Describe the research, consultancy or coordination assistance you need...",
     form_notice: "This form is for advisory enquiries only. It does not reserve a tour, confirm travel dates, book a package or collect payment.",
     btn_wa: "Request Consultation via WhatsApp", btn_mail: "Send Enquiry by Email",
-    m_book: "Request Advisory", m_close: "Close", foot: "© 2026 Two Roots — International Advisory & Coordination"
+    m_book: "Request Advisory", m_close: "Close", foot: "© 2026 Two Roots — International Advisory & Coordination",
+    opt_dest: "Destination Research", opt_ind: "Individual Travel Advisory", opt_biz: "Business Travel Advisory",
+    opt_mob: "Regional Mobility Information", opt_av: "Private Aviation Advisory", opt_heli: "Helicopter Experiences",
+    opt_yacht: "Private Yacht Experiences", opt_nature: "Nature & Adventure Expeditions",
+    opt_fish: "Sport Fishing & Fishing Expeditions", opt_cult: "Cultural & Destination Insights", opt_part: "International Partner Connections"
   },
   ru: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "Грузия", nav_out: "Ближний Восток и Африка", nav_ea: "Восточная Африка", nav_news: "Обзоры", nav_book: "Консультация",
+    nav_in: "Грузия", nav_out: "Ближний Восток и Африка", nav_exp: "Эксклюзивные впечатления", nav_ea: "Восточная Африка", nav_news: "Обзоры", nav_book: "Консультация",
     h1: "Два корня. Один путь.",
     lead: "Международные консультационные и координационные услуги по направлениям Грузии, Ближнего Востока и Африки.",
     hero_model: "Исследование направлений, консультации по маршрутам, деловые поездки и координационная поддержка — без прямых продаж готовых турпакетов.",
@@ -1241,6 +1543,29 @@ const T = {
     out_p: "Откройте карточку, чтобы просмотреть информацию о направлениях, региональные обзоры и независимые местные ресурсы на Ближнем Востоке и в Африке. Two Roots предоставляет индивидуальные исследования и консультации с учётом интересов клиента.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "Исследования в сфере частной авиации, информация о маршрутах, консультации и координационная помощь для индивидуальных международных запросов. Two Roots не владеет воздушными судами и не продаёт чартеры.",
+    exp_tag: "INDEPENDENT ADVISORY & COORDINATION",
+    exp_h: "ЭКСКЛЮЗИВНЫЕ ВПЕЧАТЛЕНИЯ И СПЕЦИАЛЬНЫЙ ДОСТУП",
+    exp_p: "Two Roots позиционируется как международная консультационно-координационная платформа для индивидуально исследуемых форматов. Платформа не является прямым туроператором и не владеет/не управляет воздушными судами, яхтами, катерами или рыболовными базами.",
+    exp_heli_b: "Авиационные исследования", exp_heli_t: "Вертолётные полёты",
+    exp_heli_d: "Частные вертолётные полёты, живописные маршруты, исследование направлений и предварительная координация с независимыми лицензированными авиационными операторами.",
+    exp_yacht_b: "Морская координация", exp_yacht_t: "Частные яхты и морские маршруты",
+    exp_yacht_d: "Частные яхты, морские маршруты, прибрежные выходы и координация с независимыми уполномоченными морскими операторами в Индийском океане, Средиземноморье и других регионах.",
+    exp_nature_b: "Природа и экспедиции", exp_nature_t: "Эксклюзивная природа и приключения",
+    exp_nature_d: "Индивидуально исследуемые природные экспедиции, горные и дикие маршруты, а также взаимодействие с независимыми местными специалистами.",
+    exp_fish_b: "Спортивная рыбалка", exp_fish_t: "Спортивная рыбалка и рыболовные экспедиции",
+    exp_fish_d: "Исследование индивидуальных рыболовных маршрутов и координация с независимыми местными специалистами на африканском побережье Индийского океана и озере Виктория, включая глубоководную рыбалку, выходы на катерах/яхтах, пресноводную рыбалку и принцип «поймал — отпустил» при законном разрешении.",
+    fz1_t: "Индийский океан — побережье Африки",
+    fz1_i: ["Побережье Кении, Танзании и Занзибар", "Другие подходящие направления Индийского океана", "Глубоководная спортивная рыбалка и выходы на судах", "Принцип «поймал — отпустил» при разрешении законом"],
+    fz2_t: "Озеро Виктория — Восточная Африка",
+    fz2_i: ["Кения, Уганда и Танзания", "Пресноводная рыбалка и нильский окунь при разрешении", "Частные выходы на лодках и независимые гиды", "Принцип «поймал — отпустил» при разрешении"],
+    exp_inquire: "Запросить консультацию →", exp_learn: "Открыть обзор",
+    disc_title: "Правовой дисклеймер",
+    disc_p1: "Все специализированные активности регулируются применимым национальным и местным законодательством, требованиями лицензирования, разрешениями, ограничениями охраняемых территорий, правилами в отношении видов и стандартами безопасности.",
+    disc_p2: "Two Roots предоставляет независимые исследования, консультационные услуги и предварительную координационную поддержку. Все активности оказываются напрямую независимыми, надлежащим образом уполномоченными поставщиками.",
+    disc_p3: "Two Roots не владеет и не управляет воздушными судами, яхтами, лодками, рыболовными базами или иным специализированным оборудованием, а также не выдаёт разрешения и лицензии.",
+    disc_p4: "Клиенты заключают договоры напрямую с соответствующими независимыми поставщиками и оплачивают их услуги напрямую. Two Roots не продаёт комбинированные турпакеты и не принимает платежи от имени независимых операторов.",
+    disc_p5: "Доступность любого формата зависит от предварительной правовой, операционной проверки и проверки безопасности.",
+    disc_fishing: "В отношении рыбалки все выходы должны соответствовать местным правилам лицензирования, сезонам, разрешённым видам, лимитам вылова, природоохранным зонам и требованиям сохранения ресурсов. Рыбалка не является автоматически разрешённой в каждом направлении.",
     ken: "Кения", ken_d: "Исследование направления, региональные знания, справочная информация и упоминания независимых местных поставщиков.", ken_r: "Восточная Африка",
     uga: "Уганда", uga_d: "Региональные исследования, обзор ландшафтов и озёр, ссылки на независимых местных поставщиков.", uga_r: "Восточная Африка",
     tan: "Танзания", tan_d: "Информация о направлении, обзор саванны и побережья, независимые местные справки.", tan_r: "Восточная Африка",
@@ -1267,11 +1592,15 @@ const T = {
     lbl_note: "Ваш запрос", ph_note: "Опишите требуемое исследование, консультацию или координацию...",
     form_notice: "Форма предназначена только для консультационных запросов и не является бронированием тура или приёмом оплаты.",
     btn_wa: "Запросить консультацию в WhatsApp", btn_mail: "Отправить запрос по Email",
-    m_book: "Запросить консультацию", m_close: "Закрыть", foot: "© 2026 Two Roots — International Advisory & Coordination"
+    m_book: "Запросить консультацию", m_close: "Закрыть", foot: "© 2026 Two Roots — International Advisory & Coordination",
+    opt_dest: "Destination Research", opt_ind: "Individual Travel Advisory", opt_biz: "Business Travel Advisory",
+    opt_mob: "Regional Mobility Information", opt_av: "Private Aviation Advisory", opt_heli: "Вертолётные полёты (координация)",
+    opt_yacht: "Частные яхты (координация)", opt_nature: "Природные и приключенческие экспедиции",
+    opt_fish: "Спортивная рыбалка и экспедиции", opt_cult: "Cultural & Destination Insights", opt_part: "International Partner Connections"
   },
   ar: {
     kicker: "Connecting Places, People & Opportunities",
-    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا", nav_ea: "شرق أفريقيا", nav_news: "رؤى الوجهات", nav_book: "الاستشارة",
+    nav_in: "جورجيا", nav_out: "الشرق الأوسط وأفريقيا", nav_exp: "تجارب حصرية", nav_ea: "شرق أفريقيا", nav_news: "رؤى الوجهات", nav_book: "الاستشارة",
     h1: "جذران. رحلة واحدة.",
     lead: "خدمات استشارية وتنسيقية دولية مستقلة تربط جورجيا والشرق الأوسط وأفريقيا.",
     hero_model: "أبحاث الوجهات، واستشارات المسارات الفردية، واستشارات سفر الأعمال، ودعم التنسيق — دون بيع باقات سياحية متكاملة مباشرة.",
@@ -1303,6 +1632,29 @@ const T = {
     out_p: "افتح البطاقة للاطلاع على معلومات الوجهات والرؤى الإقليمية والموارد المحلية المستقلة عبر الشرق الأوسط وأفريقيا. تقدم Two Roots أبحاثاً فردية ومساعدة استشارية وفق اهتمامات كل عميل.",
     av_tag: "ADVISORY & COORDINATION", av_h: "Private Aviation & Exclusive Travel Advisory",
     av_p: "أبحاث الطيران الخاص ومعلومات المسارات والاستشارات ومساعدة التنسيق للمتطلبات الدولية الفردية. لا تمتلك Two Roots طائرات أو تشغل رحلات أو تبيع رحلات عارضة.",
+    exp_tag: "INDEPENDENT ADVISORY & COORDINATION",
+    exp_h: "تجارب حصرية وإمكانية الوصول الخاص",
+    exp_p: "تعمل Two Roots كمنصة استشارية وتنسيقية دولية للتجارب المدروسة بشكل فردي، ولا تعمل كمنظم رحلات مباشر ولا تمتلك أو تشغل طائرات أو يخوتاً أو قوارب أو مرافق صيد.",
+    exp_heli_b: "أبحاث جوية", exp_heli_t: "تجارب الطيران بالمروحية",
+    exp_heli_d: "رحلات مروحية خاصة وتجارب جوية بانورامية وبحث المسارات والتنسيق الأولي مع مشغلي طيران مستقلين مرخصين.",
+    exp_yacht_b: "تنسيق بحري", exp_yacht_t: "اليخوت الخاصة والتجارب البحرية",
+    exp_yacht_d: "تجارب اليخوت الخاصة والمسارات البحرية الحصرية والرحلات الساحلية والتنسيق مع مشغلين بحريين مستقلين معتمدين في المحيط الهندي والبحر المتوسط والوجهات ذات الصلة.",
+    exp_nature_b: "الطبيعة والاستكشاف", exp_nature_t: "الطبيعة والمغامرات الحصرية",
+    exp_nature_d: "بعثات طبيعية مدروسة فردياً وتجارب خارجية حصرية ومسارات جبلية وبرية والوصول إلى متخصصين محليين مستقلين.",
+    exp_fish_b: "الصيد الرياضي", exp_fish_t: "الصيد الرياضي ورحلات الصيد الحصرية",
+    exp_fish_d: "بحث مسارات الصيد الفردية والتنسيق مع متخصصين محليين مستقلين على الساحل الأفريقي للمحيط الهندي وبحيرة فيكتوريا، بما في ذلك صيد أعماق البحار والرحلات الخاصة بالقوارب واليخوت وصيد المياه العذبة والصيد والإطلاق حيثما يُسمح قانوناً.",
+    fz1_t: "المحيط الهندي — الساحل الأفريقي",
+    fz1_i: ["ساحل كينيا وساحل تنزانيا وزنجبار", "وجهات مناسبة أخرى في المحيط الهندي", "صيد أعماق البحار ورحلات القوارب واليخوت الخاصة", "الصيد والإطلاق حيثما يُسمح قانوناً"],
+    fz2_t: "بحيرة فيكتوريا — شرق أفريقيا",
+    fz2_i: ["كينيا وأوغندا وتنزانيا", "صيد المياه العذبة وفرخ النيل حيثما يُسمح قانوناً", "رحلات قوارب خاصة ومرشدون محليون مستقلون", "الصيد والإطلاق حيثما يُسمح"],
+    exp_inquire: "طلب استشارة ←", exp_learn: "فتح النظرة",
+    disc_title: "إخلاء مسؤولية قانوني",
+    disc_p1: "تخضع جميع الأنشطة المتخصصة للتشريعات الوطنية والمحلية المعمول بها ومتطلبات الترخيص والتصاريح وقيود المناطق المحمية ولوائح الأنواع ومعايير السلامة.",
+    disc_p2: "تقدم Two Roots أبحاثاً مستقلة وخدمات استشارية ودعماً للتنسيق الأولي، وتُنفَّذ جميع الأنشطة مباشرة عبر مزودي خدمات مستقلين ومعتمدين بالشكل المناسب.",
+    disc_p3: "لا تمتلك Two Roots أو تشغل طائرات أو يخوتاً أو قوارب أو مرافق صيد أو معدات متخصصة أخرى، ولا تصدر تصاريح أو تراخيص.",
+    disc_p4: "يبرم العملاء اتفاقياتهم مباشرة مع مزودي الخدمات المستقلين المعنيين ويدفعون لهم مباشرة، ولا تبيع Two Roots باقات سفر مجمعة ولا تحصل مدفوعات نيابة عن المشغلين المستقلين.",
+    disc_p5: "يخضع توفر أي تجربة للتحقق القانوني والتشغيلي والسلامة المسبق.",
+    disc_fishing: "فيما يتعلق بالصيد تحديداً، يجب أن تلتزم جميع أنشطة الصيد بقواعد الترخيص المحلية ومواسم الصيد والأنواع المسموحة وحدود الصيد والمناطق المحمية ومتطلبات الحفظ المعمول بها، ولا يُعد الصيد مسموحاً تلقائياً في كل وجهة.",
     ken: "كينيا", ken_d: "أبحاث الوجهة والمعرفة الإقليمية ومعلومات السفر ومراجع المزودين المحليين المستقلين.", ken_r: "شرق أفريقيا",
     uga: "أوغندا", uga_d: "أبحاث إقليمية ومعلومات عن المناظر والبحيرات ومراجع لمزودين مستقلين.", uga_r: "شرق أفريقيا",
     tan: "تنزانيا", tan_d: "أبحاث الوجهة ومعلومات السافانا والساحل ومراجع محلية مستقلة.", tan_r: "شرق أفريقيا",
@@ -1329,7 +1681,11 @@ const T = {
     lbl_note: "استفسارك", ph_note: "صف البحث أو الاستشارة أو التنسيق الذي تحتاجه...",
     form_notice: "هذا النموذج مخصص للاستفسارات الاستشارية فقط، ولا يمثل حجز جولة أو تحصيل مدفوعات.",
     btn_wa: "طلب استشارة عبر واتساب", btn_mail: "إرسال الاستفسار بالبريد",
-    m_book: "طلب استشارة", m_close: "إغلاق", foot: "© 2026 Two Roots — International Advisory & Coordination"
+    m_book: "طلب استشارة", m_close: "إغلاق", foot: "© 2026 Two Roots — International Advisory & Coordination",
+    opt_dest: "Destination Research", opt_ind: "Individual Travel Advisory", opt_biz: "Business Travel Advisory",
+    opt_mob: "Regional Mobility Information", opt_av: "Private Aviation Advisory", opt_heli: "تجارب الطيران بالمروحية",
+    opt_yacht: "اليخوت الخاصة (تنسيق)", opt_nature: "الطبيعة والمغامرات الحصرية",
+    opt_fish: "الصيد الرياضي ورحلات الصيد", opt_cult: "Cultural & Destination Insights", opt_part: "International Partner Connections"
   }
 };
 
@@ -1369,8 +1725,9 @@ function applyLang(lang) {
   });
 
   renderGeorgiaCards(dict);
+  renderExclusiveCards(dict);
   renderDestCards(dict);
-  populateInterestSelect();
+  populateInterestSelect(dict);
   renderEditorialSection(currentLang);
 }
 
@@ -1388,6 +1745,47 @@ function renderGeorgiaCards(dict) {
           <h3>${title}</h3>
           <p>${desc}</p>
           <span class="read-more">${dict.out_more}</span>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderExclusiveCards(dict) {
+  const grid = document.getElementById("exclusiveGrid");
+  grid.innerHTML = EXCLUSIVE_CARDS.map(card => {
+    const badge = dict[`exp_${card.key}_b`] || "";
+    const title = dict[`exp_${card.key}_t`] || "";
+    const desc = dict[`exp_${card.key}_d`] || "";
+    const zonesHtml = card.hasFishingZones ? `
+      <div class="fishing-zones">
+        <div class="fishing-zone">
+          <strong>${dict.fz1_t}</strong>
+          <ul>${(dict.fz1_i || []).map(li => `<li>${li}</li>`).join("")}</ul>
+        </div>
+        <div class="fishing-zone">
+          <strong>${dict.fz2_t}</strong>
+          <ul>${(dict.fz2_i || []).map(li => `<li>${li}</li>`).join("")}</ul>
+        </div>
+      </div>
+    ` : "";
+    const learnLink = card.learnMoreHref
+      ? `<a class="exclusive-link" href="${card.learnMoreHref}">${dict.exp_learn}</a>`
+      : "";
+    return `
+      <article class="exclusive-card">
+        <div class="exclusive-media">
+          <img src="${card.img}" alt="${title}" loading="lazy">
+          <span class="exclusive-badge">${badge}</span>
+        </div>
+        <div class="exclusive-body">
+          <h3>${title}</h3>
+          <p>${desc}</p>
+          ${zonesHtml}
+          <div class="exclusive-foot">
+            <button type="button" class="exclusive-action" data-exclusive-interest="${card.interestValue}" data-exclusive-topic="${title}">${dict.exp_inquire}</button>
+            ${learnLink}
+          </div>
         </div>
       </article>
     `;
@@ -1416,20 +1814,24 @@ function renderDestCards(dict) {
   }).join("");
 }
 
-function populateInterestSelect() {
+function populateInterestSelect(dict = T[currentLang]) {
   const select = document.getElementById("fInterest");
   const prevVal = select.value;
   const options = [
-    "Destination Research",
-    "Individual Travel Advisory",
-    "Business Travel Advisory",
-    "Regional Mobility Information",
-    "Private Aviation Advisory",
-    "Cultural & Destination Insights",
-    "International Partner Connections"
+    { value: "Destination Research", label: dict.opt_dest },
+    { value: "Individual Travel Advisory", label: dict.opt_ind },
+    { value: "Business Travel Advisory", label: dict.opt_biz },
+    { value: "Regional Mobility Information", label: dict.opt_mob },
+    { value: "Private Aviation Advisory", label: dict.opt_av },
+    { value: "Helicopter Experiences", label: dict.opt_heli },
+    { value: "Private Yacht Experiences", label: dict.opt_yacht },
+    { value: "Nature & Adventure Expeditions", label: dict.opt_nature },
+    { value: "Sport Fishing & Fishing Expeditions", label: dict.opt_fish },
+    { value: "Cultural & Destination Insights", label: dict.opt_cult },
+    { value: "International Partner Connections", label: dict.opt_part }
   ];
-  select.innerHTML = options.map(val => `<option value="${val}">${val}</option>`).join("");
-  if (prevVal && options.includes(prevVal)) select.value = prevVal;
+  select.innerHTML = options.map(opt => `<option value="${opt.value}">${opt.label}</option>`).join("");
+  if (prevVal && options.some(o => o.value === prevVal)) select.value = prevVal;
 }
 
 function renderEditorialSection(lang = currentLang) {
@@ -1502,6 +1904,21 @@ function closeDetailModal() {
 }
 
 document.addEventListener("click", e => {
+  const expBtn = e.target.closest("[data-exclusive-interest]");
+  if (expBtn) {
+    const interestVal = expBtn.dataset.exclusiveInterest;
+    const topicVal = expBtn.dataset.exclusiveTopic || interestVal;
+    const interestSelect = document.getElementById("fInterest");
+    if (interestSelect) interestSelect.value = interestVal;
+    const note = document.getElementById("fNote");
+    if (note && !note.value.includes(topicVal)) {
+      note.value = note.value ? `${topicVal}\n${note.value}` : topicVal;
+    }
+    safeSet(STORAGE_TOPIC, topicVal);
+    document.getElementById("book").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
+
   const card = e.target.closest("[data-modal-type]");
   if (card) {
     openDetailModal(card.dataset.modalType, card.dataset.key);
@@ -1544,7 +1961,8 @@ function buildMessage() {
   const dict = T[currentLang] || T.ka;
   const name = document.getElementById("fName").value.trim();
   const contact = document.getElementById("fContact").value.trim();
-  const interest = document.getElementById("fInterest").value;
+  const interestSelect = document.getElementById("fInterest");
+  const interestLabel = interestSelect.options[interestSelect.selectedIndex]?.text || interestSelect.value;
   const region = document.getElementById("fRegion").value.trim();
   const note = document.getElementById("fNote").value.trim();
 
@@ -1552,7 +1970,7 @@ function buildMessage() {
     "Two Roots — International Advisory & Coordination",
     name ? `${dict.lbl_name}: ${name}` : "",
     contact ? `${dict.lbl_contact}: ${contact}` : "",
-    interest ? `${dict.lbl_interest}: ${interest}` : "",
+    interestLabel ? `${dict.lbl_interest}: ${interestLabel}` : "",
     region ? `${dict.lbl_region}: ${region}` : "",
     note ? `${dict.lbl_note}: ${note}` : ""
   ].filter(Boolean).join("\n");
